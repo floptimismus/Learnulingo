@@ -1,0 +1,292 @@
+{
+  "date": "2026-11-18",
+  "theme": "history",
+  "subjectKey": "franzoesische-revolution",
+  "status": "published",
+  "title": "Die Französische Revolution",
+  "subtitle": "Freiheit, Gleichheit, Brüderlichkeit: wie 1789 eine Monarchie stürzte und Europa sich veränderte.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Ursachen",
+      "title": "Ein Staat in der Krise",
+      "body": "Frankreich war 1789 hoch verschuldet, unter anderem durch Kriege. Gleichzeitig ließen Missernten den Brotpreis stark steigen.\n\nDie Gesellschaft war in drei Stände geteilt: Geistliche, Adel und der Dritte Stand, also fast alle anderen. Nur der Dritte Stand zahlte nennenswert Steuern.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='a' d='M160 30 L260 170 L60 170 Z' opacity='0.25'/><rect class='b' x='145' y='40' width='30' height='25' rx='3'/><rect class='b' x='120' y='75' width='80' height='25' rx='3'/><rect class='a' x='75' y='115' width='170' height='50' rx='3'/></svg>",
+        "caption": "Die Ständepyramide: wenige oben, sehr viele unten",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "14. Juli 1789",
+      "title": "Der Sturm auf die Bastille",
+      "body": "In Paris stürmten aufgebrachte Menschen die Bastille, ein Gefängnis und Symbol königlicher Willkür.\n\nDer 14. Juli ist bis heute Frankreichs Nationalfeiertag.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='60' y='70' width='200' height='110'/><rect class='b' x='50' y='50' width='40' height='130'/><rect class='b' x='230' y='50' width='40' height='130'/><rect class='b' x='140' y='60' width='40' height='120'/><rect class='d' x='150' y='140' width='20' height='40'/><path class='a' d='M200 20 L200 60 M200 20 L240 28 L200 36' stroke='currentColor'/><rect class='a' x='200' y='18' width='38' height='18'/><circle class='c' cx='40' cy='40' r='12' opacity='0.5'/><circle class='c' cx='285' cy='30' r='14' opacity='0.5'/></svg>",
+        "caption": "Die Bastille, eine Festung mitten in Paris",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Menschenrechte",
+      "title": "Erklärung der Menschen- und Bürgerrechte",
+      "body": "Am 26. August 1789 verkündete die Nationalversammlung: Alle Menschen sind frei und gleich an Rechten geboren.\n\nMeinungsfreiheit, Schutz des Eigentums und Gewaltenteilung gehören dazu. Die Erklärung wurde zum Vorbild für viele spätere Verfassungen."
+    },
+    {
+      "tier": 1,
+      "kicker": "Motto",
+      "title": "Liberté, Égalité, Fraternité",
+      "body": "Freiheit, Gleichheit, Brüderlichkeit wurde zum Leitspruch der Revolution und ist heute das Motto der Französischen Republik.\n\nAuch die blau-weiß-rote Trikolore und die Hymne „La Marseillaise“ stammen aus dieser Zeit.",
+      "img": {
+        "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><rect width='100' height='200' fill='#002395'/><rect x='100' width='100' height='200' fill='#FFFFFF'/><rect x='200' width='100' height='200' fill='#ED2939'/><rect x='0.5' y='0.5' width='299' height='199' fill='none' stroke='#999'/></svg>",
+        "caption": "Die Trikolore",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Sommer 1789",
+      "title": "Der Dritte Stand macht Ernst",
+      "body": "Am 5. Mai 1789 trat in Versailles die Ständeversammlung zusammen. Am 17. Juni erklärten sich die Vertreter des Dritten Standes zur Nationalversammlung.\n\nIm Ballhausschwur gelobten sie, nicht auseinanderzugehen, bis Frankreich eine Verfassung hat."
+    },
+    {
+      "tier": 2,
+      "kicker": "König",
+      "title": "Vom Monarchen zum Bürger Capet",
+      "body": "1791 versuchte Ludwig XVI. mit seiner Familie zu fliehen, wurde aber in Varennes erkannt und zurückgebracht. Das Vertrauen in ihn war zerstört.\n\nIm September 1792 wurde die Republik ausgerufen. Am 21. Januar 1793 wurde der König hingerichtet."
+    },
+    {
+      "tier": 2,
+      "kicker": "Terror",
+      "title": "Die Schreckensherrschaft",
+      "body": "1793 und 1794 herrschte der Wohlfahrtsausschuss um Maximilien de Robespierre. Echte und vermeintliche Gegner der Revolution wurden verfolgt.\n\nRund 17.000 Menschen wurden offiziell zum Tode verurteilt, viele unter der Guillotine. Im Juli 1794 wurde Robespierre selbst hingerichtet.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='120' y='20' width='10' height='160'/><rect class='b' x='190' y='20' width='10' height='160'/><rect class='b' x='110' y='15' width='100' height='10'/><path class='c' d='M130 60 L190 45 L190 75 L130 75 Z'/><rect class='c' x='100' y='170' width='120' height='12'/></svg>",
+        "caption": "Die Guillotine wurde zum Symbol der Schreckensherrschaft",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Frauen",
+      "title": "Olympe de Gouges",
+      "body": "Die Menschenrechte von 1789 meinten vor allem Männer. Olympe de Gouges veröffentlichte deshalb 1791 die „Erklärung der Rechte der Frau und Bürgerin“.\n\nSie wurde 1793 hingerichtet. Das Frauenwahlrecht kam in Frankreich erst 1944."
+    },
+    {
+      "tier": 3,
+      "kicker": "Ende",
+      "title": "Napoleon übernimmt",
+      "body": "Nach dem Terror regierte ab 1795 das Direktorium, eine schwache, zerstrittene Regierung.\n\nAm 9. November 1799 (18. Brumaire) putschte General Napoleon Bonaparte. Viele sehen darin das Ende der Revolution; 1804 krönte er sich zum Kaiser."
+    },
+    {
+      "tier": 3,
+      "kicker": "Neuerungen",
+      "title": "Was blieb",
+      "body": "- Das metrische System mit Meter und Kilogramm\n- Die Abschaffung der Vorrechte des Adels\n- Bürgerliche Gleichheit vor dem Gesetz, später festgeschrieben im Code civil\n- Ein Revolutionskalender, der sich aber nicht durchsetzte"
+    },
+    {
+      "tier": 3,
+      "kicker": "Europa",
+      "title": "Wirkung über Frankreich hinaus",
+      "body": "Die Monarchien Europas fürchteten, die Revolution könnte sich ausbreiten. Ab 1792 führte Frankreich deshalb jahrelang Krieg gegen wechselnde Bündnisse dieser Staaten.\n\nDie Ideen von Volkssouveränität und Menschenrechten prägten trotzdem das 19. Jahrhundert, auch die deutsche Revolution von 1848."
+    },
+    {
+      "tier": 3,
+      "kicker": "Deutung",
+      "title": "Licht und Schatten",
+      "body": "Die Revolution gilt als Geburtsstunde der modernen Demokratie und der Menschenrechte.\n\nZugleich zeigt der Terror, wie schnell eine Freiheitsbewegung in Gewalt umschlagen kann. Über diese Doppelgesichtigkeit wird bis heute diskutiert."
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Was wurde am 14. Juli 1789 gestürmt?",
+      "options": [
+        "Die Bastille",
+        "Das Schloss Versailles",
+        "Der Louvre",
+        "Notre-Dame"
+      ],
+      "answer": 0,
+      "explain": "Der Sturm auf die Bastille gilt als Beginn der Revolution.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Der 14. Juli ist heute französischer Nationalfeiertag.",
+      "answer": true,
+      "explain": "Er erinnert an den Sturm auf die Bastille.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welche Flagge stammt aus der Zeit der Revolution?",
+      "options": [
+        "Die französische Trikolore",
+        "Die italienische Flagge",
+        "Die Flagge der Niederlande",
+        "Die Flagge Russlands"
+      ],
+      "answer": 0,
+      "explain": "Blau-Weiß-Rot in senkrechten Streifen: die Trikolore.",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><rect width='100' height='200' fill='#002395'/><rect x='100' width='100' height='200' fill='#FFFFFF'/><rect x='200' width='100' height='200' fill='#ED2939'/><rect x='0.5' y='0.5' width='299' height='199' fill='none' stroke='#999'/></svg>",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Liberté",
+          "Freiheit"
+        ],
+        [
+          "Égalité",
+          "Gleichheit"
+        ],
+        [
+          "Fraternité",
+          "Brüderlichkeit"
+        ]
+      ],
+      "explain": "Das Motto der Revolution und der heutigen Republik.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Die Ständeversammlung tritt zusammen",
+        "Sturm auf die Bastille",
+        "Hinrichtung Ludwigs XVI.",
+        "Hinrichtung Robespierres"
+      ],
+      "explain": "Mai 1789 – Juli 1789 – Januar 1793 – Juli 1794.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wo wurde die Königsfamilie 1791 auf der Flucht erkannt?",
+      "options": [
+        "In Varennes",
+        "In Marseille",
+        "In Lyon",
+        "An der Grenze zu Spanien"
+      ],
+      "answer": 0,
+      "explain": "Die gescheiterte Flucht zerstörte das Vertrauen in den König.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Olympe de Gouges forderte gleiche Rechte für Frauen.",
+      "answer": true,
+      "explain": "1791 schrieb sie die „Erklärung der Rechte der Frau und Bürgerin“.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Wofür steht diese Maschine?",
+      "options": [
+        "Die Hinrichtungen während der Schreckensherrschaft",
+        "Den Buchdruck",
+        "Die Industrialisierung",
+        "Den Bau der Bastille"
+      ],
+      "answer": 0,
+      "explain": "Die Guillotine wurde zum Symbol des Terrors 1793/94.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='120' y='20' width='10' height='160'/><rect class='b' x='190' y='20' width='10' height='160'/><rect class='b' x='110' y='15' width='100' height='10'/><path class='c' d='M130 60 L190 45 L190 75 L130 75 Z'/><rect class='c' x='100' y='170' width='120' height='12'/></svg>",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wer übernahm 1799 mit einem Staatsstreich die Macht?",
+      "options": [
+        "Napoleon Bonaparte",
+        "Robespierre",
+        "Ludwig XVIII.",
+        "Danton"
+      ],
+      "answer": 0,
+      "explain": "Am 18. Brumaire (9. November 1799) putschte Napoleon.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Der Revolutionskalender ist in Frankreich bis heute in Gebrauch.",
+      "answer": false,
+      "explain": "Er wurde eingeführt, setzte sich aber nicht durch.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Direktorium",
+          "Regierung ab 1795"
+        ],
+        [
+          "Code civil",
+          "Gleichheit vor dem Gesetz"
+        ],
+        [
+          "Metrisches System",
+          "Meter und Kilogramm"
+        ]
+      ],
+      "explain": "Drei Spuren der Revolutionszeit.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Warum standen Europas Monarchien der Revolution feindlich gegenüber?",
+      "options": [
+        "Sie fürchteten, die Revolution könnte sich ausbreiten",
+        "Sie wollten Kolonien erobern",
+        "Frankreich hatte ihnen Getreide verweigert",
+        "Sie wollten Napoleon stürzen"
+      ],
+      "answer": 0,
+      "explain": "Die Ideen der Revolution bedrohten die alten Ordnungen.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Schulden, Hunger und eine ungerechte Ständegesellschaft führten 1789 zur Revolution; Symbol ist der Sturm auf die Bastille am 14. Juli.",
+    "Die Erklärung der Menschen- und Bürgerrechte (1789) und das Motto Freiheit, Gleichheit, Brüderlichkeit wirken bis heute.",
+    "Nach Hinrichtung des Königs und der Schreckensherrschaft endete die Revolution 1799 mit Napoleons Machtübernahme."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Französische Revolution",
+      "url": "https://de.wikipedia.org/wiki/Franz%C3%B6sische_Revolution"
+    },
+    {
+      "title": "Wikipedia: Erklärung der Menschen- und Bürgerrechte",
+      "url": "https://de.wikipedia.org/wiki/Erkl%C3%A4rung_der_Menschen-_und_B%C3%BCrgerrechte"
+    },
+    {
+      "title": "Wikipedia: Olympe de Gouges",
+      "url": "https://de.wikipedia.org/wiki/Olympe_de_Gouges"
+    },
+    {
+      "title": "Britannica: French Revolution",
+      "url": "https://www.britannica.com/event/French-Revolution"
+    }
+  ]
+}

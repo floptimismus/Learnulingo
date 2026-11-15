@@ -1,0 +1,409 @@
+{
+  "date": "2026-11-15",
+  "theme": "news",
+  "subjectKey": "wochenrueckblick-2026-11-15",
+  "status": "published",
+  "title": "Wochenrückblick: Stillstand am Himmel",
+  "subtitle": "Flugchaos in den USA, Regierungsbildung in Israel, Gespräche in Abu Dhabi und Klimagipfel in Antalya – die Woche vom 8. bis 14. November.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "USA",
+      "title": "Landesweiter Startstopp",
+      "body": "Am 13. November ließ die US-Luftfahrtbehörde FAA wegen eines Kommunikationsausfalls landesweit keine Flugzeuge mehr starten. Der Stopp dauerte mehr als vier Stunden.\n\nAllein am Freitag fielen laut Medienberichten rund 8.000 bis 9.000 Flüge aus. Die Regierung machte veraltete Technik verantwortlich.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.4'/><path class='b' d='M60 120 L230 120 C260 120 270 130 270 135 C270 140 260 145 230 145 L60 145 L45 130 Z'/><path class='b' d='M130 120 L170 85 L185 85 L165 120 Z'/><path class='b' d='M60 120 L50 95 L65 95 L80 120 Z'/><circle class='a' cx='255' cy='60' r='30'/><rect class='d' x='238' y='55' width='34' height='10' rx='3'/></svg>",
+        "caption": "Stillstand: Flugzeuge bleiben am Boden",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "ABC News: Nationwide ground stop lifted",
+          "url": "https://abcnews.com/US/nationwide-ground-stop-ordered-airports-faa/story?id=138121848"
+        },
+        {
+          "title": "CBS News: What we know about the FAA ground stop",
+          "url": "https://www.cbsnews.com/news/faa-ground-stop-canceled-flights-travelers-what-we-know/"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Israel",
+      "title": "Eisenkot soll regieren",
+      "body": "Präsident Isaac Herzog beauftragte am 8. November Gadi Eisenkot mit der Regierungsbildung. Eine Mehrheit der Abgeordneten hatte ihn empfohlen.\n\nEisenkot will eine „nationale Notstandsregierung“ bilden. Eine Mehrheit im Parlament hat sein Bündnis allein aber nicht.",
+      "links": [
+        {
+          "title": "JTA: Herzog tasks Eisenkot",
+          "url": "https://www.jta.org/2026/11/08/israel/president-herzog-tasks-gadi-eisenkot-with-forming-israels-next-government"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Ukraine",
+      "title": "Gespräche in Abu Dhabi",
+      "body": "Am 10. und 11. November verhandelten Delegationen Russlands, der Ukraine und der USA in Abu Dhabi, zum ersten Mal seit Februar.\n\nEinen Durchbruch gab es nicht. Besprochen wurde unter anderem ein großer Gefangenenaustausch. Streitpunkte bleiben das Donbas-Gebiet und Sicherheitsgarantien.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='a' d='M80 120 C110 80 160 80 190 100 C210 70 250 60 270 70 C250 85 240 100 235 115 C260 120 270 135 255 140 C220 150 160 150 120 140 C100 150 80 150 60 150 C70 140 75 130 80 120 Z'/><circle class='b' cx='250' cy='78' r='3'/><path class='sb' stroke-width='3' d='M268 72 L285 70'/></svg>",
+        "caption": "Friedensgespräche ohne Durchbruch",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "Washington Post: Talks begin in Abu Dhabi",
+          "url": "https://www.washingtonpost.com/world/2026/11/10/russia-ukraine-begin-us-backed-peace-talks-abu-dhabi/"
+        },
+        {
+          "title": "Euronews: Talks enter second day",
+          "url": "https://www.euronews.com/2026/11/11/ukraine-russia-peace-talks-enter-second-day-with-territory-and-security-guarantees-in-focu"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Klima",
+      "title": "Weltklimakonferenz in Antalya",
+      "body": "Seit dem 9. November tagt die Weltklimakonferenz COP31 im türkischen Antalya, noch bis zum 20. November.\n\nAm 11. und 12. November kamen Staats- und Regierungschefs zusammen. Umstritten sind vor allem Geld für Anpassung an den Klimawandel und die Zukunft von Öl, Gas und Kohle.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='a' cx='120' cy='100' r='60' opacity='0.85'/><path class='sb' stroke-width='3' d='M60 100 H180 M120 40 C90 70 90 130 120 160 C150 130 150 70 120 40'/><rect class='c' x='220' y='40' width='16' height='100' rx='8'/><circle class='a' cx='228' cy='150' r='16'/><rect class='a' x='224' y='80' width='8' height='65'/></svg>",
+        "caption": "Weltklima auf der Tagesordnung",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "UN News: COP31 opens in Antalya",
+          "url": "https://news.un.org/en/story/2026/11/1168763"
+        },
+        {
+          "title": "NPR: Climate talks begin",
+          "url": "https://www.npr.org/2026/11/09/nx-s1-6026787/climate-talks-antalya-turkey-cop31"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Iran",
+      "title": "Trump: „Brauchen keinen Deal“",
+      "body": "Am 12. November schrieb Präsident Trump, die USA bräuchten kein Abkommen mehr mit Iran. Zuvor hatte er Fortschritte bei Gesprächen angedeutet.\n\nDer Krieg der USA und Israels gegen Iran ist im neunten Monat. Beobachter sprechen von einer Pattsituation mit vereinzelten gegenseitigen Angriffen.",
+      "links": [
+        {
+          "title": "CNBC: Trump says ‘we don’t need a deal with Iran’",
+          "url": "https://cnbc.com/2026/11/12/trump-iran-deal-hormuz-strait.html"
+        },
+        {
+          "title": "NPR: What's Trump's strategy now with Iran?",
+          "url": "https://www.npr.org/2026/11/13/g-s1-153578/whats-trumps-strategy-now-with-iran-to-keep-things-as-they-are"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Chile",
+      "title": "Streik wegen Spritpreisen",
+      "body": "In Chile legten Lkw-Fahrer mit einem landesweiten Streik das Land teilweise lahm. Grund sind stark gestiegene Treibstoffpreise.\n\nPräsident José Antonio Kast lenkte ein: Ein Gesetzentwurf soll die letzte Preiserhöhung zurücknehmen und die Preise für 90 Tage einfrieren. In Umfragen liegt er bei nur noch 24 Prozent Zustimmung.",
+      "links": [
+        {
+          "title": "UPI: Kast struggles to end truckers' strike",
+          "url": "https://www.upi.com/Top_News/World-News/2026/11/12/latam-chile-truckers-strike-fuel-prices/6231794504929"
+        },
+        {
+          "title": "NPR: Kast faces growing protests",
+          "url": "https://www.npr.org/2026/11/14/nx-s1-6040144/chile-protests-fuel-kast-students"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Gesundheit",
+      "title": "USA verlieren Masern-Status",
+      "body": "Nach Berichten vom 13. November gelten die USA nicht mehr als Land, in dem die Masern eliminiert sind. Diesen Status hatten sie seit 2000.\n\nGrund sind anhaltende Ausbrüche seit Anfang 2025. Laut der Gesundheitsbehörde CDC gab es 2026 bisher gut 5.400 bestätigte Fälle.",
+      "links": [
+        {
+          "title": "Washington Post: U.S. loses measles-elimination status",
+          "url": "https://www.washingtonpost.com/health/2026/11/13/us-loses-measles-elimination-status-erasing-landmark-achievement/"
+        },
+        {
+          "title": "CBS News: What losing the status means",
+          "url": "https://www.cbsnews.com/news/measles-elimination-status-united-states/"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Deutschland",
+      "title": "Bundestag stärkt Cybersicherheit",
+      "body": "Der Bundestag beschloss am 12. November ein Gesetz zur Stärkung der Cybersicherheit. Dafür stimmten CDU/CSU und SPD, dagegen AfD, Grüne und Linke.\n\nIn einer Aktuellen Stunde ging es außerdem um die Parlamentarische Versammlung der NATO, die vom 20. bis 23. November in Berlin tagt.",
+      "links": [
+        {
+          "title": "Bundestag: Cybersicherheitsgesetz beschlossen",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-cybersicherheit-1231534"
+        },
+        {
+          "title": "Bundestag: Debatte zur NATO-Versammlung",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-aktuelle-stunde-nato-pv-1232586"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Israel",
+      "title": "Wie es jetzt weitergeht",
+      "body": "Eisenkot hat 28 Tage Zeit, eine Koalition zu bilden; die Frist kann um 14 Tage verlängert werden.\n\nBei den Gesprächen des Präsidenten empfahlen 67 Abgeordnete Eisenkot und 46 Benjamin Netanjahu. Netanjahus Likud bleibt mit 27 Sitzen stärkste Partei. Herzog brachte auch eine Einheitsregierung ins Spiel.",
+      "links": [
+        {
+          "title": "Times of Israel: Eisenkot tasked with forming government",
+          "url": "https://www.timesofisrael.com/eisenkot-gets-nod-to-form-government-vows-unconventional-acts-in-time-of-emergency/"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Chile",
+      "title": "Woher die Wut kommt",
+      "body": "Die Regierung Kast hatte im März den Mechanismus geändert, der Preissprünge bei Benzin und Diesel abfedert. Im Juli verzichtete sie darauf, den Preisanstieg infolge des Iran-Kriegs zu dämpfen.\n\nInzwischen protestieren auch Studierende in Santiago gegen Kürzungen und hohe Lebenshaltungskosten.",
+      "links": [
+        {
+          "title": "NPR: Kast faces growing protests",
+          "url": "https://www.npr.org/2026/11/14/nx-s1-6040144/chile-protests-fuel-kast-students"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Masern",
+      "title": "Warum Impfquoten zählen",
+      "body": "Um Masern-Ausbrüche zu verhindern, gelten etwa 95 Prozent geimpfte Kinder als nötig. Bei Schulkindern in den USA lag die Quote im Schuljahr 2025/26 laut KFF bei 92,4 Prozent.\n\nUm den Status zurückzubekommen, müssen die USA die Übertragung mindestens ein Jahr lang stoppen.",
+      "links": [
+        {
+          "title": "KFF Health News: US lost measles elimination status",
+          "url": "https://kffhealthnews.org/public-health/us-measles-elimination-status-lost-outbreaks-continuous-spread-year-paho-cdc/"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Ausblick",
+      "title": "Was nächste Woche ansteht",
+      "body": "- 20. November: Die Klimakonferenz in Antalya soll enden, dann zeigt sich, worauf sich die Staaten einigen.\n- 20. bis 23. November: NATO-Parlamentarier tagen in Berlin.\n- In Israel laufen die Koalitionsgespräche weiter."
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Was legte am 13. November den Flugverkehr in den USA lahm?",
+      "options": [
+        "Ein landesweiter Startstopp nach einem Kommunikationsausfall",
+        "Ein Streik der Piloten",
+        "Ein Wirbelsturm an der Ostküste",
+        "Ein Cyberangriff auf Flughäfen"
+      ],
+      "answer": 0,
+      "explain": "Die FAA stoppte wegen eines Kommunikationsausfalls landesweit alle Starts.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.4'/><path class='b' d='M60 120 L230 120 C260 120 270 130 270 135 C270 140 260 145 230 145 L60 145 L45 130 Z'/><path class='b' d='M130 120 L170 85 L185 85 L165 120 Z'/><path class='b' d='M60 120 L50 95 L65 95 L80 120 Z'/><circle class='a' cx='255' cy='60' r='30'/><rect class='d' x='238' y='55' width='34' height='10' rx='3'/></svg>",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Gadi Eisenkot wurde mit der Regierungsbildung in Israel beauftragt.",
+      "answer": true,
+      "explain": "Präsident Herzog erteilte ihm am 8. November den Auftrag.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wo fanden die Gespräche zwischen Russland, der Ukraine und den USA statt?",
+      "options": [
+        "Abu Dhabi",
+        "Genf",
+        "Istanbul",
+        "Riad"
+      ],
+      "answer": 0,
+      "explain": "Delegationen trafen sich am 10. und 11. November in Abu Dhabi.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne Ereignis und Ort zu.",
+      "pairs": [
+        [
+          "Weltklimakonferenz COP31",
+          "Antalya"
+        ],
+        [
+          "Friedensgespräche",
+          "Abu Dhabi"
+        ],
+        [
+          "Regierungsbildung",
+          "Israel"
+        ]
+      ],
+      "explain": "Drei Schauplätze der Woche.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse der Woche in die richtige Reihenfolge.",
+      "items": [
+        "Eisenkot erhält den Auftrag zur Regierungsbildung",
+        "Gespräche in Abu Dhabi beginnen",
+        "Trump: „Wir brauchen keinen Deal mit Iran“",
+        "Landesweiter Startstopp in den USA"
+      ],
+      "explain": "8. – 10. – 12. – 13. November.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wogegen streikten die Lkw-Fahrer in Chile?",
+      "options": [
+        "Gestiegene Treibstoffpreise",
+        "Neue Mautgebühren",
+        "Längere Arbeitszeiten",
+        "Ein Fahrverbot in Santiago"
+      ],
+      "answer": 0,
+      "explain": "Auslöser waren die stark gestiegenen Preise für Benzin und Diesel.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Zu welchem Land gehört diese Flagge?",
+      "options": [
+        "Chile",
+        "Texas",
+        "Kuba",
+        "Tschechien"
+      ],
+      "answer": 0,
+      "explain": "Weiß-rot mit blauem Feld und weißem Stern: die Flagge Chiles.",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><rect width='300' height='100' fill='#FFFFFF'/><rect y='100' width='300' height='100' fill='#D52B1E'/><rect width='100' height='100' fill='#0039A6'/><polygon fill='#FFFFFF' points='50,22 57,42 78,42 61,55 67,76 50,63 33,76 39,55 22,42 43,42'/><rect x='0.5' y='0.5' width='299' height='199' fill='none' stroke='#999' stroke-width='1'/></svg>",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Die USA gelten weiterhin als masernfrei.",
+      "answer": false,
+      "explain": "Laut Berichten vom 13. November haben sie diesen Status verloren.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wie viele Tage hat Eisenkot zunächst Zeit für eine Koalition?",
+      "options": [
+        "28",
+        "7",
+        "60",
+        "100"
+      ],
+      "answer": 0,
+      "explain": "28 Tage, mit möglicher Verlängerung um 14 Tage.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Netanjahus Likud ist weiterhin die stärkste Partei im israelischen Parlament.",
+      "answer": true,
+      "explain": "Der Likud hat 27 Sitze, mehr als jede andere Partei.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "José Antonio Kast",
+          "Chile"
+        ],
+        [
+          "Isaac Herzog",
+          "Israel"
+        ],
+        [
+          "FAA",
+          "US-Luftfahrtbehörde"
+        ],
+        [
+          "COP31",
+          "Klimakonferenz"
+        ]
+      ],
+      "explain": "Personen und Institutionen der Woche.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Welche Impfquote gilt als nötig, um Masern-Ausbrüche zu verhindern?",
+      "options": [
+        "Etwa 95 Prozent",
+        "Etwa 50 Prozent",
+        "Etwa 70 Prozent",
+        "Genau 100 Prozent"
+      ],
+      "answer": 0,
+      "explain": "Die US-Quote bei Schulkindern lag zuletzt bei 92,4 Prozent.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Ein Kommunikationsausfall stoppte am 13. November für Stunden alle Starts in den USA; Tausende Flüge fielen aus.",
+    "In Israel soll Gadi Eisenkot eine Regierung bilden; in Abu Dhabi verhandelten Russland, die Ukraine und die USA ohne Durchbruch.",
+    "In Antalya läuft bis 20. November die COP31; Chile erlebt Proteste gegen hohe Spritpreise, die USA verloren ihren Masern-Status."
+  ],
+  "sources": [
+    {
+      "title": "ABC News: Nationwide ground stop lifted",
+      "url": "https://abcnews.com/US/nationwide-ground-stop-ordered-airports-faa/story?id=138121848"
+    },
+    {
+      "title": "CBS News: FAA ground stop – what we know",
+      "url": "https://www.cbsnews.com/news/faa-ground-stop-canceled-flights-travelers-what-we-know/"
+    },
+    {
+      "title": "JTA: Herzog tasks Eisenkot",
+      "url": "https://www.jta.org/2026/11/08/israel/president-herzog-tasks-gadi-eisenkot-with-forming-israels-next-government"
+    },
+    {
+      "title": "Times of Israel: Eisenkot tasked with forming government",
+      "url": "https://www.timesofisrael.com/eisenkot-gets-nod-to-form-government-vows-unconventional-acts-in-time-of-emergency/"
+    },
+    {
+      "title": "Washington Post: Russia-Ukraine talks in Abu Dhabi",
+      "url": "https://www.washingtonpost.com/world/2026/11/10/russia-ukraine-begin-us-backed-peace-talks-abu-dhabi/"
+    },
+    {
+      "title": "UN News: COP31 opens in Antalya",
+      "url": "https://news.un.org/en/story/2026/11/1168763"
+    },
+    {
+      "title": "CNBC: Trump on Iran",
+      "url": "https://cnbc.com/2026/11/12/trump-iran-deal-hormuz-strait.html"
+    },
+    {
+      "title": "NPR: Chile protests",
+      "url": "https://www.npr.org/2026/11/14/nx-s1-6040144/chile-protests-fuel-kast-students"
+    },
+    {
+      "title": "Washington Post: Measles elimination status",
+      "url": "https://www.washingtonpost.com/health/2026/11/13/us-loses-measles-elimination-status-erasing-landmark-achievement/"
+    },
+    {
+      "title": "Bundestag: Cybersicherheitsgesetz",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-cybersicherheit-1231534"
+    }
+  ]
+}

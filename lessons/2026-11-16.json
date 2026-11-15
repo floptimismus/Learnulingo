@@ -1,0 +1,301 @@
+{
+  "date": "2026-11-16",
+  "theme": "literature",
+  "subjectKey": "weimarer-klassik",
+  "status": "published",
+  "title": "Weimarer Klassik",
+  "subtitle": "Goethe, Schiller und eine kleine Residenzstadt, die zum Zentrum der deutschen Literatur wurde.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Was ist das?",
+      "title": "Die Weimarer Klassik",
+      "body": "Als Weimarer Klassik bezeichnet man die Zeit, in der Johann Wolfgang von Goethe und Friedrich Schiller in Weimar und Jena ihre großen Werke schufen, etwa von 1786 bis zu Schillers Tod 1805.\n\nSie gilt als Höhepunkt der deutschen Literaturgeschichte.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='60' y='160' width='200' height='20' opacity='0.6'/><rect class='c' x='80' y='145' width='160' height='15' opacity='0.8'/><circle class='b' cx='135' cy='55' r='16'/><path class='b' d='M115 145 L118 80 C120 72 150 72 152 80 L155 145 Z'/><circle class='b' cx='190' cy='58' r='15'/><path class='b' d='M172 145 L175 82 C177 74 203 74 205 82 L208 145 Z'/><circle class='a' cx='163' cy='92' r='8'/></svg>",
+        "caption": "Motiv nach dem Goethe-Schiller-Denkmal in Weimar (1857)",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Ideale",
+      "title": "Maß, Harmonie, Menschlichkeit",
+      "body": "Nach dem stürmischen „Sturm und Drang“ suchten Goethe und Schiller Ausgleich: Gefühl und Verstand sollten im Gleichgewicht sein.\n\nIhr Vorbild war die Antike. Ziel war der gebildete, freie und menschliche Mensch, das Ideal der „Humanität“.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='b' d='M60 70 L160 30 L260 70 Z'/><rect class='b' x='60' y='70' width='200' height='10'/><rect class='c' x='75' y='85' width='14' height='80'/><rect class='c' x='115' y='85' width='14' height='80'/><rect class='c' x='155' y='85' width='14' height='80'/><rect class='c' x='195' y='85' width='14' height='80'/><rect class='c' x='231' y='85' width='14' height='80'/><rect class='b' x='55' y='165' width='210' height='12'/><circle class='a' cx='160' cy='55' r='7'/></svg>",
+        "caption": "Die griechische Antike als Vorbild",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Freundschaft",
+      "title": "Goethe und Schiller",
+      "body": "Goethe lebte seit 1775 in Weimar, als Minister im Dienst von Herzog Carl August. Ab 1794 wurde er mit dem zehn Jahre jüngeren Schiller eng befreundet.\n\nDie beiden schrieben sich hunderte Briefe, kritisierten gegenseitig ihre Texte und arbeiteten gemeinsam an Projekten."
+    },
+    {
+      "tier": 1,
+      "kicker": "Werke",
+      "title": "Was man kennen sollte",
+      "body": "- Goethe: „Iphigenie auf Tauris“, „Wilhelm Meisters Lehrjahre“, „Faust. Der Tragödie erster Teil“\n- Schiller: „Wallenstein“, „Maria Stuart“, „Wilhelm Tell“\n- Beide: berühmte Balladen wie „Der Zauberlehrling“ (Goethe) und „Die Bürgschaft“ (Schiller)",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='60' y='130' width='200' height='50' rx='4' opacity='0.5'/><path class='a' d='M110 140 C150 80 210 40 260 25 C230 70 190 110 125 145 Z'/><path class='sb' stroke-width='3' d='M110 145 L235 40'/><path class='sb' stroke-width='2' d='M80 160 H230 M80 170 H200'/></svg>",
+        "caption": "Briefe, Dramen, Balladen",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Vorgeschichte",
+      "title": "Vom Sturm und Drang zur Klassik",
+      "body": "Als junge Autoren waren beide Stürmer und Dränger: Goethe mit „Die Leiden des jungen Werthers“ (1774), Schiller mit „Die Räuber“ (1781).\n\nGoethes Reise nach Italien (1786–1788) wurde zum Wendepunkt: Er kehrte mit einem neuen, an der Antike geschulten Kunstideal zurück."
+    },
+    {
+      "tier": 2,
+      "kicker": "1797",
+      "title": "Das Balladenjahr",
+      "body": "1797 wetteiferten Goethe und Schiller im Schreiben von Balladen. In diesem einen Jahr entstanden unter anderem „Der Zauberlehrling“, „Der Handschuh“ und „Die Kraniche des Ibykus“.\n\nViele davon lernen Schülerinnen und Schüler bis heute auswendig."
+    },
+    {
+      "tier": 2,
+      "kicker": "Theater",
+      "title": "Das Weimarer Hoftheater",
+      "body": "Goethe leitete viele Jahre das Weimarer Hoftheater. Dort wurden Schillers Dramen wie „Wallenstein“ (1799) und „Wilhelm Tell“ (1804) uraufgeführt.\n\nDie Stücke behandeln große Fragen: Freiheit, Macht, Schuld und Verantwortung.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='a' d='M90 50 C90 40 170 40 170 50 C175 110 150 150 130 150 C110 150 85 110 90 50 Z'/><path class='d' d='M105 80 Q115 72 125 80 Q115 86 105 80 Z M135 80 Q145 72 155 80 Q145 86 135 80 Z'/><path class='sb' stroke-width='3' d='M110 120 Q130 105 150 120'/><path class='b' d='M170 70 C170 60 250 60 250 70 C255 130 230 170 210 170 C190 170 165 130 170 70 Z' opacity='0.85'/><path class='d' d='M185 100 Q195 92 205 100 Q195 106 185 100 Z M215 100 Q225 92 235 100 Q225 106 215 100 Z'/><path class='sa' stroke-width='3' d='M190 140 Q210 155 230 140'/></svg>",
+        "caption": "Drama als Bühne für große Fragen",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Weimars Glanz",
+      "title": "Mehr als zwei Namen",
+      "body": "Neben Goethe und Schiller lebten auch Christoph Martin Wieland und Johann Gottfried Herder in Weimar. Zusammen nennt man sie oft das „Viergestirn“ der Klassik.\n\nGefördert wurde dieses Umfeld von Herzogin Anna Amalia und ihrem Sohn Carl August."
+    },
+    {
+      "tier": 3,
+      "kicker": "Schiller",
+      "title": "Schönheit als Weg zur Freiheit",
+      "body": "In seinen Briefen „Über die ästhetische Erziehung des Menschen“ (1795) argumentierte Schiller: Wer Kunst und Schönheit erlebt, wird zu einem freien, ausgeglichenen Menschen.\n\nSo sollte Kunst auch die Gesellschaft verbessern, ohne Gewalt wie in der Französischen Revolution."
+    },
+    {
+      "tier": 3,
+      "kicker": "Faust",
+      "title": "Goethes Lebenswerk",
+      "body": "An seinem „Faust“ arbeitete Goethe rund 60 Jahre. Der erste Teil erschien 1808, der zweite erst nach seinem Tod 1832.\n\nDer Gelehrte Faust schließt einen Pakt mit Mephisto, weil er erkennen will, „was die Welt im Innersten zusammenhält“."
+    },
+    {
+      "tier": 3,
+      "kicker": "Ende",
+      "title": "1805 und danach",
+      "body": "Schiller starb am 9. Mai 1805 in Weimar, mit nur 45 Jahren. Mit seinem Tod endet nach üblicher Einteilung die Weimarer Klassik.\n\nGoethe lebte noch bis 1832. Parallel dazu war längst die Romantik entstanden, mit ganz anderen Idealen."
+    },
+    {
+      "tier": 3,
+      "kicker": "Heute",
+      "title": "Das klassische Weimar",
+      "body": "Seit 1998 gehören Bauten des „klassischen Weimar“ zum UNESCO-Welterbe, darunter Goethes Wohnhaus und die Herzogin Anna Amalia Bibliothek.\n\nVor dem Deutschen Nationaltheater stehen Goethe und Schiller seit 1857 als Bronzedenkmal Seite an Seite.",
+      "links": [
+        {
+          "title": "Klassik Stiftung Weimar",
+          "url": "https://www.klassik-stiftung.de/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Welche beiden Dichter prägten die Weimarer Klassik?",
+      "options": [
+        "Goethe und Schiller",
+        "Heine und Fontane",
+        "Lessing und Kleist",
+        "Brecht und Mann"
+      ],
+      "answer": 0,
+      "explain": "Goethe und Schiller arbeiteten in Weimar und Jena eng zusammen.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Vorbild der Weimarer Klassik war die Kunst der Antike.",
+      "answer": true,
+      "explain": "Maß, Harmonie und Humanität nach antikem Vorbild waren die Ideale.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne das Werk seinem Autor zu.",
+      "pairs": [
+        [
+          "Wilhelm Tell",
+          "Schiller"
+        ],
+        [
+          "Faust",
+          "Goethe"
+        ],
+        [
+          "Maria Stuart",
+          "Schiller"
+        ],
+        [
+          "Iphigenie auf Tauris",
+          "Goethe"
+        ]
+      ],
+      "explain": "Zwei Dramen von Schiller, zwei Werke von Goethe.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welches Denkmal ist hier angedeutet?",
+      "options": [
+        "Das Goethe-Schiller-Denkmal in Weimar",
+        "Das Hermannsdenkmal",
+        "Das Brandenburger Tor",
+        "Die Bavaria in München"
+      ],
+      "answer": 0,
+      "explain": "Seit 1857 stehen die beiden vor dem Deutschen Nationaltheater.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='60' y='160' width='200' height='20' opacity='0.6'/><rect class='c' x='80' y='145' width='160' height='15' opacity='0.8'/><circle class='b' cx='135' cy='55' r='16'/><path class='b' d='M115 145 L118 80 C120 72 150 72 152 80 L155 145 Z'/><circle class='b' cx='190' cy='58' r='15'/><path class='b' d='M172 145 L175 82 C177 74 203 74 205 82 L208 145 Z'/><circle class='a' cx='163' cy='92' r='8'/></svg>",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "„Die Leiden des jungen Werthers“ erscheint",
+        "Goethe kommt nach Weimar",
+        "Goethe und Schiller werden Freunde",
+        "Schiller stirbt"
+      ],
+      "explain": "1774 – 1775 – 1794 – 1805.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wie nennt man das Jahr 1797, in dem viele berühmte Gedichte entstanden?",
+      "options": [
+        "Balladenjahr",
+        "Sonettjahr",
+        "Dramenjahr",
+        "Revolutionsjahr"
+      ],
+      "answer": 0,
+      "explain": "Im „Balladenjahr“ entstanden u. a. „Der Zauberlehrling“ und „Der Handschuh“.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Schillers „Wilhelm Tell“ wurde in Weimar uraufgeführt.",
+      "answer": true,
+      "explain": "Das Weimarer Hoftheater unter Goethe brachte Schillers Dramen auf die Bühne.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Welche Reise wurde für Goethe zum Wendepunkt hin zur Klassik?",
+      "options": [
+        "Die Italienreise",
+        "Eine Reise nach Amerika",
+        "Eine Fahrt nach Russland",
+        "Eine Reise nach England"
+      ],
+      "answer": 0,
+      "explain": "In Italien (1786–1788) fand er zu seinem antiken Kunstideal.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wie lange arbeitete Goethe insgesamt an seinem „Faust“?",
+      "options": [
+        "Rund 60 Jahre",
+        "Zwei Jahre",
+        "Zehn Jahre",
+        "Ein halbes Leben lang, rund 25 Jahre"
+      ],
+      "answer": 0,
+      "explain": "Der zweite Teil erschien erst nach seinem Tod 1832.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Mit Schillers Tod 1805 endet nach üblicher Einteilung die Weimarer Klassik.",
+      "answer": true,
+      "explain": "Goethe lebte zwar bis 1832, doch 1805 gilt als Schlusspunkt.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Herder und Wieland",
+          "Viergestirn mit Goethe und Schiller"
+        ],
+        [
+          "Anna Amalia",
+          "Förderin des Weimarer Hofs"
+        ],
+        [
+          "Ästhetische Erziehung",
+          "Schillers Schrift von 1795"
+        ]
+      ],
+      "explain": "Personen und Ideen rund um das klassische Weimar.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Seit wann gehört das „klassische Weimar“ zum UNESCO-Welterbe?",
+      "options": [
+        "1998",
+        "1945",
+        "1871",
+        "2015"
+      ],
+      "answer": 0,
+      "explain": "Dazu zählen u. a. Goethes Wohnhaus und die Anna Amalia Bibliothek.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Die Weimarer Klassik (etwa 1786–1805) ist die Blütezeit von Goethe und Schiller in Weimar und Jena.",
+    "Ihre Ideale waren Maß, Harmonie und Humanität nach dem Vorbild der Antike.",
+    "Zu den bekanntesten Werken gehören „Faust“, „Wilhelm Tell“, „Maria Stuart“ und die Balladen von 1797."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Weimarer Klassik",
+      "url": "https://de.wikipedia.org/wiki/Weimarer_Klassik"
+    },
+    {
+      "title": "Wikipedia: Goethe-Schiller-Denkmal",
+      "url": "https://de.wikipedia.org/wiki/Goethe-Schiller-Denkmal"
+    },
+    {
+      "title": "UNESCO: Classical Weimar",
+      "url": "https://whc.unesco.org/en/list/846"
+    },
+    {
+      "title": "Klassik Stiftung Weimar",
+      "url": "https://www.klassik-stiftung.de/"
+    }
+  ]
+}

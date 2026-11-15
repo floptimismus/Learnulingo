@@ -1,0 +1,298 @@
+{
+  "date": "2026-11-19",
+  "theme": "architecture",
+  "subjectKey": "bauhaus",
+  "status": "published",
+  "title": "Bauhaus",
+  "subtitle": "Form folgt Funktion: wie eine Kunstschule aus Weimar die moderne Architektur und das Design prägte.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "1919",
+      "title": "Eine neue Schule",
+      "body": "1919 gründete der Architekt Walter Gropius in Weimar das Staatliche Bauhaus. Kunst und Handwerk sollten wieder zusammenfinden.\n\nIn Werkstätten lernten die Studierenden Weben, Tischlern, Metallarbeit oder Wandmalerei. Am Ende stand das gemeinsame Ziel: der Bau."
+    },
+    {
+      "tier": 1,
+      "kicker": "Stil",
+      "title": "So erkennst du Bauhaus-Architektur",
+      "body": "- Klare, kubische Formen und Flachdächer\n- Große Glasflächen, oft als ganze Glaswand\n- Kein Schmuck, keine Ornamente\n- Weiße Wände, Farbe nur als gezielter Akzent",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><rect class='b' x='80' y='80' width='160' height='90'/><rect class='b' x='130' y='50' width='60' height='30'/><rect class='d' x='95' y='100' width='40' height='30'/><rect class='d' x='185' y='100' width='40' height='30'/><rect class='a' x='145' y='130' width='30' height='40'/></svg>",
+        "caption": "Kubische Formen, Flachdach, kein Ornament",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Idee",
+      "title": "Form folgt Funktion",
+      "body": "Ein Gebäude oder Gegenstand sollte so aussehen, wie es seine Aufgabe verlangt, nicht wie eine verzierte Kulisse.\n\nDie Formel „Form folgt Funktion“ stammt eigentlich vom US-Architekten Louis Sullivan, wurde aber zum Leitsatz der Moderne."
+    },
+    {
+      "tier": 1,
+      "kicker": "Dessau",
+      "title": "Das Bauhausgebäude",
+      "body": "1925 zog die Schule nach Dessau. Gropius entwarf dort ein neues Schulgebäude mit einer riesigen Glasfassade vor den Werkstätten.\n\nDas Bauhausgebäude (1926) gilt als Ikone der modernen Architektur und ist UNESCO-Welterbe.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='30' y='70' width='120' height='90'/><rect class='b' x='150' y='50' width='140' height='110'/><path class='sa' stroke-width='2' d='M160 60 H280 M160 75 H280 M160 90 H280 M160 105 H280 M160 120 H280 M160 135 H280 M160 150 H280'/><rect class='c' x='60' y='30' width='60' height='40'/><rect class='d' x='45' y='90' width='12' height='12'/><rect class='d' x='70' y='90' width='12' height='12'/><rect class='d' x='95' y='90' width='12' height='12'/><rect class='c' x='0' y='160' width='320' height='40' opacity='0.4'/></svg>",
+        "caption": "Das Bauhausgebäude in Dessau mit seiner Glasfassade",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Lehrer",
+      "title": "Berühmte Meister",
+      "body": "Am Bauhaus lehrten einige der wichtigsten Künstler ihrer Zeit: Wassily Kandinsky, Paul Klee, Lyonel Feininger und Oskar Schlemmer.\n\nDen Vorkurs, in dem alle Neuen mit Material, Farbe und Form experimentierten, prägte zunächst Johannes Itten."
+    },
+    {
+      "tier": 2,
+      "kicker": "Design",
+      "title": "Möbel für die Serienproduktion",
+      "body": "Am Bauhaus entstanden Entwürfe für die Industrie: Marcel Breuer baute 1925 einen Sessel aus gebogenem Stahlrohr, Marianne Brandt entwarf berühmte Metall-Teekannen und Lampen.\n\nViele Entwürfe werden bis heute produziert.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='sb' stroke-width='8' fill='none' d='M90 170 L90 90 L230 90 L230 170 M90 170 L230 170'/><path class='sb' stroke-width='8' fill='none' d='M110 90 L110 40 L210 40 L210 90'/><rect class='a' x='100' y='110' width='120' height='16'/><rect class='a' x='115' y='50' width='90' height='18'/></svg>",
+        "caption": "Ein Sessel aus Stahlrohr, wie ihn Marcel Breuer entwarf",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Formen",
+      "title": "Kreis, Quadrat, Dreieck",
+      "body": "Am Bauhaus experimentierte man mit Grundformen und Grundfarben. Kandinsky verband sie in einer Umfrage sogar miteinander: das Dreieck gelb, das Quadrat rot, den Kreis blau.\n\nDiese reduzierte Formensprache prägt Grafikdesign und Typografie bis heute.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='a' cx='75' cy='100' r='45'/><rect class='b' x='130' y='55' width='90' height='90'/><path class='c' d='M235 145 L280 55 L310 145 Z'/></svg>",
+        "caption": "Grundformen als Bausteine der Gestaltung",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Frauen",
+      "title": "Die Weberei",
+      "body": "Frauen durften zwar studieren, wurden aber oft in die Weberei gelenkt.\n\nGunta Stölzl machte daraus eine der erfolgreichsten Werkstätten und wurde als erste Frau Meisterin am Bauhaus."
+    },
+    {
+      "tier": 3,
+      "kicker": "Direktoren",
+      "title": "Gropius, Meyer, Mies van der Rohe",
+      "body": "Auf Gropius folgte 1928 Hannes Meyer, der stärker auf günstiges, soziales Bauen setzte. Ab 1930 leitete Ludwig Mies van der Rohe die Schule.\n\nVon Mies stammt der Leitsatz „Weniger ist mehr“ („Less is more“)."
+    },
+    {
+      "tier": 3,
+      "kicker": "Ende",
+      "title": "Vertreibung 1933",
+      "body": "Die Nationalsozialisten lehnten das Bauhaus als „undeutsch“ ab. 1932 musste es Dessau verlassen und zog als Privatschule nach Berlin.\n\n1933 löste sich die Schule unter dem Druck der neuen Machthaber auf."
+    },
+    {
+      "tier": 3,
+      "kicker": "Weltweit",
+      "title": "Das Bauhaus wandert aus",
+      "body": "Viele Bauhäusler emigrierten. Gropius lehrte an der Harvard-Universität, Mies van der Rohe baute in Chicago Hochhäuser aus Stahl und Glas.\n\nIn Tel Aviv entstanden in den 1930ern Tausende Bauten im Stil der Moderne; die „Weiße Stadt“ ist heute UNESCO-Welterbe."
+    },
+    {
+      "tier": 3,
+      "kicker": "Erbe",
+      "title": "Bauhaus heute",
+      "body": "Seit 1996 stehen Bauhausstätten in Weimar und Dessau auf der UNESCO-Welterbeliste, darunter das Bauhausgebäude und die Meisterhäuser in Dessau.\n\n2019 feierte Deutschland 100 Jahre Bauhaus; in Weimar und Dessau eröffneten neue Bauhaus-Museen.",
+      "links": [
+        {
+          "title": "Stiftung Bauhaus Dessau",
+          "url": "https://www.bauhaus-dessau.de/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wer gründete 1919 das Bauhaus?",
+      "options": [
+        "Walter Gropius",
+        "Le Corbusier",
+        "Ludwig Mies van der Rohe",
+        "Antoni Gaudí"
+      ],
+      "answer": 0,
+      "explain": "Gropius gründete die Schule in Weimar.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Typisch für Bauhaus-Architektur sind reiche Verzierungen und Ornamente.",
+      "answer": false,
+      "explain": "Bauhaus verzichtet bewusst auf Ornamente.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welches Gebäude ist hier angedeutet?",
+      "options": [
+        "Das Bauhausgebäude in Dessau",
+        "Der Kölner Dom",
+        "Das Schloss Neuschwanstein",
+        "Der Reichstag"
+      ],
+      "answer": 0,
+      "explain": "Die große Glasfassade vor den Werkstätten ist sein Markenzeichen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='30' y='70' width='120' height='90'/><rect class='b' x='150' y='50' width='140' height='110'/><path class='sa' stroke-width='2' d='M160 60 H280 M160 75 H280 M160 90 H280 M160 105 H280 M160 120 H280 M160 135 H280 M160 150 H280'/><rect class='c' x='60' y='30' width='60' height='40'/><rect class='d' x='45' y='90' width='12' height='12'/><rect class='d' x='70' y='90' width='12' height='12'/><rect class='d' x='95' y='90' width='12' height='12'/><rect class='c' x='0' y='160' width='320' height='40' opacity='0.4'/></svg>",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "1919",
+          "Gründung in Weimar"
+        ],
+        [
+          "1925",
+          "Umzug nach Dessau"
+        ],
+        [
+          "Form folgt Funktion",
+          "Leitsatz"
+        ]
+      ],
+      "explain": "Eckdaten und Leitidee des Bauhauses.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Gründung des Bauhauses in Weimar",
+        "Umzug nach Dessau",
+        "Mies van der Rohe wird Direktor",
+        "Auflösung der Schule"
+      ],
+      "explain": "1919 – 1925 – 1930 – 1933.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Woraus bestand Marcel Breuers berühmter Sessel von 1925?",
+      "options": [
+        "Gebogenes Stahlrohr",
+        "Massives Eichenholz",
+        "Kunststoff",
+        "Rattan"
+      ],
+      "answer": 0,
+      "explain": "Stahlrohr war leicht, stabil und industriell herstellbar.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='sb' stroke-width='8' fill='none' d='M90 170 L90 90 L230 90 L230 170 M90 170 L230 170'/><path class='sb' stroke-width='8' fill='none' d='M110 90 L110 40 L210 40 L210 90'/><rect class='a' x='100' y='110' width='120' height='16'/><rect class='a' x='115' y='50' width='90' height='18'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Gunta Stölzl wurde die erste Meisterin am Bauhaus.",
+      "answer": true,
+      "explain": "Sie leitete die erfolgreiche Weberei.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "match",
+      "prompt": "Ordne Person und Fach zu.",
+      "pairs": [
+        [
+          "Kandinsky",
+          "Malerei"
+        ],
+        [
+          "Marianne Brandt",
+          "Metallwerkstatt"
+        ],
+        [
+          "Johannes Itten",
+          "Vorkurs"
+        ]
+      ],
+      "explain": "Drei prägende Figuren der Bauhaus-Lehre.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Von wem stammt der Satz „Weniger ist mehr“?",
+      "options": [
+        "Ludwig Mies van der Rohe",
+        "Walter Gropius",
+        "Paul Klee",
+        "Hannes Meyer"
+      ],
+      "answer": 0,
+      "explain": "Mies van der Rohe leitete das Bauhaus ab 1930.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Das Bauhaus zog 1932 von Dessau nach Berlin.",
+      "answer": true,
+      "explain": "In Berlin bestand es kurz als Privatschule, bis 1933.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Welche Stadt besitzt die „Weiße Stadt“ mit Tausenden Bauten der Moderne?",
+      "options": [
+        "Tel Aviv",
+        "Chicago",
+        "Dessau",
+        "Barcelona"
+      ],
+      "answer": 0,
+      "explain": "Sie ist UNESCO-Welterbe.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Seit wann stehen Bauhausstätten auf der UNESCO-Welterbeliste?",
+      "options": [
+        "1996",
+        "1933",
+        "1969",
+        "2019"
+      ],
+      "answer": 0,
+      "explain": "Darunter sind Bauhausgebäude und Meisterhäuser in Dessau.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Das Bauhaus (1919–1933) wurde von Walter Gropius in Weimar gegründet und zog 1925 nach Dessau.",
+    "Erkennungszeichen: kubische Formen, Flachdächer, Glasflächen, keine Ornamente – „Form folgt Funktion“.",
+    "Nach der Schließung 1933 verbreiteten emigrierte Bauhäusler die Ideen weltweit, etwa in den USA und in Tel Aviv."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Bauhaus",
+      "url": "https://de.wikipedia.org/wiki/Bauhaus"
+    },
+    {
+      "title": "Stiftung Bauhaus Dessau",
+      "url": "https://www.bauhaus-dessau.de/"
+    },
+    {
+      "title": "UNESCO: Bauhaus and its Sites",
+      "url": "https://whc.unesco.org/en/list/729"
+    },
+    {
+      "title": "UNESCO: White City of Tel-Aviv",
+      "url": "https://whc.unesco.org/en/list/1096"
+    }
+  ]
+}

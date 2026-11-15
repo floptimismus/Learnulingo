@@ -1,0 +1,296 @@
+{
+  "date": "2026-11-21",
+  "theme": "pop",
+  "subjectKey": "the-beatles",
+  "status": "published",
+  "title": "The Beatles",
+  "subtitle": "Vier Jungs aus Liverpool, die die Popmusik für immer veränderten.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Die Band",
+      "title": "John, Paul, George und Ringo",
+      "body": "Die Beatles kamen aus Liverpool: John Lennon, Paul McCartney, George Harrison und Ringo Starr.\n\nVon 1962 bis 1970 veröffentlichten sie rund ein Dutzend Studioalben und gelten als die erfolgreichste Band der Popgeschichte.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.4'/><rect class='d' x='20' y='150' width='280' height='8'/><rect class='b' x='40' y='150' width='20' height='8'/><rect class='b' x='80' y='150' width='20' height='8'/><rect class='b' x='120' y='150' width='20' height='8'/><rect class='b' x='160' y='150' width='20' height='8'/><rect class='b' x='200' y='150' width='20' height='8'/><rect class='b' x='240' y='150' width='20' height='8'/><circle class='b' cx='70' cy='75' r='10'/><path class='b' d='M62 88 L78 88 L82 130 L74 150 L70 135 L66 150 L58 130 Z'/><circle class='b' cx='130' cy='75' r='10'/><path class='b' d='M122 88 L138 88 L142 130 L134 150 L130 135 L126 150 L118 130 Z'/><circle class='b' cx='190' cy='75' r='10'/><path class='b' d='M182 88 L198 88 L202 130 L194 150 L190 135 L186 150 L178 130 Z'/><circle class='a' cx='250' cy='75' r='10'/><path class='a' d='M242 88 L258 88 L262 130 L254 150 L250 135 L246 150 L238 130 Z'/></svg>",
+        "caption": "Vier Musiker auf dem Zebrastreifen, wie auf dem Cover von „Abbey Road“",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Hamburg",
+      "title": "Lehrjahre auf St. Pauli",
+      "body": "Bevor sie berühmt wurden, spielten die Beatles ab 1960 monatelang in Clubs auf der Hamburger Reeperbahn, etwa im Star-Club.\n\nOft standen sie viele Stunden pro Nacht auf der Bühne. Lennon sagte später, sie seien in Hamburg erwachsen geworden."
+    },
+    {
+      "tier": 1,
+      "kicker": "Beatlemania",
+      "title": "Kreischende Fans",
+      "body": "Ab 1963 löste die Band in Großbritannien eine nie dagewesene Begeisterung aus, die „Beatlemania“.\n\nIm Februar 1964 traten sie in der „Ed Sullivan Show“ im US-Fernsehen auf. Rund 73 Millionen Menschen sahen zu. Damit begann die „British Invasion“ britischer Bands in den USA."
+    },
+    {
+      "tier": 1,
+      "kicker": "Songs",
+      "title": "Hits für die Ewigkeit",
+      "body": "Die meisten Songs schrieben Lennon und McCartney, sie erschienen unter dem gemeinsamen Namen „Lennon–McCartney“. Einige Klassiker:\n\n- „She Loves You“, „Yesterday“, „Let It Be“, „Hey Jude“\n- George Harrison schrieb unter anderem „Something“ und „Here Comes the Sun“",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><ellipse class='a' cx='130' cy='135' rx='40' ry='35'/><ellipse class='a' cx='150' cy='100' rx='28' ry='24'/><circle class='b' cx='138' cy='122' r='10'/><rect class='b' x='160' y='30' width='12' height='80' transform='rotate(35 166 70)'/><rect class='b' x='195' y='22' width='22' height='14' rx='3' transform='rotate(35 206 29)'/></svg>",
+        "caption": "Gitarre, Bass und Schlagzeug: die klassische Besetzung",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Anfänge",
+      "title": "Von den Quarrymen zu den Beatles",
+      "body": "Am 6. Juli 1957 lernte John Lennon bei einem Kirchenfest in Liverpool Paul McCartney kennen. Kurz darauf stieg Paul bei Johns Band, den Quarrymen, ein; später kam George Harrison dazu.\n\nRingo Starr ersetzte 1962 den Schlagzeuger Pete Best."
+    },
+    {
+      "tier": 2,
+      "kicker": "Team",
+      "title": "Epstein und Martin",
+      "body": "Manager Brian Epstein gab der Band ein sauberes Image mit Anzügen. Produzent George Martin nahm sie bei der Plattenfirma EMI unter Vertrag.\n\nIm Oktober 1962 erschien die erste Single „Love Me Do“, aufgenommen in den Abbey Road Studios in London."
+    },
+    {
+      "tier": 2,
+      "kicker": "Studio",
+      "title": "Schluss mit Konzerten",
+      "body": "1966 gaben die Beatles ihr letztes reguläres Konzert, in San Francisco. Vor lauter Kreischen konnten sie sich auf der Bühne kaum noch hören.\n\nStattdessen experimentierten sie im Studio mit Orchestern, indischen Instrumenten und Tonbandschleifen.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='b' cx='160' cy='100' r='75'/><circle class='sc' stroke-width='1' cx='160' cy='100' r='60'/><circle class='sc' stroke-width='1' cx='160' cy='100' r='45'/><circle class='a' cx='160' cy='100' r='22'/><circle class='d' cx='160' cy='100' r='4'/></svg>",
+        "caption": "Die Langspielplatte wurde zum Kunstwerk",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "1967",
+      "title": "„Sgt. Pepper's Lonely Hearts Club Band“",
+      "body": "1967 erschien „Sgt. Pepper's Lonely Hearts Club Band“, ein Album, das wie ein zusammenhängendes Werk klingt, mit einem bunten, berühmten Cover.\n\nEs gilt als Meilenstein: Pop wurde damit zur ernst genommenen Kunstform."
+    },
+    {
+      "tier": 3,
+      "kicker": "Dach",
+      "title": "Das letzte Konzert",
+      "body": "Am 30. Januar 1969 spielten die Beatles überraschend auf dem Dach ihres Firmensitzes in London, bis die Polizei kam.\n\nEs war ihr letzter gemeinsamer Live-Auftritt. Im selben Jahr erschien „Abbey Road“ mit dem berühmten Zebrastreifen-Cover."
+    },
+    {
+      "tier": 3,
+      "kicker": "Trennung",
+      "title": "Das Ende 1970",
+      "body": "Streit über Geld, Management und musikalische Richtung zerrieb die Band. Im April 1970 machte Paul McCartney die Trennung öffentlich.\n\nAlle vier machten danach Solokarriere. John Lennon wurde 1980 in New York erschossen, George Harrison starb 2001."
+    },
+    {
+      "tier": 3,
+      "kicker": "Nachklang",
+      "title": "„Now and Then“",
+      "body": "2023 erschien mit „Now and Then“ der „letzte Beatles-Song“. Grundlage war ein altes Demo von John Lennon.\n\nMithilfe von Software, die Stimme und Klavier voneinander trennte, vollendeten McCartney und Starr das Lied. Es gewann 2025 einen Grammy."
+    },
+    {
+      "tier": 3,
+      "kicker": "Wirkung",
+      "title": "Warum die Beatles so wichtig sind",
+      "body": "Die Beatles schrieben ihre Songs selbst, nutzten das Studio als Instrument und machten das Album zur Kunstform.\n\nViele spätere Bands nennen sie als Vorbild. „Yesterday“ gehört zu den meistgecoverten Songs der Musikgeschichte.",
+      "links": [
+        {
+          "title": "The Beatles (offizielle Seite)",
+          "url": "https://www.thebeatles.com/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Aus welcher Stadt stammen die Beatles?",
+      "options": [
+        "Liverpool",
+        "London",
+        "Manchester",
+        "Hamburg"
+      ],
+      "answer": 0,
+      "explain": "Alle vier wuchsen in Liverpool auf.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu: Wer gehörte zu den Beatles?",
+      "pairs": [
+        [
+          "John",
+          "Lennon"
+        ],
+        [
+          "Paul",
+          "McCartney"
+        ],
+        [
+          "George",
+          "Harrison"
+        ],
+        [
+          "Ringo",
+          "Starr"
+        ]
+      ],
+      "explain": "Die vier Beatles.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Vor ihrem Durchbruch spielten die Beatles in Hamburger Clubs.",
+      "answer": true,
+      "explain": "Ab 1960 traten sie auf der Reeperbahn auf, etwa im Star-Club.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Auf welches Album-Cover spielt dieses Bild an?",
+      "options": [
+        "„Abbey Road“",
+        "„Sgt. Pepper's Lonely Hearts Club Band“",
+        "„Let It Be“",
+        "„Revolver“"
+      ],
+      "answer": 0,
+      "explain": "Die vier überqueren einen Zebrastreifen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.4'/><rect class='d' x='20' y='150' width='280' height='8'/><rect class='b' x='40' y='150' width='20' height='8'/><rect class='b' x='80' y='150' width='20' height='8'/><rect class='b' x='120' y='150' width='20' height='8'/><rect class='b' x='160' y='150' width='20' height='8'/><rect class='b' x='200' y='150' width='20' height='8'/><rect class='b' x='240' y='150' width='20' height='8'/><circle class='b' cx='70' cy='75' r='10'/><path class='b' d='M62 88 L78 88 L82 130 L74 150 L70 135 L66 150 L58 130 Z'/><circle class='b' cx='130' cy='75' r='10'/><path class='b' d='M122 88 L138 88 L142 130 L134 150 L130 135 L126 150 L118 130 Z'/><circle class='b' cx='190' cy='75' r='10'/><path class='b' d='M182 88 L198 88 L202 130 L194 150 L190 135 L186 150 L178 130 Z'/><circle class='a' cx='250' cy='75' r='10'/><path class='a' d='M242 88 L258 88 L262 130 L254 150 L250 135 L246 150 L238 130 Z'/></svg>",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Lennon lernt McCartney kennen",
+        "„Love Me Do“ erscheint",
+        "Auftritt in der „Ed Sullivan Show“",
+        "„Sgt. Pepper“ erscheint"
+      ],
+      "explain": "1957 – 1962 – 1964 – 1967.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wen ersetzte Ringo Starr 1962 am Schlagzeug?",
+      "options": [
+        "Pete Best",
+        "Stuart Sutcliffe",
+        "Brian Epstein",
+        "George Martin"
+      ],
+      "answer": 0,
+      "explain": "Pete Best war der Schlagzeuger der Hamburger Jahre.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Nach 1966 gaben die Beatles keine regulären Konzerte mehr.",
+      "answer": true,
+      "explain": "Sie konzentrierten sich ganz auf die Arbeit im Studio.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "In welchen Studios entstanden die meisten Beatles-Aufnahmen?",
+      "options": [
+        "Abbey Road Studios",
+        "Sun Studio",
+        "Hansa Studios",
+        "Motown"
+      ],
+      "answer": 0,
+      "explain": "Die Londoner Studios von EMI wurden durch die Beatles weltberühmt.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wo spielten die Beatles am 30. Januar 1969 ihr letztes Konzert?",
+      "options": [
+        "Auf dem Dach ihres Firmensitzes in London",
+        "Im Star-Club in Hamburg",
+        "Im Shea Stadium",
+        "Im Cavern Club"
+      ],
+      "answer": 0,
+      "explain": "Das „Rooftop Concert“ endete, als die Polizei kam.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "„Now and Then“ basiert auf einem alten Demo von John Lennon.",
+      "answer": true,
+      "explain": "Software trennte Stimme und Klavier; McCartney und Starr vollendeten das Lied 2023.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Brian Epstein",
+          "Manager"
+        ],
+        [
+          "George Martin",
+          "Produzent"
+        ],
+        [
+          "Something",
+          "Song von George Harrison"
+        ]
+      ],
+      "explain": "Wichtige Personen und Werke.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wer machte im April 1970 die Trennung der Beatles öffentlich?",
+      "options": [
+        "Paul McCartney",
+        "John Lennon",
+        "Ringo Starr",
+        "George Harrison"
+      ],
+      "answer": 0,
+      "explain": "Damit endete die Band offiziell.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Die Beatles aus Liverpool (Lennon, McCartney, Harrison, Starr) gelten als erfolgreichste Band der Popgeschichte.",
+    "Nach Lehrjahren in Hamburg lösten sie ab 1963 die Beatlemania aus und eroberten 1964 die USA.",
+    "Ab 1966 arbeiteten sie nur noch im Studio; Alben wie „Sgt. Pepper“ machten Pop zur Kunstform. 1970 trennte sich die Band."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: The Beatles",
+      "url": "https://de.wikipedia.org/wiki/The_Beatles"
+    },
+    {
+      "title": "Wikipedia: Now and Then (Beatles-Lied)",
+      "url": "https://de.wikipedia.org/wiki/Now_and_Then_(Lied)"
+    },
+    {
+      "title": "The Beatles (offizielle Seite)",
+      "url": "https://www.thebeatles.com/"
+    },
+    {
+      "title": "Abbey Road Studios",
+      "url": "https://www.abbeyroad.com/"
+    }
+  ]
+}

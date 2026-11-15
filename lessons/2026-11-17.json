@@ -1,0 +1,296 @@
+{
+  "date": "2026-11-17",
+  "theme": "geography",
+  "subjectKey": "Island",
+  "status": "published",
+  "title": "Island",
+  "subtitle": "Feuer und Eis im Nordatlantik: ein Land auf der Naht zweier Kontinentalplatten.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Steckbrief",
+      "title": "Island auf einen Blick",
+      "body": "- Hauptstadt: Reykjavík\n- Einwohner: knapp 400.000, davon rund zwei Drittel im Großraum Reykjavík\n- Fläche: rund 103.000 km², etwas weniger als ein Drittel Deutschlands\n- Sprache: Isländisch\n- Währung: Isländische Krone"
+    },
+    {
+      "tier": 1,
+      "kicker": "Flagge",
+      "title": "Rotes Kreuz auf Blau",
+      "body": "Die Flagge zeigt ein rotes, weiß umrandetes skandinavisches Kreuz auf blauem Grund.\n\nDie Farben werden oft so gedeutet: Blau für Meer und Himmel, Weiß für Eis und Schnee, Rot für das Feuer der Vulkane.",
+      "img": {
+        "svg": "<svg viewBox='0 0 250 180' xmlns='http://www.w3.org/2000/svg'><rect width='250' height='180' fill='#02529C'/><rect x='70' width='40' height='180' fill='#FFFFFF'/><rect y='70' width='250' height='40' fill='#FFFFFF'/><rect x='80' width='20' height='180' fill='#DC1E35'/><rect y='80' width='250' height='20' fill='#DC1E35'/></svg>",
+        "caption": "Die Flagge Islands",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Feuer",
+      "title": "Ein Land voller Vulkane",
+      "body": "Island liegt auf dem Mittelatlantischen Rücken. Hier driften die Nordamerikanische und die Eurasische Platte jedes Jahr um rund zwei Zentimeter auseinander.\n\nDeshalb gibt es auf Island viele aktive Vulkane, heiße Quellen und Erdbeben.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='20' y='60' width='120' height='100' opacity='0.6'/><rect class='c' x='180' y='60' width='120' height='100' opacity='0.6'/><path class='sa' stroke-width='4' d='M160 50 L155 80 L165 100 L155 130 L162 170'/><path class='sb' stroke-width='4' d='M110 110 L70 110 M80 100 L70 110 L80 120'/><path class='sb' stroke-width='4' d='M210 110 L250 110 M240 100 L250 110 L240 120'/></svg>",
+        "caption": "Die Platten driften auseinander, dazwischen steigt Magma auf",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Eis",
+      "title": "Gletscher und Polarlicht",
+      "body": "Rund ein Zehntel der Insel ist von Gletschern bedeckt. Der größte, der Vatnajökull, ist zugleich einer der größten Gletscher Europas.\n\nIm Winter sind über Island oft Polarlichter zu sehen."
+    },
+    {
+      "tier": 2,
+      "kicker": "Geschichte",
+      "title": "Wikinger und ein uraltes Parlament",
+      "body": "Ab dem 9. Jahrhundert besiedelten vor allem Norweger die Insel. Um 930 trafen sie sich erstmals zum Althing in Þingvellir.\n\nDas Althing gilt als eines der ältesten Parlamente der Welt. Þingvellir ist heute Nationalpark und UNESCO-Welterbe."
+    },
+    {
+      "tier": 2,
+      "kicker": "Unabhängigkeit",
+      "title": "Von Dänemark zur Republik",
+      "body": "Jahrhundertelang gehörte Island zu Norwegen und dann zu Dänemark. Am 17. Juni 1944 wurde die Republik ausgerufen; der Tag ist heute Nationalfeiertag.\n\nIsland hat keine eigene Armee, ist aber seit 1949 Gründungsmitglied der NATO. Der EU gehört es nicht an."
+    },
+    {
+      "tier": 2,
+      "kicker": "Energie",
+      "title": "Heizen mit Erdwärme",
+      "body": "Fast der gesamte Strom stammt aus Wasserkraft und Erdwärme. Rund neun von zehn Haushalten werden mit Erdwärme geheizt.\n\nDas Wort „Geysir“ stammt übrigens aus Island: Der Große Geysir gab allen Springquellen ihren Namen. Der benachbarte Strokkur bricht alle paar Minuten aus.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='160' width='320' height='40' opacity='0.5'/><ellipse class='b' cx='160' cy='160' rx='40' ry='8'/><path class='a' d='M150 160 C145 120 140 70 155 30 C165 70 170 120 170 160 Z' opacity='0.85'/><circle class='c' cx='140' cy='40' r='14' opacity='0.5'/><circle class='c' cx='178' cy='30' r='16' opacity='0.5'/></svg>",
+        "caption": "Ein Geysir schleudert heißes Wasser in die Luft",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Namen",
+      "title": "Sohn oder Tochter",
+      "body": "Die meisten Isländer haben keinen Familiennamen, sondern einen Vaternamen: Die Tochter von Jón heißt zum Beispiel Jónsdóttir, sein Sohn Jónsson.\n\nIm Telefonbuch wird deshalb nach Vornamen sortiert."
+    },
+    {
+      "tier": 3,
+      "kicker": "Ausbrüche",
+      "title": "Eyjafjallajökull und Reykjanes",
+      "body": "2010 legte die Aschewolke des Vulkans Eyjafjallajökull tagelang große Teile des europäischen Flugverkehrs lahm.\n\nSeit 2021 bricht es auf der Halbinsel Reykjanes immer wieder aus. Der Ort Grindavík wurde im November 2023 evakuiert.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M40 180 L130 70 L150 70 L240 180 Z'/><path class='a' d='M130 70 C125 50 140 40 140 25 C150 40 160 45 150 70 Z'/><path class='sa' stroke-width='5' d='M138 72 C130 110 120 140 105 178'/><circle class='c' cx='170' cy='30' r='14' opacity='0.6'/><circle class='c' cx='190' cy='18' r='10' opacity='0.5'/></svg>",
+        "caption": "Ein Vulkanausbruch mit Lavastrom",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 3,
+      "kicker": "Literatur",
+      "title": "Die Sagas",
+      "body": "Im 13. Jahrhundert schrieben Isländer die Sagas nieder: Erzählungen über die ersten Siedler, Familienfehden und Reisen der Wikinger.\n\nDie Sprache hat sich seitdem so wenig verändert, dass Isländer die alten Texte heute noch weitgehend lesen können."
+    },
+    {
+      "tier": 3,
+      "kicker": "Gleichberechtigung",
+      "title": "Ein Land der Frauenrechte",
+      "body": "Am 24. Oktober 1975 legten die meisten Frauen Islands für einen Tag die Arbeit nieder, um ihre Bedeutung zu zeigen.\n\n1980 wurde Vigdís Finnbogadóttir gewählt: das erste in einer allgemeinen Wahl gewählte weibliche Staatsoberhaupt der Welt."
+    },
+    {
+      "tier": 3,
+      "kicker": "Reisen",
+      "title": "Die Ringstraße",
+      "body": "Die Ringstraße (Route 1) führt auf rund 1.300 Kilometern einmal um die Insel, vorbei an Wasserfällen, Gletschern und schwarzen Lavastränden.\n\nDer Tourismus ist heute einer der wichtigsten Wirtschaftszweige, neben Fischerei und Aluminiumproduktion."
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wie heißt die Hauptstadt Islands?",
+      "options": [
+        "Reykjavík",
+        "Akureyri",
+        "Oslo",
+        "Tórshavn"
+      ],
+      "answer": 0,
+      "explain": "Im Großraum Reykjavík leben rund zwei Drittel der Einwohner.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Zu welchem Land gehört diese Flagge?",
+      "options": [
+        "Island",
+        "Norwegen",
+        "Färöer",
+        "Finnland"
+      ],
+      "answer": 0,
+      "explain": "Rot mit weißem Rand auf Blau: Island. Norwegens Flagge hat einen roten Grund.",
+      "svg": "<svg viewBox='0 0 250 180' xmlns='http://www.w3.org/2000/svg'><rect width='250' height='180' fill='#02529C'/><rect x='70' width='40' height='180' fill='#FFFFFF'/><rect y='70' width='250' height='40' fill='#FFFFFF'/><rect x='80' width='20' height='180' fill='#DC1E35'/><rect y='80' width='250' height='20' fill='#DC1E35'/></svg>",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Island liegt an der Grenze zwischen zwei Kontinentalplatten.",
+      "answer": true,
+      "explain": "Die Nordamerikanische und die Eurasische Platte driften dort auseinander.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Hauptstadt",
+          "Reykjavík"
+        ],
+        [
+          "Sprache",
+          "Isländisch"
+        ],
+        [
+          "Größter Gletscher",
+          "Vatnajökull"
+        ]
+      ],
+      "explain": "Drei Eckdaten zu Island.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Erstes Althing in Þingvellir",
+        "Ausrufung der Republik",
+        "Island tritt der NATO bei",
+        "Ausbruch des Eyjafjallajökull"
+      ],
+      "explain": "930 – 1944 – 1949 – 2010.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Woher stammt das Wort „Geysir“?",
+      "options": [
+        "Von einer heißen Quelle in Island",
+        "Aus dem Lateinischen",
+        "Von einem Forscher namens Geyser",
+        "Aus dem Englischen"
+      ],
+      "answer": 0,
+      "explain": "Der Große Geysir gab allen Springquellen ihren Namen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='160' width='320' height='40' opacity='0.5'/><ellipse class='b' cx='160' cy='160' rx='40' ry='8'/><path class='a' d='M150 160 C145 120 140 70 155 30 C165 70 170 120 170 160 Z' opacity='0.85'/><circle class='c' cx='140' cy='40' r='14' opacity='0.5'/><circle class='c' cx='178' cy='30' r='16' opacity='0.5'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Island ist Mitglied der Europäischen Union.",
+      "answer": false,
+      "explain": "Island gehört nicht zur EU, ist aber NATO-Gründungsmitglied.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wie hieße die Tochter eines Mannes namens Jón?",
+      "options": [
+        "Jónsdóttir",
+        "Jónsson",
+        "Jónsen",
+        "Jónova"
+      ],
+      "answer": 0,
+      "explain": "Isländer tragen meist einen Vaternamen statt eines Familiennamens.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Was verursachte 2010 Chaos im europäischen Flugverkehr?",
+      "options": [
+        "Die Aschewolke des Eyjafjallajökull",
+        "Ein Streik der Fluglotsen",
+        "Ein Sturm über Island",
+        "Ein Computerfehler"
+      ],
+      "answer": 0,
+      "explain": "Die Asche legte tagelang große Teile des Luftraums lahm.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Vigdís Finnbogadóttir war das erste in einer allgemeinen Wahl gewählte weibliche Staatsoberhaupt der Welt.",
+      "answer": true,
+      "explain": "Sie wurde 1980 Präsidentin Islands.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Sagas",
+          "Mittelalterliche Erzählungen"
+        ],
+        [
+          "Grindavík",
+          "Evakuiert 2023"
+        ],
+        [
+          "Route 1",
+          "Ringstraße um die Insel"
+        ],
+        [
+          "17. Juni",
+          "Nationalfeiertag"
+        ]
+      ],
+      "explain": "Kultur, Natur und Geschichte Islands.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wie viele Haushalte in Island heizen ungefähr mit Erdwärme?",
+      "options": [
+        "Rund neun von zehn",
+        "Rund einer von zehn",
+        "Etwa die Hälfte",
+        "Keiner"
+      ],
+      "answer": 0,
+      "explain": "Erdwärme und Wasserkraft liefern fast die gesamte Energie für Strom und Wärme.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Island liegt auf dem Mittelatlantischen Rücken, daher die vielen Vulkane, Geysire und heißen Quellen.",
+    "Das Althing (um 930) gilt als eines der ältesten Parlamente der Welt; seit 1944 ist Island eine Republik.",
+    "Strom und Wärme stammen fast vollständig aus Wasserkraft und Erdwärme."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Island",
+      "url": "https://de.wikipedia.org/wiki/Island"
+    },
+    {
+      "title": "Wikipedia: Althing",
+      "url": "https://de.wikipedia.org/wiki/Althing"
+    },
+    {
+      "title": "UNESCO: Þingvellir National Park",
+      "url": "https://whc.unesco.org/en/list/1152"
+    },
+    {
+      "title": "Visit Iceland",
+      "url": "https://www.visiticeland.com/"
+    }
+  ]
+}

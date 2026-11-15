@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-20",
+  "theme": "art",
+  "subjectKey": "renaissance-malerei",
+  "status": "published",
+  "title": "Renaissance",
+  "subtitle": "Die „Wiedergeburt“ der Antike: wie Florenz, Rom und Venedig die Kunst neu erfanden.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Begriff",
+      "title": "Wiedergeburt der Antike",
+      "body": "Renaissance heißt „Wiedergeburt“. Gemeint ist die Wiederentdeckung der antiken Kunst und Philosophie ab dem 15. Jahrhundert, ausgehend von Italien, vor allem von Florenz.\n\nDer Mensch rückte in den Mittelpunkt: Diese Haltung nennt man Humanismus."
+    },
+    {
+      "tier": 1,
+      "kicker": "Technik",
+      "title": "Die Zentralperspektive",
+      "body": "Renaissance-Maler lernten, Räume auf der flachen Leinwand täuschend echt darzustellen. Alle Linien in die Tiefe laufen auf einen Fluchtpunkt zu.\n\nDie Regeln dafür untersuchte der Architekt Filippo Brunelleschi in Florenz.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M0 200 L160 90 L320 200 Z' opacity='0.4'/><path class='sb' stroke-width='2' d='M0 200 L160 90 L320 200 M60 200 L160 90 M260 200 L160 90 M110 200 L160 90 M210 200 L160 90'/><path class='sb' stroke-width='2' d='M50 165 H270 M95 135 H225 M125 115 H195'/><circle class='a' cx='160' cy='90' r='6'/><rect class='b' x='20' y='40' width='40' height='130'/><rect class='b' x='260' y='40' width='40' height='130'/></svg>",
+        "caption": "Alle Fluchtlinien treffen sich in einem Punkt",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Meister",
+      "title": "Die großen Drei",
+      "body": "Die Hochrenaissance um 1500 prägten vor allem drei Künstler:\n\n- Leonardo da Vinci: „Mona Lisa“, „Das Abendmahl“\n- Michelangelo: „David“, die Decke der Sixtinischen Kapelle\n- Raffael: „Die Schule von Athen“"
+    },
+    {
+      "tier": 1,
+      "kicker": "Ikone",
+      "title": "Die Mona Lisa",
+      "body": "Leonardo begann das Bildnis um 1503. Berühmt sind das rätselhafte Lächeln und die weichen, verschwimmenden Übergänge, das sogenannte Sfumato.\n\nHeute hängt das Bild im Louvre in Paris und gehört zu den meistbesuchten Kunstwerken der Welt.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='90' y='20' width='140' height='170' rx='6' opacity='0.5'/><ellipse class='b' cx='160' cy='80' rx='30' ry='38'/><path class='b' d='M110 190 C115 140 135 120 160 118 C185 120 205 140 210 190 Z'/><path class='sa' stroke-width='3' d='M148 98 Q160 104 172 98'/><path class='c' d='M95 60 C110 40 120 120 100 130 Z' opacity='0.6'/></svg>",
+        "caption": "Motiv nach Leonardos „Mona Lisa“",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Florenz",
+      "title": "Kunst und Geld",
+      "body": "Reiche Familien wie die Medici in Florenz förderten Künstler, Gelehrte und Architekten. Später wurden die Päpste in Rom zu den wichtigsten Auftraggebern.\n\nKunst war Ausdruck von Macht, Frömmigkeit und Bildung zugleich."
+    },
+    {
+      "tier": 2,
+      "kicker": "Botticelli",
+      "title": "Die Geburt der Venus",
+      "body": "Um 1485 malte Sandro Botticelli die Liebesgöttin Venus, die auf einer Muschel an Land treibt. Ein Motiv aus der antiken Mythologie, groß und prachtvoll gemalt, war damals neu.\n\nDas Bild hängt in den Uffizien in Florenz.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M0 140 C60 120 120 160 180 140 S280 120 320 140 V200 H0 Z' opacity='0.5'/><path class='a' d='M110 175 C130 150 190 150 210 175 Z'/><path class='a' d='M120 175 Q160 110 200 175' opacity='0.6'/><circle class='b' cx='160' cy='70' r='12'/><path class='b' d='M150 85 C145 110 150 140 155 160 L165 160 C170 140 175 110 170 85 Z'/><path class='sa' stroke-width='3' d='M148 66 C130 80 135 120 140 140'/></svg>",
+        "caption": "Motiv nach Botticellis „Geburt der Venus“",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Michelangelo",
+      "title": "Bildhauer und Maler",
+      "body": "Michelangelo schuf zwischen 1501 und 1504 den über fünf Meter hohen „David“ aus einem einzigen Marmorblock.\n\nVon 1508 bis 1512 bemalte er die Decke der Sixtinischen Kapelle im Vatikan, darunter die berühmte „Erschaffung Adams“.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='120' y='170' width='80' height='20'/><circle class='b' cx='160' cy='40' r='14'/><path class='b' d='M145 58 C135 80 140 110 145 120 L140 170 L152 170 L160 125 L168 170 L180 170 L175 120 C180 110 185 80 175 58 Z'/><path class='sb' stroke-width='5' d='M175 62 L190 40'/></svg>",
+        "caption": "Motiv nach Michelangelos „David“",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Raffael",
+      "title": "Die Schule von Athen",
+      "body": "Für den Papst malte Raffael 1509 bis 1511 im Vatikan ein Fresko mit den großen Philosophen der Antike, in der Mitte Platon und Aristoteles.\n\nDas Bild verbindet perfekte Perspektive mit harmonischer Ordnung: typisch für die Hochrenaissance."
+    },
+    {
+      "tier": 3,
+      "kicker": "Frühzeit",
+      "title": "Masaccio und die Dreifaltigkeit",
+      "body": "Um 1427 malte Masaccio in Florenz ein Fresko der Heiligen Dreifaltigkeit, das als eines der ersten Gemälde mit konsequenter Zentralperspektive gilt.\n\nLeon Battista Alberti schrieb die Regeln 1435 in seinem Traktat „Über die Malerei“ nieder."
+    },
+    {
+      "tier": 3,
+      "kicker": "Norden",
+      "title": "Renaissance nördlich der Alpen",
+      "body": "Auch im Norden blühte die Kunst. Jan van Eyck vollendete 1432 den Genter Altar und perfektionierte die Ölmalerei.\n\nAlbrecht Dürer aus Nürnberg reiste nach Venedig und brachte die italienischen Ideen nach Deutschland; berühmt ist sein Selbstbildnis von 1500."
+    },
+    {
+      "tier": 3,
+      "kicker": "Venedig",
+      "title": "Die Farbe der Lagunenstadt",
+      "body": "In Venedig malten Künstler wie Giovanni Bellini und Tizian mit leuchtenden Farben und weichem Licht.\n\nWährend Florenz für Zeichnung und Linie stand, galt Venedig als Stadt der Farbe."
+    },
+    {
+      "tier": 3,
+      "kicker": "Wirkung",
+      "title": "Vom Universalgenie zur Moderne",
+      "body": "Leonardo forschte auch als Ingenieur und Anatom: Er gilt als Inbegriff des „Universalgenies“.\n\nNach der Hochrenaissance folgte ab etwa 1520 der Manierismus. Der Buchdruck verbreitete die Ideen der Renaissance in ganz Europa.",
+      "links": [
+        {
+          "title": "Uffizien Florenz",
+          "url": "https://www.uffizi.it/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Was bedeutet das Wort „Renaissance“?",
+      "options": [
+        "Wiedergeburt",
+        "Erneuerung der Kirche",
+        "Neue Welt",
+        "Goldenes Zeitalter"
+      ],
+      "answer": 0,
+      "explain": "Gemeint ist die Wiedergeburt der Antike.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Bei der Zentralperspektive laufen die Linien in die Tiefe auf einen Fluchtpunkt zu.",
+      "answer": true,
+      "explain": "So entsteht auf der flachen Fläche der Eindruck eines Raumes.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne Künstler und Werk zu.",
+      "pairs": [
+        [
+          "Leonardo da Vinci",
+          "Mona Lisa"
+        ],
+        [
+          "Michelangelo",
+          "David"
+        ],
+        [
+          "Raffael",
+          "Die Schule von Athen"
+        ]
+      ],
+      "explain": "Die drei großen Meister der Hochrenaissance.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welche Technik zeigt dieses Bild?",
+      "options": [
+        "Zentralperspektive",
+        "Pointillismus",
+        "Collage",
+        "Kubismus"
+      ],
+      "answer": 0,
+      "explain": "Alle Fluchtlinien treffen sich in einem Punkt.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M0 200 L160 90 L320 200 Z' opacity='0.4'/><path class='sb' stroke-width='2' d='M0 200 L160 90 L320 200 M60 200 L160 90 M260 200 L160 90 M110 200 L160 90 M210 200 L160 90'/><path class='sb' stroke-width='2' d='M50 165 H270 M95 135 H225 M125 115 H195'/><circle class='a' cx='160' cy='90' r='6'/><rect class='b' x='20' y='40' width='40' height='130'/><rect class='b' x='260' y='40' width='40' height='130'/></svg>",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Werke in die Reihenfolge ihrer Entstehung.",
+      "items": [
+        "Botticellis „Geburt der Venus“",
+        "Michelangelos „David“ ist fertig",
+        "Raffaels „Schule von Athen“ ist fertig",
+        "Die Decke der Sixtinischen Kapelle ist fertig"
+      ],
+      "explain": "Um 1485 – 1504 – 1511 – 1512.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Welche Familie förderte in Florenz viele Künstler?",
+      "options": [
+        "Die Medici",
+        "Die Habsburger",
+        "Die Borgia",
+        "Die Fugger"
+      ],
+      "answer": 0,
+      "explain": "Die Medici waren die wichtigsten Mäzene in Florenz.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Welches Gemälde ist hier angedeutet?",
+      "options": [
+        "Botticellis „Geburt der Venus“",
+        "Leonardos „Abendmahl“",
+        "Raffaels „Schule von Athen“",
+        "Dürers Selbstbildnis"
+      ],
+      "answer": 0,
+      "explain": "Venus treibt auf einer Muschel an Land.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M0 140 C60 120 120 160 180 140 S280 120 320 140 V200 H0 Z' opacity='0.5'/><path class='a' d='M110 175 C130 150 190 150 210 175 Z'/><path class='a' d='M120 175 Q160 110 200 175' opacity='0.6'/><circle class='b' cx='160' cy='70' r='12'/><path class='b' d='M150 85 C145 110 150 140 155 160 L165 160 C170 140 175 110 170 85 Z'/><path class='sa' stroke-width='3' d='M148 66 C130 80 135 120 140 140'/></svg>",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Michelangelo bemalte die Decke der Sixtinischen Kapelle.",
+      "answer": true,
+      "explain": "Er arbeitete von 1508 bis 1512 daran.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Welcher Künstler brachte die Ideen der Renaissance nach Deutschland?",
+      "options": [
+        "Albrecht Dürer",
+        "Caspar David Friedrich",
+        "Carl Spitzweg",
+        "Max Liebermann"
+      ],
+      "answer": 0,
+      "explain": "Dürer reiste nach Venedig und lebte in Nürnberg.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Masaccios Dreifaltigkeits-Fresko gilt als frühes Beispiel konsequenter Zentralperspektive.",
+      "answer": true,
+      "explain": "Es entstand um 1427 in Florenz.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Jan van Eyck",
+          "Genter Altar"
+        ],
+        [
+          "Tizian",
+          "Venedig"
+        ],
+        [
+          "Alberti",
+          "Traktat über die Malerei"
+        ],
+        [
+          "Manierismus",
+          "Stil nach der Hochrenaissance"
+        ]
+      ],
+      "explain": "Namen und Begriffe rund um die Renaissance.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wofür stand Venedig im Vergleich zu Florenz?",
+      "options": [
+        "Für Farbe und Licht",
+        "Für strenge Linien",
+        "Für Bildhauerei",
+        "Für Holzschnitte"
+      ],
+      "answer": 0,
+      "explain": "Florenz galt als Stadt der Zeichnung, Venedig als Stadt der Farbe.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Die Renaissance („Wiedergeburt“) entdeckte ab dem 15. Jahrhundert die Antike neu und stellte den Menschen in den Mittelpunkt.",
+    "Neue Techniken wie die Zentralperspektive ließen Bilder räumlich und lebensecht wirken.",
+    "Leonardo, Michelangelo und Raffael prägten um 1500 die Hochrenaissance; Dürer brachte die Ideen nach Deutschland."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Renaissance",
+      "url": "https://de.wikipedia.org/wiki/Renaissance"
+    },
+    {
+      "title": "Wikipedia: Zentralperspektive",
+      "url": "https://de.wikipedia.org/wiki/Zentralperspektive"
+    },
+    {
+      "title": "Uffizien Florenz",
+      "url": "https://www.uffizi.it/"
+    },
+    {
+      "title": "Vatikanische Museen",
+      "url": "https://www.museivaticani.va/"
+    }
+  ]
+}
