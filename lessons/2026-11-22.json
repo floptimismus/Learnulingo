@@ -1,0 +1,410 @@
+{
+  "date": "2026-11-22",
+  "theme": "news",
+  "subjectKey": "wochenrueckblick-2026-11-22",
+  "status": "published",
+  "title": "Wochenrückblick: Gipfel in Shenzhen, Urteil in Den Haag",
+  "subtitle": "Ein Treffen von Trump, Xi und Putin, ein historisches Völkermord-Urteil, Angriffe auf Kiews Brücken und ein Klimagipfel in der Verlängerung – die Woche vom 15. bis 21. November.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Diplomatie",
+      "title": "Trump, Xi und Putin an einem Tisch",
+      "body": "Am 19. November trafen sich US-Präsident Donald Trump, Chinas Staatschef Xi Jinping und Russlands Präsident Wladimir Putin am Rande des APEC-Gipfels im chinesischen Shenzhen. Es war ihr erstes Dreiertreffen.\n\nAm Ende stand eine gemeinsame Erklärung mit vier Punkten. Konkrete Zusagen, etwa zu Abrüstungsgesprächen, gab es nicht.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='40' y='140' width='240' height='14' rx='4'/><circle class='b' cx='100' cy='80' r='18'/><path class='b' d='M78 140 C78 110 122 110 122 140 Z'/><circle class='a' cx='160' cy='70' r='18'/><path class='a' d='M138 140 C138 100 182 100 182 140 Z'/><circle class='b' cx='220' cy='80' r='18'/><path class='b' d='M198 140 C198 110 242 110 242 140 Z'/></svg>",
+        "caption": "Erstes Dreiertreffen der Staatschefs der USA, Chinas und Russlands",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "Al Jazeera: Trump-Xi-Putin summit – five takeaways",
+          "url": "https://www.aljazeera.com/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways"
+        },
+        {
+          "title": "RFE/RL: 4-point declaration",
+          "url": "https://www.rferl.org/a/trump-and-putin-hold-brief-apec-meeting/33901539.html"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Den Haag",
+      "title": "Völkermord-Urteil gegen Myanmar",
+      "body": "Der Internationale Gerichtshof (IGH) entschied am 19. November: Myanmar hat an den Rohingya, einer muslimischen Minderheit, Völkermord begangen. Es geht vor allem um die Gewalt im Bundesstaat Rakhine ab 2017.\n\nGeklagt hatte Gambia. Das Urteil ist bindend und kann nicht angefochten werden.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='155' y='40' width='10' height='120'/><rect class='b' x='120' y='160' width='80' height='10' rx='3'/><rect class='b' x='80' y='45' width='160' height='6'/><path class='sb' stroke-width='2' d='M90 51 L70 110 M90 51 L110 110 M230 51 L210 110 M230 51 L250 110'/><path class='a' d='M65 110 Q90 130 115 110 Z'/><path class='a' d='M205 110 Q230 130 255 110 Z'/><circle class='a' cx='160' cy='38' r='8'/></svg>",
+        "caption": "Der Internationale Gerichtshof in Den Haag ist das höchste Gericht der UN",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "UN News: Top court finds Myanmar guilty of genocide",
+          "url": "https://news.un.org/en/story/2026/11/1168836"
+        },
+        {
+          "title": "CNN: In historic first, UN top court rules a country committed genocide",
+          "url": "https://edition.cnn.com/2026/11/19/asia/icj-myanmar-genocide-rohingya-ruling-intl-hnk"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Ukraine",
+      "title": "Angriffe auf Kiews Brücken",
+      "body": "Russland griff in der Nacht zum 17. und erneut zum 20. November Brücken über den Dnipro in Kiew mit ballistischen Raketen an. Mehrere Brücken wurden beschädigt und gesperrt.\n\nLaut Bürgermeister Vitali Klitschko starben beim zweiten Angriff in Kiew drei Menschen; landesweit kamen in jener Nacht mindestens acht ums Leben.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='140' width='320' height='60' opacity='0.5'/><rect class='b' x='10' y='110' width='130' height='10'/><rect class='b' x='180' y='110' width='130' height='10'/><rect class='b' x='40' y='120' width='10' height='40'/><rect class='b' x='260' y='120' width='10' height='40'/><path class='a' d='M140 112 L160 95 L150 115 L175 100 L165 120 Z'/><circle class='c' cx='160' cy='70' r='18' opacity='0.5'/></svg>",
+        "caption": "Die Brücken verbinden die beiden Ufer Kiews",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "Kyiv Independent: Key bridges struck",
+          "url": "https://kyivindependent.com/key-bridges-in-kyiv-struck-in-massive-russian-ballistic-missile-attack-across-ukraine/"
+        },
+        {
+          "title": "Al Jazeera: Russia unleashes barrage of missiles",
+          "url": "https://www.aljazeera.com/news/2026/11/20/russia-unleashes-retaliatory-barrage-on-kyiv-bridges"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Klima",
+      "title": "Klimagipfel in der Verlängerung",
+      "body": "Die Weltklimakonferenz COP31 in Antalya sollte am 20. November enden, doch die Verhandlungen liefen weit darüber hinaus.\n\nStreitpunkt ist die Abkehr von Öl, Gas und Kohle: Im Entwurf der türkischen Präsidentschaft kommen fossile Brennstoffe nicht mehr vor. Rund 130 Staaten wollen sie aber im Text haben. Bis Sonntagmorgen war keine Einigung beschlossen.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='a' cx='120' cy='100' r='60' opacity='0.85'/><path class='sb' stroke-width='3' d='M60 100 H180 M120 40 C90 70 90 130 120 160 C150 130 150 70 120 40'/><circle class='c' cx='240' cy='70' r='26' opacity='0.5'/><path class='sb' stroke-width='4' d='M225 70 H255 M240 55 V85' opacity='0.6'/></svg>",
+        "caption": "Ringen um die Zukunft von Öl, Gas und Kohle",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "AP/US News: Final draft doesn't mention fossil fuels",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-21/turkeys-final-draft-at-un-climate-talks-doesnt-mention-the-fossil-fuels-that-cause-global-warming"
+        },
+        {
+          "title": "CNN: How two words could derail COP31",
+          "url": "https://www.cnn.com/2026/11/20/climate/cop31-talks-fossil-fuels-finance-electrification"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Estland",
+      "title": "Grenze zu Russland wird geschlossen",
+      "body": "Am 15. November kündigte Estland an, ab dem 1. Dezember seine Grenzübergänge zu Russland zu schließen. Die Regierung wirft dem russischen Militärgeheimdienst GRU einen vereitelten Brandanschlag auf einen estnischen Drohnenhersteller vor.\n\nMoskau weist das zurück, spricht von einem „neuen Eisernen Vorhang“ und kündigt eine Reaktion an.",
+      "links": [
+        {
+          "title": "Al Jazeera: Russia complains of ‘new Iron Curtain’",
+          "url": "https://www.aljazeera.com/news/2026/11/20/russia-complains-of-new-iron-curtain-as-estonia-shuts-its-borders"
+        },
+        {
+          "title": "CNN: Estonia to shut its border with Russia",
+          "url": "https://www.cnn.com/2026/11/15/europe/estonia-close-russian-border-attack-intl"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Israel",
+      "title": "Eisenkot sucht eine Mehrheit",
+      "body": "Gadi Eisenkot, der eine neue Regierung bilden soll, nannte am 20. November drei mögliche Wege: eine Einheitsregierung mit Netanjahus Likud, eine Koalition mit den ultraorthodoxen Parteien oder eine Minderheitsregierung, die von arabischen Parteien geduldet wird.\n\nFür eine Mehrheit braucht er 61 der 120 Sitze in der Knesset.",
+      "links": [
+        {
+          "title": "JTA: Eisenkot outlines 3 paths to government",
+          "url": "https://www.jta.org/2026/11/20/israel/citing-urgency-eisenkot-outlines-3-paths-to-government-signaling-openness-to-arab-party-backing"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Berlin",
+      "title": "NATO-Parlamentarier tagen",
+      "body": "Vom 20. bis 23. November kommt die Parlamentarische Versammlung der NATO in Berlin zusammen, zum ersten Mal seit 26 Jahren. Gastgeber sind Bundestag und Bundesrat.\n\nThemen sind hybride Bedrohungen, der Schutz kritischer Infrastruktur, Europas Verteidigung und der Krieg in der Ukraine. Die Versammlung berät, entscheidet aber nichts verbindlich.",
+      "links": [
+        {
+          "title": "Bundestag: NATO-PV tagt in Berlin",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw47-nato-pv-1233358"
+        },
+        {
+          "title": "NATO PA: Annual Session Berlin",
+          "url": "https://www.nato-pa.int/content/annual-session-berlin-november-20-23-2026"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Shenzhen",
+      "title": "Was in der Erklärung steht",
+      "body": "Die drei Staaten bekräftigten, dass ein Atomkrieg nicht gewonnen werden kann und nie geführt werden darf, und vereinbarten einen Dialog über nukleare Risiken.\n\nWeitere Punkte: stabile Energielieferungen, eine Reform der Vereinten Nationen und deutliche Kritik am Internationalen Strafgerichtshof.",
+      "links": [
+        {
+          "title": "Fox News: Joint peace declaration",
+          "url": "https://www.foxnews.com/world/trump-putin-xi-issue-4-point-declaration-historic-summit"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "IGH",
+      "title": "Warum das Urteil historisch ist",
+      "body": "Zum ersten Mal stellte der IGH fest, dass ein UN-Mitgliedsstaat Völkermord begangen hat. Laut Gericht lässt sich Myanmars Vorgehen nur durch die Absicht erklären, die Rohingya zu vernichten.\n\nÜber Entschädigungen wird später entschieden. Myanmars Militärregierung nannte das Urteil „unfair“.",
+      "links": [
+        {
+          "title": "JURIST: ICJ rules Myanmar committed genocide",
+          "url": "https://www.jurist.org/news/2026/11/icj-rules-myanmar-committed-genocide-against-rohingya-in-landmark-judgment/"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "COP31",
+      "title": "Deals für den Gastgeber",
+      "body": "Unabhängig vom Verhandlungsergebnis meldete die Türkei Vereinbarungen und Projekte im Wert von mehr als 26 Milliarden Dollar, darunter eine vorläufige Erneuerbare-Energien-Vereinbarung mit China über 15 Milliarden.\n\nUmweltgruppen kritisierten den Entwurf ohne Erwähnung fossiler Brennstoffe als viel zu schwach.",
+      "links": [
+        {
+          "title": "Al-Monitor: COP31 delivers deals for host Turkey",
+          "url": "https://www.al-monitor.com/originals/2026/11/cop31-delivers-deals-host-turkey-climate-diplomacy-stalls"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Estland",
+      "title": "Hintergrund der Grenzschließung",
+      "body": "Ziel des vereitelten Anschlags soll der Drohnenhersteller Threod Systems gewesen sein. Wie lange die Grenze geschlossen bleibt, ist offen.\n\nFinnland hat seine Grenzübergänge zu Russland schon 2023 geschlossen; Lettland und Litauen halten ihre bisher offen.",
+      "links": [
+        {
+          "title": "CNBC: Estonia to close Russia border",
+          "url": "https://www.cnbc.com/2026/11/16/nato-estonia-russia-border-ukraine-war.html"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Ausblick",
+      "title": "Was als Nächstes kommt",
+      "body": "- COP31: Ob und mit welchem Text die Konferenz endet, entscheidet sich im Abschlussplenum.\n- 23. November: NATO-Generalsekretär Mark Rutte spricht vor den Parlamentariern in Berlin.\n- 1. Dezember: Estland schließt die Grenze.\n- Israel: Eisenkots Frist für eine Koalition läuft Anfang Dezember ab, eine Verlängerung ist möglich."
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "In welcher Stadt trafen sich Trump, Xi und Putin?",
+      "options": [
+        "Shenzhen",
+        "Peking",
+        "Moskau",
+        "Genf"
+      ],
+      "answer": 0,
+      "explain": "Das Treffen fand am Rande des APEC-Gipfels in Shenzhen statt.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='40' y='140' width='240' height='14' rx='4'/><circle class='b' cx='100' cy='80' r='18'/><path class='b' d='M78 140 C78 110 122 110 122 140 Z'/><circle class='a' cx='160' cy='70' r='18'/><path class='a' d='M138 140 C138 100 182 100 182 140 Z'/><circle class='b' cx='220' cy='80' r='18'/><path class='b' d='M198 140 C198 110 242 110 242 140 Z'/></svg>",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Der Internationale Gerichtshof entschied, dass Myanmar an den Rohingya Völkermord begangen hat.",
+      "answer": true,
+      "explain": "Das Urteil fiel am 19. November und ist bindend.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Was griff Russland in Kiew in dieser Woche gezielt an?",
+      "options": [
+        "Brücken über den Dnipro",
+        "Den Flughafen",
+        "Das Parlament",
+        "Den Hauptbahnhof"
+      ],
+      "answer": 0,
+      "explain": "Am 17. und 20. November wurden mehrere Brücken getroffen.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne Ereignis und Ort zu.",
+      "pairs": [
+        [
+          "Dreiergipfel",
+          "Shenzhen"
+        ],
+        [
+          "Völkermord-Urteil",
+          "Den Haag"
+        ],
+        [
+          "Klimakonferenz",
+          "Antalya"
+        ],
+        [
+          "NATO-Parlamentarier",
+          "Berlin"
+        ]
+      ],
+      "explain": "Vier Schauplätze der Woche.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Estland kündigt die Grenzschließung an",
+        "Erster Angriff auf Kiews Brücken",
+        "Gipfel in Shenzhen und IGH-Urteil",
+        "Zweiter Angriff auf Kiews Brücken"
+      ],
+      "explain": "15. – 17. – 19. – 20. November.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Zu welchem Land gehört diese Flagge?",
+      "options": [
+        "Estland",
+        "Lettland",
+        "Litauen",
+        "Finnland"
+      ],
+      "answer": 0,
+      "explain": "Blau-Schwarz-Weiß: die Flagge Estlands.",
+      "svg": "<svg viewBox='0 0 330 210' xmlns='http://www.w3.org/2000/svg'><rect width='330' height='70' fill='#0072CE'/><rect y='70' width='330' height='70' fill='#000000'/><rect y='140' width='330' height='70' fill='#FFFFFF'/><rect x='0.5' y='0.5' width='329' height='209' fill='none' stroke='#999'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Estland will seine Grenze zu Russland ab 1. Dezember schließen.",
+      "answer": true,
+      "explain": "Anlass ist ein vereitelter Anschlag, den Estland dem GRU zuschreibt.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wie viele Sitze braucht eine Regierung in Israels Knesset für eine Mehrheit?",
+      "options": [
+        "61",
+        "51",
+        "100",
+        "76"
+      ],
+      "answer": 0,
+      "explain": "Die Knesset hat 120 Sitze, die Mehrheit liegt bei 61.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Was war am IGH-Urteil gegen Myanmar ein Novum?",
+      "options": [
+        "Erstmals wurde einem UN-Mitgliedsstaat Völkermord nachgewiesen",
+        "Erstmals klagte ein afrikanisches Land",
+        "Erstmals tagte das Gericht außerhalb Den Haags",
+        "Erstmals gab es eine Berufung"
+      ],
+      "answer": 0,
+      "explain": "Das hatte der IGH noch nie festgestellt.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Der Entwurf der COP31-Präsidentschaft nannte ausdrücklich einen Ausstieg aus Öl, Gas und Kohle.",
+      "answer": false,
+      "explain": "Fossile Brennstoffe wurden aus dem Entwurf gestrichen; rund 130 Staaten protestierten.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Gambia",
+          "Klägerstaat gegen Myanmar"
+        ],
+        [
+          "GRU",
+          "Russischer Militärgeheimdienst"
+        ],
+        [
+          "Mark Rutte",
+          "NATO-Generalsekretär"
+        ]
+      ],
+      "explain": "Akteure der Woche.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Welches Nachbarland Russlands hatte seine Grenzübergänge schon 2023 geschlossen?",
+      "options": [
+        "Finnland",
+        "Lettland",
+        "Litauen",
+        "Norwegen"
+      ],
+      "answer": 0,
+      "explain": "Lettland und Litauen halten ihre Übergänge bislang offen.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Trump, Xi und Putin trafen sich in Shenzhen erstmals zu dritt; ihre Erklärung blieb ohne konkrete Zusagen.",
+    "Der Internationale Gerichtshof verurteilte Myanmar wegen Völkermords an den Rohingya – ein historisches Novum.",
+    "Russland griff Kiews Brücken an, Estland schließt die Grenze zu Russland, und die COP31 rang bis zuletzt um fossile Brennstoffe."
+  ],
+  "sources": [
+    {
+      "title": "Al Jazeera: Trump-Xi-Putin summit takeaways",
+      "url": "https://www.aljazeera.com/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways"
+    },
+    {
+      "title": "RFE/RL: 4-point declaration",
+      "url": "https://www.rferl.org/a/trump-and-putin-hold-brief-apec-meeting/33901539.html"
+    },
+    {
+      "title": "UN News: ICJ finds Myanmar guilty of genocide",
+      "url": "https://news.un.org/en/story/2026/11/1168836"
+    },
+    {
+      "title": "JURIST: ICJ landmark judgment",
+      "url": "https://www.jurist.org/news/2026/11/icj-rules-myanmar-committed-genocide-against-rohingya-in-landmark-judgment/"
+    },
+    {
+      "title": "Kyiv Independent: Bridges struck",
+      "url": "https://kyivindependent.com/key-bridges-in-kyiv-struck-in-massive-russian-ballistic-missile-attack-across-ukraine/"
+    },
+    {
+      "title": "Meduza: Three Dnipro bridges damaged",
+      "url": "https://meduza.io/en/news/2026/11/20/russian-missile-and-drone-attack-on-kyiv-kills-three-and-damages-three-dnipro-bridges-mayor-says"
+    },
+    {
+      "title": "AP/US News: COP31 final draft",
+      "url": "https://www.usnews.com/news/world/articles/2026-11-21/turkeys-final-draft-at-un-climate-talks-doesnt-mention-the-fossil-fuels-that-cause-global-warming"
+    },
+    {
+      "title": "Al Jazeera: Estonia shuts its borders",
+      "url": "https://www.aljazeera.com/news/2026/11/20/russia-complains-of-new-iron-curtain-as-estonia-shuts-its-borders"
+    },
+    {
+      "title": "JTA: Eisenkot outlines 3 paths",
+      "url": "https://www.jta.org/2026/11/20/israel/citing-urgency-eisenkot-outlines-3-paths-to-government-signaling-openness-to-arab-party-backing"
+    },
+    {
+      "title": "Bundestag: NATO-PV in Berlin",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw47-nato-pv-1233358"
+    }
+  ]
+}

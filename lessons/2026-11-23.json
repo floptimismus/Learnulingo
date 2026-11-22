@@ -1,0 +1,299 @@
+{
+  "date": "2026-11-23",
+  "theme": "literature",
+  "subjectKey": "franz-kafka",
+  "status": "published",
+  "title": "Franz Kafka",
+  "subtitle": "Ein Versicherungsjurist aus Prag, der Albträume in kristallklare Sätze fasste – und ein eigenes Adjektiv bekam.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Wer war er?",
+      "title": "Ein Prager Autor",
+      "body": "Franz Kafka wurde 1883 in Prag geboren, damals Teil Österreich-Ungarns. Er stammte aus einer jüdischen Familie und schrieb auf Deutsch.\n\nTagsüber arbeitete der promovierte Jurist bei einer Arbeiter-Unfallversicherung. Geschrieben hat er vor allem nachts.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='160' width='320' height='40' opacity='0.5'/><path class='b' d='M30 160 V110 L50 90 L70 110 V160 Z M90 160 V80 L105 50 L120 80 V160 Z M140 160 V100 H200 V160 Z M215 160 V70 L230 40 L245 70 V160 Z M260 160 V115 L280 95 L300 115 V160 Z'/><circle class='a' cx='270' cy='40' r='14' opacity='0.7'/></svg>",
+        "caption": "Prag, Kafkas Heimatstadt",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Die Verwandlung",
+      "title": "Ein Mann erwacht als Käfer",
+      "body": "„Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.“\n\nSo beginnt Kafkas bekannteste Erzählung (1915). Erzählt wird, wie Gregors Familie sich nach und nach von ihm abwendet.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><ellipse class='b' cx='160' cy='110' rx='70' ry='40'/><path class='sb' stroke-width='3' d='M110 100 L80 80 M110 120 L75 135 M140 140 L125 170 M180 140 L195 170 M210 120 L245 135 M210 100 L240 80'/><circle class='a' cx='225' cy='105' r='14'/><path class='sb' stroke-width='2' d='M232 95 L255 75 M234 100 L262 90'/><path class='c' d='M110 95 Q160 80 210 95' opacity='0.6'/><rect class='c' x='20' y='160' width='280' height='10' opacity='0.4'/></svg>",
+        "caption": "Gregor Samsa, verwandelt in ein Ungeziefer",
+        "credit": "Illustration",
+        "href": "https://de.wikipedia.org/wiki/Die_Verwandlung"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Der Process",
+      "title": "Verhaftet ohne Grund",
+      "body": "Im Roman „Der Process“ wird Josef K. eines Morgens verhaftet, ohne dass er weiß, was man ihm vorwirft.\n\nEr kämpft gegen ein unsichtbares, undurchschaubares Gericht und findet doch nie heraus, wofür er angeklagt ist."
+    },
+    {
+      "tier": 1,
+      "kicker": "kafkaesk",
+      "title": "Ein Name wird zum Wort",
+      "body": "Wenn etwas „kafkaesk“ ist, wirkt es rätselhaft, bedrohlich und absurd, wie ein Albtraum aus Bürokratie und Ohnmacht.\n\nDas Wort steht heute im Duden und in vielen anderen Sprachen, etwa als „kafkaesque“ im Englischen."
+    },
+    {
+      "tier": 2,
+      "kicker": "1912",
+      "title": "Der Durchbruch in einer Nacht",
+      "body": "In der Nacht vom 22. auf den 23. September 1912 schrieb Kafka die Erzählung „Das Urteil“ in einem Zug nieder.\n\nEr selbst sah darin seinen Durchbruch als Schriftsteller. Kurz danach entstand auch „Die Verwandlung“."
+    },
+    {
+      "tier": 2,
+      "kicker": "Vater",
+      "title": "Der Brief an den Vater",
+      "body": "1919 schrieb Kafka einen langen Brief an seinen strengen, übermächtigen Vater Hermann. Darin beschreibt er, wie klein und schuldig er sich ihm gegenüber immer gefühlt hat.\n\nDen Brief hat der Vater nie erhalten. Er gilt heute als Schlüssel zu Kafkas Werk.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='70' y='50' width='180' height='110' rx='4'/><path class='sb' stroke-width='3' d='M70 50 L160 115 L250 50'/><rect class='a' x='215' y='60' width='24' height='28'/><path class='sb' stroke-width='2' d='M90 140 H200'/></svg>",
+        "caption": "Briefe waren für Kafka eine wichtige Ausdrucksform",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Parabel",
+      "title": "Vor dem Gesetz",
+      "body": "Ein Mann vom Lande bittet um Einlass in das Gesetz, doch ein Türhüter lässt ihn nicht hinein. Jahrelang wartet er.\n\nKurz vor seinem Tod erfährt er: Dieser Eingang war nur für ihn bestimmt. Die kurze Parabel ist Teil des „Process“-Romans und wurde zu Lebzeiten einzeln veröffentlicht.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='60' y='20' width='200' height='170' opacity='0.4'/><rect class='b' x='110' y='40' width='100' height='150'/><rect class='a' x='118' y='50' width='84' height='140' opacity='0.35'/><circle class='a' cx='195' cy='120' r='5'/><circle class='b' cx='245' cy='95' r='10'/><path class='b' d='M235 108 L255 108 L258 170 L232 170 Z'/></svg>",
+        "caption": "Der Türhüter vor dem Tor zum Gesetz",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Tod",
+      "title": "Früh gestorben",
+      "body": "Kafka erkrankte an Tuberkulose. Er starb am 3. Juni 1924 in einem Sanatorium bei Wien, mit 40 Jahren.\n\nZu Lebzeiten war er nur einem kleinen Kreis bekannt. Seine drei großen Romane blieben unvollendet."
+    },
+    {
+      "tier": 3,
+      "kicker": "Max Brod",
+      "title": "Verbrennen? Nein!",
+      "body": "Kafka bat seinen Freund Max Brod, nach seinem Tod alle unveröffentlichten Manuskripte zu verbrennen.\n\nBrod tat es nicht. Er gab „Der Process“ (1925), „Das Schloss“ (1926) und „Der Verschollene“ (1927, als „Amerika“) heraus. Ohne diesen Verrat am letzten Wunsch kennten wir Kafkas Hauptwerke nicht."
+    },
+    {
+      "tier": 3,
+      "kicker": "Liebe",
+      "title": "Verlobungen und Briefe",
+      "body": "Mit der Berlinerin Felice Bauer war Kafka zweimal verlobt; beide Verlobungen löste er. Mit der Tschechin Milena Jesenská verband ihn ein intensiver Briefwechsel.\n\nIn seinem letzten Lebensjahr lebte er mit Dora Diamant in Berlin."
+    },
+    {
+      "tier": 3,
+      "kicker": "Stil",
+      "title": "Klarheit und Albtraum",
+      "body": "Kafka beschreibt das Unmögliche in nüchterner, präziser Sprache, als sei es selbstverständlich. Gerade das macht seine Texte so unheimlich.\n\nDeutungen gibt es viele: religiös, psychologisch, als Kritik an Bürokratie und Macht. Eindeutig auflösen lassen sich seine Texte nie."
+    },
+    {
+      "tier": 3,
+      "kicker": "Nachwirkung",
+      "title": "Weltliteratur",
+      "body": "Kafka gehört zu den meistgelesenen deutschsprachigen Autoren weltweit. Seine drei Schwestern wurden im Holocaust ermordet.\n\nZu seinem 100. Todestag 2024 erschienen weltweit neue Ausgaben, Filme und Ausstellungen.",
+      "links": [
+        {
+          "title": "Projekt Gutenberg-DE: Franz Kafka",
+          "url": "https://www.projekt-gutenberg.org/autoren/namen/kafka.html"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "In welcher Stadt wurde Franz Kafka geboren?",
+      "options": [
+        "Prag",
+        "Wien",
+        "Berlin",
+        "Budapest"
+      ],
+      "answer": 0,
+      "explain": "Prag gehörte damals zu Österreich-Ungarn.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welche Erzählung ist hier angedeutet?",
+      "options": [
+        "„Die Verwandlung“",
+        "„Das Urteil“",
+        "„Der Hungerkünstler“",
+        "„Vor dem Gesetz“"
+      ],
+      "answer": 0,
+      "explain": "Gregor Samsa erwacht als ungeheueres Ungeziefer.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><ellipse class='b' cx='160' cy='110' rx='70' ry='40'/><path class='sb' stroke-width='3' d='M110 100 L80 80 M110 120 L75 135 M140 140 L125 170 M180 140 L195 170 M210 120 L245 135 M210 100 L240 80'/><circle class='a' cx='225' cy='105' r='14'/><path class='sb' stroke-width='2' d='M232 95 L255 75 M234 100 L262 90'/><path class='c' d='M110 95 Q160 80 210 95' opacity='0.6'/><rect class='c' x='20' y='160' width='280' height='10' opacity='0.4'/></svg>",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Josef K. erfährt am Ende des „Process“ genau, was man ihm vorwirft.",
+      "answer": false,
+      "explain": "Er findet nie heraus, wofür er angeklagt ist.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne Werk und Figur zu.",
+      "pairs": [
+        [
+          "Die Verwandlung",
+          "Gregor Samsa"
+        ],
+        [
+          "Der Process",
+          "Josef K."
+        ],
+        [
+          "kafkaesk",
+          "Absurd und bedrohlich"
+        ]
+      ],
+      "explain": "Figuren und Begriff aus Kafkas Welt.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Kafka wird in Prag geboren",
+        "„Das Urteil“ entsteht in einer Nacht",
+        "Der „Brief an den Vater“ entsteht",
+        "Kafka stirbt"
+      ],
+      "explain": "1883 – 1912 – 1919 – 1924.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Welche Parabel ist hier angedeutet?",
+      "options": [
+        "„Vor dem Gesetz“",
+        "„Die Verwandlung“",
+        "„Das Schloss“",
+        "„Der Verschollene“"
+      ],
+      "answer": 0,
+      "explain": "Ein Türhüter verwehrt dem Mann vom Lande den Eintritt.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='60' y='20' width='200' height='170' opacity='0.4'/><rect class='b' x='110' y='40' width='100' height='150'/><rect class='a' x='118' y='50' width='84' height='140' opacity='0.35'/><circle class='a' cx='195' cy='120' r='5'/><circle class='b' cx='245' cy='95' r='10'/><path class='b' d='M235 108 L255 108 L258 170 L232 170 Z'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Kafkas Vater hat den „Brief an den Vater“ nie erhalten.",
+      "answer": true,
+      "explain": "Kafka schrieb ihn 1919, gab ihn aber nie ab.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Woran starb Kafka 1924?",
+      "options": [
+        "Tuberkulose",
+        "Grippe",
+        "Herzinfarkt",
+        "Einem Unfall"
+      ],
+      "answer": 0,
+      "explain": "Er starb mit 40 Jahren in einem Sanatorium bei Wien.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wer veröffentlichte Kafkas Romane gegen dessen letzten Wunsch?",
+      "options": [
+        "Max Brod",
+        "Felice Bauer",
+        "Milena Jesenská",
+        "Hermann Kafka"
+      ],
+      "answer": 0,
+      "explain": "Brod sollte die Manuskripte verbrennen, gab sie aber heraus.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "„Der Process“ erschien noch zu Kafkas Lebzeiten.",
+      "answer": false,
+      "explain": "Der Roman erschien erst 1925, ein Jahr nach seinem Tod.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Felice Bauer",
+          "Zweimal verlobt"
+        ],
+        [
+          "Milena Jesenská",
+          "Briefwechsel"
+        ],
+        [
+          "Dora Diamant",
+          "Letzte Lebensgefährtin in Berlin"
+        ]
+      ],
+      "explain": "Drei wichtige Frauen in Kafkas Leben.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Was macht Kafkas Stil so unheimlich?",
+      "options": [
+        "Das Unmögliche wird nüchtern und präzise erzählt",
+        "Er schreibt nur in Reimen",
+        "Er verwendet viele Fremdwörter",
+        "Seine Texte sind sehr lustig"
+      ],
+      "answer": 0,
+      "explain": "Gerade die sachliche Sprache lässt das Absurde bedrohlich wirken.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Franz Kafka (1883–1924) war ein deutschsprachiger jüdischer Autor aus Prag, der hauptberuflich als Versicherungsjurist arbeitete.",
+    "Seine bekanntesten Werke sind „Die Verwandlung“, „Der Process“ und „Das Schloss“; daraus entstand das Wort „kafkaesk“.",
+    "Dass wir seine Romane kennen, verdanken wir Max Brod, der die Manuskripte entgegen Kafkas Wunsch nicht verbrannte."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Franz Kafka",
+      "url": "https://de.wikipedia.org/wiki/Franz_Kafka"
+    },
+    {
+      "title": "Wikipedia: Die Verwandlung",
+      "url": "https://de.wikipedia.org/wiki/Die_Verwandlung"
+    },
+    {
+      "title": "Wikipedia: Der Process",
+      "url": "https://de.wikipedia.org/wiki/Der_Process"
+    },
+    {
+      "title": "Duden: kafkaesk",
+      "url": "https://www.duden.de/rechtschreibung/kafkaesk"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-26",
+  "theme": "architecture",
+  "subjectKey": "barock",
+  "status": "published",
+  "title": "Barock",
+  "subtitle": "Schwung, Pracht und Theater: die Baukunst von Kirche und Königen zwischen 1600 und 1750.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Zeit",
+      "title": "Ein Stil der Überwältigung",
+      "body": "Der Barock entstand um 1600 in Rom und prägte Europa bis etwa 1750. Danach folgte das verspieltere Rokoko.\n\nBarockbauten wollten den Betrachter beeindrucken und überwältigen: die Macht der katholischen Kirche und die Herrschaft absolutistischer Fürsten."
+    },
+    {
+      "tier": 1,
+      "kicker": "Erkennen",
+      "title": "So erkennst du Barock",
+      "body": "- Geschwungene Fassaden, die nach innen und außen schwingen\n- Kuppeln, Säulen und mächtige Treppenhäuser\n- Viel Gold, Stuck und Marmor\n- Deckengemälde, die den Himmel zu öffnen scheinen\n- Strenge Symmetrie entlang einer Mittelachse",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M70 190 V90 C70 60 110 45 160 30 C210 45 250 60 250 90 V190 Z'/><path class='b' d='M140 190 V130 C140 110 180 110 180 130 V190 Z'/><circle class='a' cx='160' cy='80' r='16'/><path class='sb' stroke-width='3' d='M90 190 V100 M230 190 V100 M115 190 V95 M205 190 V95'/><path class='sa' stroke-width='4' d='M70 90 C100 105 120 70 160 70 C200 70 220 105 250 90'/></svg>",
+        "caption": "Eine geschwungene Barockfassade mit Säulen",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Versailles",
+      "title": "Das Vorbild aller Schlösser",
+      "body": "Ludwig XIV., der „Sonnenkönig“, ließ das Jagdschloss Versailles bei Paris zu einer riesigen Residenz ausbauen. Berühmt ist der Spiegelsaal (1678–1684).\n\nVersailles wurde zum Vorbild für Schlösser in ganz Europa, auch in Deutschland.",
+      "links": [
+        {
+          "title": "Château de Versailles",
+          "url": "https://www.chateauversailles.fr/"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Gärten",
+      "title": "Natur nach Plan",
+      "body": "Zu barocken Schlössern gehören streng geometrische Gärten mit Achsen, Brunnen und beschnittenen Hecken.\n\nDer Gartenarchitekt André Le Nôtre gestaltete den Park von Versailles: Die Natur sollte zeigen, dass der Herrscher selbst sie ordnet.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='100' y='20' width='120' height='30'/><rect class='c' x='60' y='35' width='40' height='15'/><rect class='c' x='220' y='35' width='40' height='15'/><rect class='a' x='154' y='60' width='12' height='130' opacity='0.6'/><path class='c' d='M60 70 H145 V120 H60 Z M175 70 H260 V120 H175 Z M60 135 H145 V185 H60 Z M175 135 H260 V185 H175 Z' opacity='0.6'/><circle class='a' cx='160' cy='127' r='10'/></svg>",
+        "caption": "Ein geometrischer Barockgarten mit Mittelachse",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Rom",
+      "title": "Bernini und Borromini",
+      "body": "Die großen Meister des römischen Barock waren Gian Lorenzo Bernini und Francesco Borromini.\n\nBernini schuf die Kolonnaden des Petersplatzes, die wie zwei Arme die Gläubigen empfangen. Borromini baute Kirchen wie San Carlo alle Quattro Fontane mit kühn geschwungenen Wänden."
+    },
+    {
+      "tier": 2,
+      "kicker": "Dresden",
+      "title": "Zwinger und Frauenkirche",
+      "body": "In Dresden ließ August der Starke ab 1710 den Zwinger errichten, eine Festanlage mit prachtvollen Pavillons.\n\nDie Frauenkirche von George Bähr (1726–1743) mit ihrer steinernen Kuppel wurde 1945 zerstört. Nach dem Wiederaufbau wurde sie 2005 neu geweiht.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='60' y='120' width='200' height='70'/><path class='b' d='M100 120 C100 60 220 60 220 120 Z'/><rect class='b' x='152' y='40' width='16' height='26'/><path class='b' d='M148 40 L160 20 L172 40 Z'/><rect class='d' x='90' y='140' width='16' height='30'/><rect class='d' x='152' y='140' width='16' height='30'/><rect class='d' x='214' y='140' width='16' height='30'/></svg>",
+        "caption": "Eine Kirche mit großer Kuppel, wie die Dresdner Frauenkirche",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Würzburg",
+      "title": "Die Residenz",
+      "body": "Die Würzburger Residenz von Balthasar Neumann gilt als eines der Hauptwerke des Barock in Deutschland. Sie gehört seit 1981 zum UNESCO-Welterbe.\n\nÜber dem Treppenhaus malte der Venezianer Giovanni Battista Tiepolo eines der größten Deckenfresken der Welt.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='20' y='20' width='280' height='160' rx='8' opacity='0.4'/><ellipse class='a' cx='160' cy='100' rx='110' ry='60' opacity='0.4'/><circle class='d' cx='160' cy='100' r='30'/><path class='b' d='M90 90 Q110 70 125 95 Q105 100 90 90 Z M195 95 Q210 70 230 90 Q215 100 195 95 Z'/><path class='sa' stroke-width='3' d='M60 60 Q160 20 260 60 M60 140 Q160 180 260 140'/></svg>",
+        "caption": "Ein Deckenfresko scheint den Himmel zu öffnen",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Wien",
+      "title": "Barock an der Donau",
+      "body": "Nach dem Sieg über die Osmanen 1683 erlebte Wien einen Bauboom. Johann Bernhard Fischer von Erlach baute die Karlskirche.\n\nAuch das Schloss Schönbrunn und das Belvedere gehören zu den bekanntesten Barockanlagen Österreichs."
+    },
+    {
+      "tier": 3,
+      "kicker": "Name",
+      "title": "Eine schiefe Perle",
+      "body": "Das Wort „Barock“ geht wohl auf das portugiesische „barroco“ zurück, eine unregelmäßig geformte Perle.\n\nUrsprünglich war der Begriff abwertend gemeint: Kritiker des 18. Jahrhunderts fanden den Stil schwülstig und überladen."
+    },
+    {
+      "tier": 3,
+      "kicker": "Illusion",
+      "title": "Theater aus Stein",
+      "body": "Barockarchitekten spielten mit Licht und Täuschung: Versteckte Fenster lassen Altäre leuchten, gemalte Architektur setzt echte Wände scheinbar fort.\n\nDie Grenzen zwischen Architektur, Malerei und Skulptur verschwimmen zu einem Gesamtkunstwerk."
+    },
+    {
+      "tier": 3,
+      "kicker": "Rokoko",
+      "title": "Leichter, verspielter",
+      "body": "Ab etwa 1730 wurde der Barock zum Rokoko: heller, zierlicher, mit vielen muschelförmigen Ornamenten, der „Rocaille“.\n\nEin Paradebeispiel ist die Wieskirche in Oberbayern (1745–1754) der Brüder Zimmermann, heute UNESCO-Welterbe."
+    },
+    {
+      "tier": 3,
+      "kicker": "Absolutismus",
+      "title": "Architektur als Machtmittel",
+      "body": "Schlösser wie Versailles waren auch politische Werkzeuge: Der Adel lebte am Hof unter den Augen des Königs, prachtvolle Feste zeigten seinen Rang.\n\nKleinere deutsche Fürsten ahmten das nach, oft weit über ihre finanziellen Möglichkeiten hinaus."
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "In welcher Stadt entstand der Barock?",
+      "options": [
+        "Rom",
+        "Paris",
+        "Wien",
+        "Dresden"
+      ],
+      "answer": 0,
+      "explain": "Um 1600 entwickelte sich der Stil in Rom.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Typisch für den Barock sind geschwungene Fassaden und viel Gold und Stuck.",
+      "answer": true,
+      "explain": "Barockbauten sollten beeindrucken und überwältigen.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welcher Stil ist hier zu sehen?",
+      "options": [
+        "Barock",
+        "Bauhaus",
+        "Gotik",
+        "Art déco"
+      ],
+      "answer": 0,
+      "explain": "Schwingende Fassade, Säulen und Schmuck: typisch Barock.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M70 190 V90 C70 60 110 45 160 30 C210 45 250 60 250 90 V190 Z'/><path class='b' d='M140 190 V130 C140 110 180 110 180 130 V190 Z'/><circle class='a' cx='160' cy='80' r='16'/><path class='sb' stroke-width='3' d='M90 190 V100 M230 190 V100 M115 190 V95 M205 190 V95'/><path class='sa' stroke-width='4' d='M70 90 C100 105 120 70 160 70 C200 70 220 105 250 90'/></svg>",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Versailles",
+          "Ludwig XIV."
+        ],
+        [
+          "Zwinger",
+          "August der Starke"
+        ],
+        [
+          "Gärten von Versailles",
+          "André Le Nôtre"
+        ]
+      ],
+      "explain": "Bauherren und Gestalter des Barock.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Bauten nach ihrem Baubeginn in die richtige Reihenfolge.",
+      "items": [
+        "Kolonnaden des Petersplatzes",
+        "Spiegelsaal in Versailles",
+        "Dresdner Zwinger",
+        "Wieskirche"
+      ],
+      "explain": "1656 – 1678 – 1710 – 1745.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wer schuf die Kolonnaden des Petersplatzes in Rom?",
+      "options": [
+        "Gian Lorenzo Bernini",
+        "Michelangelo",
+        "Balthasar Neumann",
+        "George Bähr"
+      ],
+      "answer": 0,
+      "explain": "Sie empfangen die Gläubigen wie zwei ausgebreitete Arme.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Die Dresdner Frauenkirche wurde nach ihrer Zerstörung wiederaufgebaut.",
+      "answer": true,
+      "explain": "2005 wurde sie neu geweiht.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Wer malte das riesige Deckenfresko in der Würzburger Residenz?",
+      "options": [
+        "Giovanni Battista Tiepolo",
+        "Peter Paul Rubens",
+        "Caravaggio",
+        "Rembrandt"
+      ],
+      "answer": 0,
+      "explain": "Der Venezianer malte es über dem Treppenhaus Balthasar Neumanns.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='20' y='20' width='280' height='160' rx='8' opacity='0.4'/><ellipse class='a' cx='160' cy='100' rx='110' ry='60' opacity='0.4'/><circle class='d' cx='160' cy='100' r='30'/><path class='b' d='M90 90 Q110 70 125 95 Q105 100 90 90 Z M195 95 Q210 70 230 90 Q215 100 195 95 Z'/><path class='sa' stroke-width='3' d='M60 60 Q160 20 260 60 M60 140 Q160 180 260 140'/></svg>",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Was bedeutet das portugiesische Wort „barroco“?",
+      "options": [
+        "Eine unregelmäßig geformte Perle",
+        "Eine goldene Krone",
+        "Ein großer Palast",
+        "Eine Kirchenkuppel"
+      ],
+      "answer": 0,
+      "explain": "Der Begriff war ursprünglich abwertend gemeint.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Das Rokoko ist strenger und schmuckloser als der Barock.",
+      "answer": false,
+      "explain": "Es ist heller, zierlicher und verspielter.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Rocaille",
+          "Muschelförmiges Ornament"
+        ],
+        [
+          "Wieskirche",
+          "Rokoko in Oberbayern"
+        ],
+        [
+          "Karlskirche",
+          "Fischer von Erlach"
+        ],
+        [
+          "San Carlo alle Quattro Fontane",
+          "Borromini"
+        ]
+      ],
+      "explain": "Begriffe und Bauten aus Barock und Rokoko.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Welchem politischen Zweck dienten Schlösser wie Versailles auch?",
+      "options": [
+        "Sie zeigten und sicherten die Macht des Herrschers",
+        "Sie dienten als Kasernen",
+        "Sie waren öffentliche Bibliotheken",
+        "Sie sollten Steuern sparen"
+      ],
+      "answer": 0,
+      "explain": "Der Adel lebte am Hof unter den Augen des Königs.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Der Barock (etwa 1600–1750) entstand in Rom und wollte mit Schwung, Pracht und Illusion überwältigen.",
+    "Typisch sind geschwungene Fassaden, Kuppeln, Gold, Stuck, Deckenfresken und streng geometrische Gärten.",
+    "Wichtige Beispiele sind Versailles, der Petersplatz, der Dresdner Zwinger und die Würzburger Residenz."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Barock",
+      "url": "https://de.wikipedia.org/wiki/Barock"
+    },
+    {
+      "title": "Wikipedia: Barockarchitektur",
+      "url": "https://de.wikipedia.org/wiki/Barockarchitektur"
+    },
+    {
+      "title": "UNESCO: Würzburg Residence",
+      "url": "https://whc.unesco.org/en/list/169"
+    },
+    {
+      "title": "UNESCO: Pilgrimage Church of Wies",
+      "url": "https://whc.unesco.org/en/list/271"
+    }
+  ]
+}

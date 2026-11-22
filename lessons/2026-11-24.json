@@ -1,0 +1,296 @@
+{
+  "date": "2026-11-24",
+  "theme": "geography",
+  "subjectKey": "Kanada",
+  "status": "published",
+  "title": "Kanada",
+  "subtitle": "Das zweitgrößte Land der Erde: Ahornblatt, zwei Amtssprachen und Wildnis bis zum Polarmeer.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Steckbrief",
+      "title": "Kanada auf einen Blick",
+      "body": "- Hauptstadt: Ottawa, größte Stadt: Toronto\n- Einwohner: rund 41 Millionen\n- Fläche: knapp 10 Millionen km², nach Russland das zweitgrößte Land der Erde\n- Amtssprachen: Englisch und Französisch\n- Währung: Kanadischer Dollar"
+    },
+    {
+      "tier": 1,
+      "kicker": "Flagge",
+      "title": "Das Ahornblatt",
+      "body": "Die Flagge zeigt ein rotes Ahornblatt auf weißem Grund zwischen zwei roten Streifen. Sie wurde am 15. Februar 1965 eingeführt.\n\nVorher nutzte Kanada Flaggen mit dem britischen Union Jack.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 160' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='160' fill='#FFFFFF'/><rect width='80' height='160' fill='#D80621'/><rect x='240' width='80' height='160' fill='#D80621'/><path fill='#D80621' d='M160 22 L170 45 L182 38 L178 70 L196 52 L200 62 L218 58 L212 78 L222 84 L190 108 L194 120 L163 116 L163 140 L157 140 L157 116 L126 120 L130 108 L98 84 L108 78 L102 58 L120 62 L124 52 L142 70 L138 38 L150 45 Z'/><rect x='0.5' y='0.5' width='319' height='159' fill='none' stroke='#999'/></svg>",
+        "caption": "Die Flagge Kanadas",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Sprachen",
+      "title": "Zweisprachig von Küste zu Küste",
+      "body": "Englisch und Französisch sind gleichberechtigte Amtssprachen des Bundes. Die meisten Französischsprachigen leben in der Provinz Québec.\n\nDort ist Französisch die einzige Amtssprache der Provinz; Montréal gehört zu den größten französischsprachigen Städten der Welt."
+    },
+    {
+      "tier": 1,
+      "kicker": "Natur",
+      "title": "Weite und Wildnis",
+      "body": "Kanada hat die längste Küstenlinie der Welt, Millionen Seen und riesige Wälder. Im Westen erheben sich die Rocky Mountains.\n\nViele Gebiete im hohen Norden sind kaum besiedelt; die meisten Menschen leben nahe der Grenze zu den USA.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='b' d='M0 170 L70 70 L120 130 L170 50 L230 140 L270 90 L320 170 Z'/><path class='d' d='M70 70 L85 92 L72 88 L58 92 Z M170 50 L190 80 L172 74 L154 80 Z M270 90 L282 108 L270 104 L258 108 Z'/><rect class='a' x='0' y='170' width='320' height='30' opacity='0.5'/></svg>",
+        "caption": "Die Rocky Mountains im Westen Kanadas",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Staat",
+      "title": "Monarchie und Föderation",
+      "body": "Kanada ist eine parlamentarische Monarchie: Staatsoberhaupt ist der britische König Charles III. Regiert wird vom Premierminister, derzeit Mark Carney.\n\nDas Land besteht aus zehn Provinzen und drei Territorien."
+    },
+    {
+      "tier": 2,
+      "kicker": "Gründung",
+      "title": "Der 1. Juli 1867",
+      "body": "Am 1. Juli 1867 schlossen sich mehrere britische Kolonien zur Kanadischen Konföderation zusammen. Der Tag wird heute als „Canada Day“ gefeiert.\n\nSchritt für Schritt wurde Kanada unabhängiger; 1982 erhielt es eine eigene, vollständig kanadische Verfassung."
+    },
+    {
+      "tier": 2,
+      "kicker": "Erste Völker",
+      "title": "First Nations, Inuit und Métis",
+      "body": "Lange vor den Europäern lebten hier zahlreiche Völker. Heute unterscheidet man drei Gruppen: First Nations, Inuit und Métis.\n\n1999 entstand im Norden das Territorium Nunavut, in dem die Inuit die Mehrheit bilden."
+    },
+    {
+      "tier": 2,
+      "kicker": "Wahrzeichen",
+      "title": "Von Niagara bis CN Tower",
+      "body": "Die Niagarafälle teilt sich Kanada mit den USA. In Toronto ragt der CN Tower 553 Meter in die Höhe.\n\nDer Banff-Nationalpark in den Rocky Mountains wurde 1885 gegründet und ist der älteste Nationalpark des Landes.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.5'/><path class='b' d='M40 60 H280 V75 H40 Z'/><path class='a' d='M60 75 H260 C255 110 245 140 240 150 H80 C75 140 65 110 60 75 Z' opacity='0.7'/><path class='sc' stroke-width='3' d='M90 80 V145 M130 80 V148 M170 80 V148 M210 80 V148 M240 80 V145'/><circle class='c' cx='120' cy='160' r='12' opacity='0.5'/><circle class='c' cx='200' cy='158' r='14' opacity='0.5'/></svg>",
+        "caption": "Die Niagarafälle an der Grenze zu den USA",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 3,
+      "kicker": "Grenze",
+      "title": "Die längste Landgrenze der Welt",
+      "body": "Kanada und die USA teilen sich die längste Landgrenze zwischen zwei Staaten, rund 8.900 Kilometer.\n\nDie USA sind mit großem Abstand Kanadas wichtigster Handelspartner. Spannungen im Handel haben deshalb große Folgen für das Land."
+    },
+    {
+      "tier": 3,
+      "kicker": "Erfindungen",
+      "title": "Kanadische Ideen",
+      "body": "- 1921 gelang Frederick Banting und Charles Best in Toronto die Entdeckung des Insulins\n- Der Kanadier James Naismith erfand 1891 in den USA das Basketballspiel\n- Eishockey ist Kanadas offizieller Wintersport",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.5'/><rect class='b' x='154' y='20' width='12' height='150'/><ellipse class='a' cx='160' cy='75' rx='22' ry='10'/><path class='b' d='M140 170 L154 90 L166 90 L180 170 Z'/><rect class='c' x='40' y='120' width='40' height='50'/><rect class='c' x='90' y='100' width='35' height='70'/><rect class='c' x='200' y='110' width='40' height='60'/><rect class='c' x='250' y='130' width='35' height='40'/></svg>",
+        "caption": "Torontos Skyline mit dem CN Tower",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 3,
+      "kicker": "Ahornsirup",
+      "title": "Süßes Gold",
+      "body": "Der Großteil des weltweit gehandelten Ahornsirups stammt aus Kanada, vor allem aus Québec.\n\nIm Frühjahr wird der Saft der Zuckerahorne gesammelt und eingekocht: Für einen Liter Sirup braucht man etwa 40 Liter Saft."
+    },
+    {
+      "tier": 3,
+      "kicker": "Münzen",
+      "title": "Loonie und Toonie",
+      "body": "Die Ein-Dollar-Münze zeigt einen Seetaucher, auf Englisch „loon“, daher ihr Spitzname „Loonie“. Die Zwei-Dollar-Münze heißt entsprechend „Toonie“.\n\nAuch der Kanadische Dollar wird umgangssprachlich oft „Loonie“ genannt."
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wie heißt die Hauptstadt Kanadas?",
+      "options": [
+        "Ottawa",
+        "Toronto",
+        "Vancouver",
+        "Montréal"
+      ],
+      "answer": 0,
+      "explain": "Toronto ist die größte Stadt, Hauptstadt ist Ottawa.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Zu welchem Land gehört diese Flagge?",
+      "options": [
+        "Kanada",
+        "Peru",
+        "Österreich",
+        "Libanon"
+      ],
+      "answer": 0,
+      "explain": "Das rote Ahornblatt ist Kanadas Wahrzeichen.",
+      "svg": "<svg viewBox='0 0 320 160' xmlns='http://www.w3.org/2000/svg'><rect width='320' height='160' fill='#FFFFFF'/><rect width='80' height='160' fill='#D80621'/><rect x='240' width='80' height='160' fill='#D80621'/><path fill='#D80621' d='M160 22 L170 45 L182 38 L178 70 L196 52 L200 62 L218 58 L212 78 L222 84 L190 108 L194 120 L163 116 L163 140 L157 140 L157 116 L126 120 L130 108 L98 84 L108 78 L102 58 L120 62 L124 52 L142 70 L138 38 L150 45 Z'/><rect x='0.5' y='0.5' width='319' height='159' fill='none' stroke='#999'/></svg>",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Kanada hat zwei Amtssprachen: Englisch und Französisch.",
+      "answer": true,
+      "explain": "Französisch dominiert vor allem in Québec.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Hauptstadt",
+          "Ottawa"
+        ],
+        [
+          "Größte Stadt",
+          "Toronto"
+        ],
+        [
+          "Französischsprachige Provinz",
+          "Québec"
+        ]
+      ],
+      "explain": "Drei Eckdaten zu Kanada.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Gründung der Konföderation",
+        "Gründung des Banff-Nationalparks",
+        "Einführung der Ahornblatt-Flagge",
+        "Gründung von Nunavut"
+      ],
+      "explain": "1867 – 1885 – 1965 – 1999.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wer ist Kanadas Staatsoberhaupt?",
+      "options": [
+        "König Charles III.",
+        "Der Premierminister",
+        "Der US-Präsident",
+        "Ein gewählter Präsident"
+      ],
+      "answer": 0,
+      "explain": "Kanada ist eine parlamentarische Monarchie.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Welches Naturwunder teilt sich Kanada mit den USA?",
+      "options": [
+        "Die Niagarafälle",
+        "Den Grand Canyon",
+        "Den Yellowstone-Park",
+        "Die Victoriafälle"
+      ],
+      "answer": 0,
+      "explain": "Die Fälle liegen genau an der Grenze.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.5'/><path class='b' d='M40 60 H280 V75 H40 Z'/><path class='a' d='M60 75 H260 C255 110 245 140 240 150 H80 C75 140 65 110 60 75 Z' opacity='0.7'/><path class='sc' stroke-width='3' d='M90 80 V145 M130 80 V148 M170 80 V148 M210 80 V148 M240 80 V145'/><circle class='c' cx='120' cy='160' r='12' opacity='0.5'/><circle class='c' cx='200' cy='158' r='14' opacity='0.5'/></svg>",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "In Nunavut bilden die Inuit die Mehrheit der Bevölkerung.",
+      "answer": true,
+      "explain": "Das Territorium wurde 1999 gegründet.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wie lang ist die Landgrenze zwischen Kanada und den USA ungefähr?",
+      "options": [
+        "Rund 8.900 km",
+        "Rund 900 km",
+        "Rund 3.000 km",
+        "Rund 20.000 km"
+      ],
+      "answer": 0,
+      "explain": "Sie ist die längste Landgrenze zwischen zwei Staaten.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Das Insulin wurde in Toronto entdeckt.",
+      "answer": true,
+      "explain": "1921 gelang dies Frederick Banting und Charles Best.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Loonie",
+          "Ein-Dollar-Münze"
+        ],
+        [
+          "James Naismith",
+          "Basketball"
+        ],
+        [
+          "CN Tower",
+          "Toronto"
+        ],
+        [
+          "Canada Day",
+          "1. Juli"
+        ]
+      ],
+      "explain": "Kanadische Begriffe und Personen.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wie viel Ahornsaft braucht man etwa für einen Liter Sirup?",
+      "options": [
+        "Etwa 40 Liter",
+        "Etwa 2 Liter",
+        "Etwa 10 Liter",
+        "Etwa 400 Liter"
+      ],
+      "answer": 0,
+      "explain": "Der Saft wird lange eingekocht.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Kanada ist das zweitgrößte Land der Erde; Hauptstadt ist Ottawa, die größte Stadt Toronto.",
+    "Englisch und Französisch sind Amtssprachen; Französisch dominiert in Québec.",
+    "Kanada ist eine parlamentarische Monarchie mit zehn Provinzen und drei Territorien, gegründet 1867."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Kanada",
+      "url": "https://de.wikipedia.org/wiki/Kanada"
+    },
+    {
+      "title": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/en/start"
+    },
+    {
+      "title": "Wikipedia: Flagge Kanadas",
+      "url": "https://de.wikipedia.org/wiki/Flagge_Kanadas"
+    },
+    {
+      "title": "Parks Canada: Banff National Park",
+      "url": "https://parks.canada.ca/pn-np/ab/banff"
+    }
+  ]
+}

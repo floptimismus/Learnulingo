@@ -1,0 +1,291 @@
+{
+  "date": "2026-11-25",
+  "theme": "history",
+  "subjectKey": "reformation",
+  "status": "published",
+  "title": "Die Reformation",
+  "subtitle": "Ein Mönch, 95 Thesen und die Spaltung der Kirche: wie Martin Luther Europa veränderte.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "1517",
+      "title": "Die 95 Thesen",
+      "body": "Am 31. Oktober 1517 veröffentlichte der Mönch und Theologieprofessor Martin Luther in Wittenberg 95 Thesen gegen den Ablasshandel.\n\nOb er sie wirklich an die Tür der Schlosskirche hämmerte, ist unter Historikern umstritten. Sicher ist: Er verschickte sie an Bischöfe, und sie verbreiteten sich rasend schnell.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='70' y='30' width='180' height='160' opacity='0.5'/><path class='b' d='M110 190 V90 C110 60 210 60 210 90 V190 Z'/><rect class='d' x='140' y='100' width='40' height='50'/><path class='sb' stroke-width='2' d='M146 110 H174 M146 118 H174 M146 126 H170 M146 134 H174 M146 142 H166'/><circle class='a' cx='160' cy='97' r='4'/></svg>",
+        "caption": "Die Thesentür der Schlosskirche in Wittenberg",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Ablass",
+      "title": "Vergebung gegen Geld?",
+      "body": "Die Kirche bot Ablassbriefe an: Wer zahlte, dem sollten Strafen für Sünden erlassen werden. Mit dem Geld wurde unter anderem der Neubau des Petersdoms in Rom finanziert.\n\nLuther hielt dagegen: Vergebung kann man nicht kaufen."
+    },
+    {
+      "tier": 1,
+      "kicker": "Lehre",
+      "title": "Allein durch Glauben",
+      "body": "Luthers Kernideen lassen sich in drei Formeln fassen:\n\n- Allein die Schrift: Maßstab ist die Bibel, nicht der Papst\n- Allein durch Gnade: Gott vergibt aus Liebe, nicht für Leistungen\n- Allein durch Glauben: Der Mensch wird durch Vertrauen auf Gott gerettet"
+    },
+    {
+      "tier": 1,
+      "kicker": "Buchdruck",
+      "title": "Die erste Medienrevolution",
+      "body": "Ohne Gutenbergs Buchdruck wäre die Reformation kaum so schnell gewesen. Luthers Flugschriften erschienen in hohen Auflagen und auf Deutsch.\n\nSo erreichten seine Ideen in wenigen Jahren das ganze Reich.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='80' y='30' width='12' height='150'/><rect class='b' x='228' y='30' width='12' height='150'/><rect class='b' x='80' y='30' width='160' height='14'/><rect class='c' x='150' y='44' width='20' height='50'/><rect class='a' x='110' y='94' width='100' height='16'/><rect class='c' x='100' y='130' width='120' height='12'/><rect class='d' x='120' y='112' width='80' height='18'/><path class='sb' stroke-width='5' d='M160 60 L215 50'/></svg>",
+        "caption": "Mit der Druckerpresse verbreiteten sich Flugschriften schnell",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "1521",
+      "title": "Der Reichstag zu Worms",
+      "body": "Der Papst bannte Luther Anfang 1521. Im April musste er sich vor Kaiser Karl V. auf dem Reichstag in Worms verantworten und sollte widerrufen.\n\nLuther weigerte sich. Der berühmte Satz „Hier stehe ich, ich kann nicht anders“ ist allerdings wohl erst später überliefert worden. Danach wurde er geächtet."
+    },
+    {
+      "tier": 2,
+      "kicker": "Wartburg",
+      "title": "Die Bibel auf Deutsch",
+      "body": "Sein Landesherr, Kurfürst Friedrich der Weise, ließ Luther zum Schein entführen und auf der Wartburg bei Eisenach verstecken. Dort lebte er als „Junker Jörg“.\n\nIn nur etwa elf Wochen übersetzte er das Neue Testament ins Deutsche. Es erschien im September 1522 und prägte die deutsche Sprache stark.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M0 200 L60 130 L160 110 L260 130 L320 200 Z' opacity='0.6'/><rect class='b' x='110' y='70' width='100' height='50'/><rect class='b' x='190' y='40' width='22' height='80'/><path class='b' d='M186 40 L201 20 L216 40 Z'/><rect class='d' x='125' y='85' width='10' height='14'/><rect class='d' x='150' y='85' width='10' height='14'/><rect class='d' x='175' y='85' width='10' height='14'/><circle class='a' cx='270' cy='40' r='14' opacity='0.7'/></svg>",
+        "caption": "Die Wartburg bei Eisenach",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Bauernkrieg",
+      "title": "Freiheit für alle?",
+      "body": "1524/25 erhoben sich in Süd- und Mitteldeutschland Bauern gegen ihre Herren und beriefen sich dabei auch auf Luther.\n\nLuther stellte sich jedoch scharf gegen die Aufständischen. Die Fürsten schlugen den Aufstand blutig nieder; Tausende Bauern starben, ihr Anführer Thomas Müntzer wurde hingerichtet."
+    },
+    {
+      "tier": 2,
+      "kicker": "Name",
+      "title": "Warum „Protestanten“?",
+      "body": "1529 protestierten evangelische Fürsten und Städte auf dem Reichstag zu Speyer gegen einen Beschluss, der die Reformation eindämmen sollte.\n\nNach dieser „Protestation“ nennt man die Anhänger der Reformation bis heute Protestanten."
+    },
+    {
+      "tier": 3,
+      "kicker": "Schweiz",
+      "title": "Zwingli und Calvin",
+      "body": "Nicht nur in Wittenberg wurde reformiert: In Zürich wirkte Huldrych Zwingli, in Genf Johannes Calvin.\n\nAus ihren Lehren entstanden die reformierten Kirchen, die sich unter anderem in den Niederlanden, Schottland und später in Nordamerika ausbreiteten."
+    },
+    {
+      "tier": 3,
+      "kicker": "Familie",
+      "title": "Luther heiratet",
+      "body": "1525 heiratete Luther die ehemalige Nonne Katharina von Bora. Sie führte den großen Haushalt im ehemaligen Kloster in Wittenberg.\n\nDie Pfarrersehe wurde zu einem Kennzeichen der evangelischen Kirche."
+    },
+    {
+      "tier": 3,
+      "kicker": "1555",
+      "title": "Der Augsburger Religionsfrieden",
+      "body": "Nach Jahrzehnten des Streits einigten sich Kaiser und Reichsstände 1555 in Augsburg: Der Landesherr bestimmt die Konfession seiner Untertanen.\n\nSpäter fasste man das in die Formel „cuius regio, eius religio“ – wessen Land, dessen Religion. Den Frieden in Europa sicherte das nicht dauerhaft."
+    },
+    {
+      "tier": 3,
+      "kicker": "Gegenreformation",
+      "title": "Die Antwort Roms",
+      "body": "Die katholische Kirche reformierte sich auf dem Konzil von Trient (1545–1563) selbst und grenzte sich klar ab. Der Jesuitenorden wurde zur treibenden Kraft der Gegenreformation.\n\nDie konfessionelle Spaltung mündete im 17. Jahrhundert in den Dreißigjährigen Krieg."
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wogegen richteten sich Luthers 95 Thesen vor allem?",
+      "options": [
+        "Den Ablasshandel",
+        "Den Kaiser",
+        "Die Bauern",
+        "Den Buchdruck"
+      ],
+      "answer": 0,
+      "explain": "Luther kritisierte, dass Vergebung gegen Geld angeboten wurde.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Es ist unter Historikern umstritten, ob Luther die Thesen wirklich an eine Kirchentür schlug.",
+      "answer": true,
+      "explain": "Sicher ist nur, dass er sie an Bischöfe verschickte.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne die Formel ihrer Bedeutung zu.",
+      "pairs": [
+        [
+          "Allein die Schrift",
+          "Die Bibel ist Maßstab"
+        ],
+        [
+          "Allein durch Gnade",
+          "Gott vergibt aus Liebe"
+        ],
+        [
+          "Allein durch Glauben",
+          "Rettung durch Vertrauen"
+        ]
+      ],
+      "explain": "Drei Kernsätze der Reformation.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welche Erfindung half, die Ideen der Reformation schnell zu verbreiten?",
+      "options": [
+        "Der Buchdruck",
+        "Das Fernrohr",
+        "Die Dampfmaschine",
+        "Der Kompass"
+      ],
+      "answer": 0,
+      "explain": "Flugschriften erschienen in hohen Auflagen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='80' y='30' width='12' height='150'/><rect class='b' x='228' y='30' width='12' height='150'/><rect class='b' x='80' y='30' width='160' height='14'/><rect class='c' x='150' y='44' width='20' height='50'/><rect class='a' x='110' y='94' width='100' height='16'/><rect class='c' x='100' y='130' width='120' height='12'/><rect class='d' x='120' y='112' width='80' height='18'/><path class='sb' stroke-width='5' d='M160 60 L215 50'/></svg>",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Luthers 95 Thesen",
+        "Reichstag zu Worms",
+        "Bauernkrieg",
+        "Augsburger Religionsfrieden"
+      ],
+      "explain": "1517 – 1521 – 1524/25 – 1555.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Welche Burg ist hier angedeutet?",
+      "options": [
+        "Die Wartburg",
+        "Die Burg Hohenzollern",
+        "Das Schloss Neuschwanstein",
+        "Die Marienburg"
+      ],
+      "answer": 0,
+      "explain": "Dort übersetzte Luther als „Junker Jörg“ das Neue Testament.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M0 200 L60 130 L160 110 L260 130 L320 200 Z' opacity='0.6'/><rect class='b' x='110' y='70' width='100' height='50'/><rect class='b' x='190' y='40' width='22' height='80'/><path class='b' d='M186 40 L201 20 L216 40 Z'/><rect class='d' x='125' y='85' width='10' height='14'/><rect class='d' x='150' y='85' width='10' height='14'/><rect class='d' x='175' y='85' width='10' height='14'/><circle class='a' cx='270' cy='40' r='14' opacity='0.7'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Luther unterstützte den Aufstand der Bauern bis zum Schluss.",
+      "answer": false,
+      "explain": "Er stellte sich scharf gegen die Aufständischen.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Woher kommt der Name „Protestanten“?",
+      "options": [
+        "Von der Protestation auf dem Reichstag zu Speyer 1529",
+        "Von einem Protestmarsch nach Rom",
+        "Von Luthers Nachnamen",
+        "Vom Bauernkrieg"
+      ],
+      "answer": 0,
+      "explain": "Evangelische Stände protestierten 1529 gegen einen Beschluss.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wo wirkte der Reformator Johannes Calvin?",
+      "options": [
+        "Genf",
+        "Wittenberg",
+        "Zürich",
+        "Augsburg"
+      ],
+      "answer": 0,
+      "explain": "In Zürich wirkte Zwingli, in Genf Calvin.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Nach dem Augsburger Religionsfrieden bestimmte der Landesherr die Konfession seiner Untertanen.",
+      "answer": true,
+      "explain": "Später fasste man das als „cuius regio, eius religio“.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Katharina von Bora",
+          "Luthers Ehefrau"
+        ],
+        [
+          "Thomas Müntzer",
+          "Anführer im Bauernkrieg"
+        ],
+        [
+          "Konzil von Trient",
+          "Katholische Reform"
+        ],
+        [
+          "Karl V.",
+          "Kaiser in Worms"
+        ]
+      ],
+      "explain": "Personen und Ereignisse der Reformationszeit.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "In welchen Krieg mündete die konfessionelle Spaltung im 17. Jahrhundert?",
+      "options": [
+        "Den Dreißigjährigen Krieg",
+        "Den Hundertjährigen Krieg",
+        "Den Siebenjährigen Krieg",
+        "Den Ersten Weltkrieg"
+      ],
+      "answer": 0,
+      "explain": "Er dauerte von 1618 bis 1648.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Mit seinen 95 Thesen gegen den Ablasshandel stieß Martin Luther 1517 die Reformation an.",
+    "Buchdruck und Luthers deutsche Bibel verbreiteten die neuen Ideen; sein Kern: allein Schrift, Gnade und Glaube.",
+    "Die Kirche spaltete sich dauerhaft; der Augsburger Religionsfrieden 1555 ließ die Landesherren über die Konfession entscheiden."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Reformation",
+      "url": "https://de.wikipedia.org/wiki/Reformation"
+    },
+    {
+      "title": "Wikipedia: Martin Luther",
+      "url": "https://de.wikipedia.org/wiki/Martin_Luther"
+    },
+    {
+      "title": "Wikipedia: Augsburger Reichs- und Religionsfrieden",
+      "url": "https://de.wikipedia.org/wiki/Augsburger_Reichs-_und_Religionsfrieden"
+    },
+    {
+      "title": "Wartburg-Stiftung",
+      "url": "https://www.wartburg.de/"
+    }
+  ]
+}

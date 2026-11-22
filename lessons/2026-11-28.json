@@ -1,0 +1,296 @@
+{
+  "date": "2026-11-28",
+  "theme": "pop",
+  "subjectKey": "star-wars",
+  "status": "published",
+  "title": "Star Wars",
+  "subtitle": "Es war einmal vor langer Zeit in einer weit, weit entfernten Galaxis … wie eine Weltraumsaga die Popkultur eroberte.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "1977",
+      "title": "Ein Film verändert Hollywood",
+      "body": "Am 25. Mai 1977 kam „Star Wars“ von George Lucas in die US-Kinos, in Deutschland als „Krieg der Sterne“. Kaum jemand hatte mit einem Erfolg gerechnet.\n\nDer Film wurde zum erfolgreichsten seiner Zeit und begründete das moderne Blockbuster-Kino.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='0' y='0' width='320' height='200'/><path class='a' d='M110 40 L210 40 L280 190 L40 190 Z' opacity='0.85'/><path class='sb' stroke-width='5' d='M120 70 H200 M112 95 H208 M100 120 H220 M88 145 H232 M75 170 H245'/></svg>",
+        "caption": "Der berühmte schräg laufende Lauftext am Filmanfang",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Figuren",
+      "title": "Helden und Schurken",
+      "body": "- Luke Skywalker, der Farmjunge, der zum Jedi wird\n- Prinzessin Leia, Anführerin der Rebellen\n- Han Solo und sein Copilot Chewbacca\n- Darth Vader, der Schurke in Schwarz\n- Die Droiden R2-D2 und C-3PO",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><path class='c' d='M120 80 C120 40 200 40 200 80 Z'/><rect class='d' x='120' y='80' width='80' height='70' rx='4'/><rect class='sb' stroke-width='3' x='120' y='80' width='80' height='70' rx='4'/><circle class='a' cx='150' cy='62' r='8'/><rect class='a' x='135' y='95' width='50' height='10'/><rect class='b' x='105' y='90' width='14' height='80'/><rect class='b' x='201' y='90' width='14' height='80'/></svg>",
+        "caption": "Ein Droide, wie R2-D2",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Die Macht",
+      "title": "Jedi gegen Sith",
+      "body": "Im Zentrum steht „die Macht“, eine Energie, die alles Leben verbindet. Die Jedi nutzen ihre helle Seite, die Sith die dunkle.\n\nIhr Erkennungszeichen ist das Lichtschwert. Der Gruß „Möge die Macht mit dir sein“ ist weltberühmt.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='0' y='0' width='320' height='200'/><circle class='d' cx='20' cy='30' r='1.5'/><circle class='d' cx='60' cy='150' r='1.5'/><circle class='d' cx='90' cy='40' r='1.5'/><circle class='d' cx='140' cy='180' r='1.5'/><circle class='d' cx='200' cy='20' r='1.5'/><circle class='d' cx='250' cy='160' r='1.5'/><circle class='d' cx='290' cy='60' r='1.5'/><circle class='d' cx='300' cy='120' r='1.5'/><circle class='d' cx='40' cy='100' r='1.5'/><circle class='d' cx='170' cy='90' r='1.5'/><rect class='c' x='60' y='140' width='50' height='14' rx='3' transform='rotate(-35 85 147)'/><rect class='a' x='95' y='60' width='180' height='10' rx='5' transform='rotate(-35 185 65)'/></svg>",
+        "caption": "Ein Lichtschwert vor dem Sternenhimmel",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "1980",
+      "title": "„Ich bin dein Vater“",
+      "body": "In der Fortsetzung „Das Imperium schlägt zurück“ (1980) erfährt Luke, dass Darth Vader sein Vater ist.\n\nDie Enthüllung gilt als eine der berühmtesten Wendungen der Filmgeschichte. Im selben Film tritt erstmals Jedi-Meister Yoda auf."
+    },
+    {
+      "tier": 2,
+      "kicker": "Musik",
+      "title": "John Williams",
+      "body": "Der Komponist John Williams schrieb die Musik mit großem Sinfonieorchester, darunter das Hauptthema und den „Imperialen Marsch“ für Darth Vader.\n\nFür die Musik des ersten Films erhielt er einen Oscar."
+    },
+    {
+      "tier": 2,
+      "kicker": "Tricktechnik",
+      "title": "Industrial Light & Magic",
+      "body": "Für die Spezialeffekte gründete George Lucas 1975 eine eigene Firma: Industrial Light & Magic (ILM).\n\nMit computergesteuerten Kameras und detailreichen Modellen setzte ILM neue Maßstäbe; die Firma prägt bis heute viele Hollywoodfilme."
+    },
+    {
+      "tier": 2,
+      "kicker": "Trilogien",
+      "title": "Drei mal drei Filme",
+      "body": "Die Hauptsaga besteht aus drei Trilogien:\n\n- Original-Trilogie (1977–1983), Episoden IV bis VI\n- Prequel-Trilogie (1999–2005) über Anakin Skywalkers Weg zu Darth Vader\n- Sequel-Trilogie (2015–2019) mit Rey und Kylo Ren"
+    },
+    {
+      "tier": 2,
+      "kicker": "Fans",
+      "title": "Ein Tag für die Macht",
+      "body": "Am 4. Mai feiern Fans weltweit den „Star Wars Day“: Das englische Wortspiel „May the fourth be with you“ klingt wie „May the Force be with you“.\n\nSpielzeugfiguren, Kostüme und Fan-Treffen machten Star Wars auch zu einem riesigen Geschäft."
+    },
+    {
+      "tier": 3,
+      "kicker": "Disney",
+      "title": "Ein Milliardendeal",
+      "body": "2012 kaufte Disney Lucasfilm und damit Star Wars für rund vier Milliarden Dollar.\n\n„Das Erwachen der Macht“ (2015) spielte danach weltweit rund zwei Milliarden Dollar ein."
+    },
+    {
+      "tier": 3,
+      "kicker": "Serien",
+      "title": "The Mandalorian",
+      "body": "2019 startete auf Disney+ die Serie „The Mandalorian“ über einen Kopfgeldjäger.\n\nDas kleine grüne Wesen Grogu, von Fans „Baby Yoda“ genannt, wurde über Nacht zum Internet-Star. Die Serie nutzte riesige LED-Wände statt Greenscreens."
+    },
+    {
+      "tier": 3,
+      "kicker": "Vorbilder",
+      "title": "Mythen im Weltall",
+      "body": "Lucas ließ sich von alten Mythen, Westernfilmen und dem japanischen Kino inspirieren, etwa von Akira Kurosawas „Die verborgene Festung“.\n\nDie Geschichte vom jungen Helden, der auszieht, um sich zu bewähren, folgt einem uralten Erzählmuster."
+    },
+    {
+      "tier": 3,
+      "kicker": "Wirkung",
+      "title": "Mehr als Filme",
+      "body": "Star Wars veränderte, wie Filme vermarktet werden: Lucas behielt die Rechte an Fortsetzungen und Merchandising, damals ungewöhnlich.\n\nBegriffe wie „Jedi“ oder „die dunkle Seite der Macht“ gehören heute zur Alltagssprache.",
+      "links": [
+        {
+          "title": "StarWars.com",
+          "url": "https://www.starwars.com/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wer schuf Star Wars?",
+      "options": [
+        "George Lucas",
+        "Steven Spielberg",
+        "James Cameron",
+        "Stanley Kubrick"
+      ],
+      "answer": 0,
+      "explain": "Lucas schrieb und inszenierte den ersten Film von 1977.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "In Deutschland lief der erste Film unter dem Titel „Krieg der Sterne“.",
+      "answer": true,
+      "explain": "Er kam 1977 in die US-Kinos, 1978 nach Deutschland.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Was ist hier zu sehen?",
+      "options": [
+        "Ein Lichtschwert",
+        "Ein Laserpointer",
+        "Ein Zauberstab",
+        "Eine Leuchtstoffröhre"
+      ],
+      "answer": 0,
+      "explain": "Das Lichtschwert ist die Waffe der Jedi und Sith.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='0' y='0' width='320' height='200'/><circle class='d' cx='20' cy='30' r='1.5'/><circle class='d' cx='60' cy='150' r='1.5'/><circle class='d' cx='90' cy='40' r='1.5'/><circle class='d' cx='140' cy='180' r='1.5'/><circle class='d' cx='200' cy='20' r='1.5'/><circle class='d' cx='250' cy='160' r='1.5'/><circle class='d' cx='290' cy='60' r='1.5'/><circle class='d' cx='300' cy='120' r='1.5'/><circle class='d' cx='40' cy='100' r='1.5'/><circle class='d' cx='170' cy='90' r='1.5'/><rect class='c' x='60' y='140' width='50' height='14' rx='3' transform='rotate(-35 85 147)'/><rect class='a' x='95' y='60' width='180' height='10' rx='5' transform='rotate(-35 185 65)'/></svg>",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Luke Skywalker",
+          "Jedi"
+        ],
+        [
+          "Darth Vader",
+          "Sith"
+        ],
+        [
+          "Chewbacca",
+          "Copilot von Han Solo"
+        ],
+        [
+          "R2-D2",
+          "Droide"
+        ]
+      ],
+      "explain": "Figuren der Original-Trilogie.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "„Krieg der Sterne“ startet in den USA",
+        "„Das Imperium schlägt zurück“ erscheint",
+        "Disney kauft Lucasfilm",
+        "„The Mandalorian“ startet"
+      ],
+      "explain": "1977 – 1980 – 2012 – 2019.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wer komponierte die Musik zu Star Wars?",
+      "options": [
+        "John Williams",
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "Howard Shore"
+      ],
+      "answer": 0,
+      "explain": "Er gewann dafür einen Oscar.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Am 4. Mai feiern Fans den „Star Wars Day“.",
+      "answer": true,
+      "explain": "Wegen des Wortspiels „May the fourth be with you“.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wovon handelt die Prequel-Trilogie?",
+      "options": [
+        "Von Anakin Skywalkers Weg zu Darth Vader",
+        "Von Reys Ausbildung",
+        "Von Han Solos Kindheit",
+        "Vom Bau des Todessterns"
+      ],
+      "answer": 0,
+      "explain": "Die Filme von 1999 bis 2005 erzählen die Vorgeschichte.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Für wie viel Geld kaufte Disney 2012 Lucasfilm ungefähr?",
+      "options": [
+        "Rund vier Milliarden Dollar",
+        "Rund 400 Millionen Dollar",
+        "Rund 40 Milliarden Dollar",
+        "Rund 40 Millionen Dollar"
+      ],
+      "answer": 0,
+      "explain": "Damit gingen auch die Rechte an Star Wars an Disney.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Für „The Mandalorian“ wurden riesige LED-Wände statt Greenscreens eingesetzt.",
+      "answer": true,
+      "explain": "Die Hintergründe wurden live auf LED-Wände projiziert.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "ILM",
+          "Spezialeffekte"
+        ],
+        [
+          "Grogu",
+          "„Baby Yoda“"
+        ],
+        [
+          "Akira Kurosawa",
+          "Vorbild aus Japan"
+        ]
+      ],
+      "explain": "Hintergründe zur Saga.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Was behielt George Lucas sich vertraglich vor, damals ungewöhnlich?",
+      "options": [
+        "Die Rechte an Fortsetzungen und Merchandising",
+        "Die Rolle des Darth Vader",
+        "Das Recht, alle Kinos auszuwählen",
+        "Einen Anteil an allen Oscars"
+      ],
+      "answer": 0,
+      "explain": "Das machte ihn mit Spielzeug und Fortsetzungen reich.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "„Star Wars“ von George Lucas kam 1977 ins Kino und begründete das moderne Blockbuster-Kino.",
+    "Im Zentrum stehen die Macht, Jedi gegen Sith, Lichtschwerter und die Familie Skywalker – mit der berühmten Enthüllung „Ich bin dein Vater“.",
+    "Nach dem Kauf durch Disney 2012 entstanden neue Filme und Serien wie „The Mandalorian“."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Star Wars",
+      "url": "https://de.wikipedia.org/wiki/Star_Wars"
+    },
+    {
+      "title": "Wikipedia: Krieg der Sterne",
+      "url": "https://de.wikipedia.org/wiki/Krieg_der_Sterne"
+    },
+    {
+      "title": "StarWars.com",
+      "url": "https://www.starwars.com/"
+    },
+    {
+      "title": "Industrial Light & Magic",
+      "url": "https://www.ilm.com/"
+    }
+  ]
+}

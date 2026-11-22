@@ -1,0 +1,298 @@
+{
+  "date": "2026-11-27",
+  "theme": "art",
+  "subjectKey": "pop-art",
+  "status": "published",
+  "title": "Pop-Art",
+  "subtitle": "Suppendosen, Comics und Filmstars: wie Alltag und Werbung zur Kunst wurden.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Idee",
+      "title": "Kunst aus dem Supermarkt",
+      "body": "Pop-Art entstand in den 1950er-Jahren in Großbritannien und wurde in den 1960ern in den USA berühmt. „Pop“ steht für „popular“, also populär.\n\nStatt edler Motive zeigt sie Dinge aus dem Alltag: Werbung, Comics, Konsumgüter und Prominente."
+    },
+    {
+      "tier": 1,
+      "kicker": "Warhol",
+      "title": "Die Suppendosen",
+      "body": "Andy Warhol stellte 1962 Bilder von 32 Dosen Campbell's-Suppe aus, eine für jede Sorte.\n\nDie Dosen sahen fast aus wie im Supermarktregal. Damit stellte Warhol die Frage: Was unterscheidet Kunst eigentlich von einem Produkt?",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='120' y='30' width='80' height='140' rx='6'/><rect class='a' x='120' y='40' width='80' height='55'/><rect class='d' x='120' y='95' width='80' height='65'/><ellipse class='c' cx='160' cy='30' rx='40' ry='6'/><circle class='a' cx='160' cy='128' r='12'/></svg>",
+        "caption": "Eine Suppendose als Kunstwerk",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Lichtenstein",
+      "title": "Comics in Großformat",
+      "body": "Roy Lichtenstein malte Szenen aus Comicheften riesig groß auf Leinwand, mit Sprechblasen und den typischen gedruckten Rasterpunkten.\n\nBekannt sind etwa „Whaam!“ (1963) mit einem explodierenden Kampfflugzeug und „Drowning Girl“ (1963).",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='d' x='0' y='0' width='320' height='200'/><circle class='a' cx='20' cy='20' r='5' opacity='0.8'/><circle class='a' cx='20' cy='42' r='5' opacity='0.8'/><circle class='a' cx='20' cy='64' r='5' opacity='0.8'/><circle class='a' cx='20' cy='86' r='5' opacity='0.8'/><circle class='a' cx='20' cy='108' r='5' opacity='0.8'/><circle class='a' cx='20' cy='130' r='5' opacity='0.8'/><circle class='a' cx='20' cy='152' r='5' opacity='0.8'/><circle class='a' cx='20' cy='174' r='5' opacity='0.8'/><circle class='a' cx='20' cy='196' r='5' opacity='0.8'/><circle class='a' cx='42' cy='20' r='5' opacity='0.8'/><circle class='a' cx='42' cy='42' r='5' opacity='0.8'/><circle class='a' cx='42' cy='64' r='5' opacity='0.8'/><circle class='a' cx='42' cy='86' r='5' opacity='0.8'/><circle class='a' cx='42' cy='108' r='5' opacity='0.8'/><circle class='a' cx='42' cy='130' r='5' opacity='0.8'/><circle class='a' cx='42' cy='152' r='5' opacity='0.8'/><circle class='a' cx='42' cy='174' r='5' opacity='0.8'/><circle class='a' cx='42' cy='196' r='5' opacity='0.8'/><circle class='a' cx='64' cy='20' r='5' opacity='0.8'/><circle class='a' cx='64' cy='42' r='5' opacity='0.8'/><circle class='a' cx='64' cy='64' r='5' opacity='0.8'/><circle class='a' cx='64' cy='86' r='5' opacity='0.8'/><circle class='a' cx='64' cy='108' r='5' opacity='0.8'/><circle class='a' cx='64' cy='130' r='5' opacity='0.8'/><circle class='a' cx='64' cy='152' r='5' opacity='0.8'/><circle class='a' cx='64' cy='174' r='5' opacity='0.8'/><circle class='a' cx='64' cy='196' r='5' opacity='0.8'/><circle class='a' cx='86' cy='20' r='5' opacity='0.8'/><circle class='a' cx='86' cy='42' r='5' opacity='0.8'/><circle class='a' cx='86' cy='64' r='5' opacity='0.8'/><circle class='a' cx='86' cy='86' r='5' opacity='0.8'/><circle class='a' cx='86' cy='108' r='5' opacity='0.8'/><circle class='a' cx='86' cy='130' r='5' opacity='0.8'/><circle class='a' cx='86' cy='152' r='5' opacity='0.8'/><circle class='a' cx='86' cy='174' r='5' opacity='0.8'/><circle class='a' cx='86' cy='196' r='5' opacity='0.8'/><circle class='a' cx='108' cy='20' r='5' opacity='0.8'/><circle class='a' cx='108' cy='42' r='5' opacity='0.8'/><circle class='a' cx='108' cy='64' r='5' opacity='0.8'/><circle class='a' cx='108' cy='86' r='5' opacity='0.8'/><circle class='a' cx='108' cy='108' r='5' opacity='0.8'/><circle class='a' cx='108' cy='130' r='5' opacity='0.8'/><circle class='a' cx='108' cy='152' r='5' opacity='0.8'/><circle class='a' cx='108' cy='174' r='5' opacity='0.8'/><circle class='a' cx='108' cy='196' r='5' opacity='0.8'/><circle class='a' cx='130' cy='20' r='5' opacity='0.8'/><circle class='a' cx='130' cy='42' r='5' opacity='0.8'/><circle class='a' cx='130' cy='64' r='5' opacity='0.8'/><circle class='a' cx='130' cy='86' r='5' opacity='0.8'/><circle class='a' cx='130' cy='108' r='5' opacity='0.8'/><circle class='a' cx='130' cy='130' r='5' opacity='0.8'/><circle class='a' cx='130' cy='152' r='5' opacity='0.8'/><circle class='a' cx='130' cy='174' r='5' opacity='0.8'/><circle class='a' cx='130' cy='196' r='5' opacity='0.8'/><circle class='a' cx='152' cy='20' r='5' opacity='0.8'/><circle class='a' cx='152' cy='42' r='5' opacity='0.8'/><circle class='a' cx='152' cy='64' r='5' opacity='0.8'/><circle class='a' cx='152' cy='86' r='5' opacity='0.8'/><circle class='a' cx='152' cy='108' r='5' opacity='0.8'/><circle class='a' cx='152' cy='130' r='5' opacity='0.8'/><circle class='a' cx='152' cy='152' r='5' opacity='0.8'/><circle class='a' cx='152' cy='174' r='5' opacity='0.8'/><circle class='a' cx='152' cy='196' r='5' opacity='0.8'/><rect class='b' x='170' y='40' width='130' height='70' rx='30'/><path class='b' d='M200 110 L190 135 L225 110 Z'/><rect class='d' x='190' y='65' width='90' height='8'/></svg>",
+        "caption": "Rasterpunkte und Sprechblase wie in Lichtensteins Bildern",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Merkmale",
+      "title": "So erkennst du Pop-Art",
+      "body": "- Knallige, flächige Farben\n- Motive aus Werbung, Comics und Medien\n- Wiederholung und Serie, wie in der Massenproduktion\n- Techniken wie Siebdruck\n- Oft ironisch, manchmal kritisch, oft beides zugleich"
+    },
+    {
+      "tier": 2,
+      "kicker": "Anfänge",
+      "title": "Die britischen Pioniere",
+      "body": "1956 zeigte Richard Hamilton eine Collage mit dem langen Titel „Just what is it that makes today's homes so different, so appealing?“: ein Wohnzimmer voller Werbebilder, Fernseher und Konsumgüter.\n\nSie gilt als eines der ersten Werke der Pop-Art."
+    },
+    {
+      "tier": 2,
+      "kicker": "Stars",
+      "title": "Marilyn in Serie",
+      "body": "Nach dem Tod von Marilyn Monroe 1962 druckte Warhol ihr Gesicht im Siebdruck dutzendfach nebeneinander, mal bunt, mal verblasst.\n\nSo zeigte er, wie Stars selbst zu Massenware werden. Von Warhol soll auch der Gedanke stammen, in Zukunft werde jeder für 15 Minuten berühmt sein.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='a' x='20' y='10' width='70' height='80'/><circle class='d' cx='55' cy='45' r='18'/><path class='b' d='M40 90 C42 65 68 65 70 90 Z'/><rect class='c' x='90' y='10' width='70' height='80'/><circle class='d' cx='125' cy='45' r='18'/><path class='b' d='M110 90 C112 65 138 65 140 90 Z'/><rect class='b' x='160' y='10' width='70' height='80'/><circle class='d' cx='195' cy='45' r='18'/><path class='b' d='M180 90 C182 65 208 65 210 90 Z'/><rect class='a' x='230' y='10' width='70' height='80'/><circle class='d' cx='265' cy='45' r='18'/><path class='b' d='M250 90 C252 65 278 65 280 90 Z'/><rect class='c' x='20' y='100' width='70' height='80'/><circle class='d' cx='55' cy='135' r='18'/><path class='b' d='M40 180 C42 155 68 155 70 180 Z'/><rect class='b' x='90' y='100' width='70' height='80'/><circle class='d' cx='125' cy='135' r='18'/><path class='b' d='M110 180 C112 155 138 155 140 180 Z'/><rect class='a' x='160' y='100' width='70' height='80'/><circle class='d' cx='195' cy='135' r='18'/><path class='b' d='M180 180 C182 155 208 155 210 180 Z'/><rect class='c' x='230' y='100' width='70' height='80'/><circle class='d' cx='265' cy='135' r='18'/><path class='b' d='M250 180 C252 155 278 155 280 180 Z'/></svg>",
+        "caption": "Ein Gesicht in Serie, wie in Warhols Marilyn-Bildern",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Oldenburg",
+      "title": "Riesige Alltagsdinge",
+      "body": "Claes Oldenburg vergrößerte Alltagsgegenstände ins Gigantische: weiche Hamburger, riesige Wäscheklammern, Löffel als Brücke.\n\nMit seiner Partnerin Coosje van Bruggen schuf er Großskulpturen im öffentlichen Raum, etwa „Spoonbridge and Cherry“ (1988) in Minneapolis."
+    },
+    {
+      "tier": 2,
+      "kicker": "Factory",
+      "title": "Kunst wie am Fließband",
+      "body": "Warhols Atelier in New York hieß „The Factory“, die Fabrik. Mit Assistenten druckte er dort Bilder in Serie und drehte Filme.\n\nAuch das Bananen-Cover des Albums „The Velvet Underground & Nico“ (1967) stammt von Warhol.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='a' d='M90 60 C110 150 230 170 270 120 C230 140 150 130 120 55 Z'/><path class='b' d='M85 50 L100 45 L108 62 L92 66 Z'/><rect class='c' x='20' y='20' width='280' height='160' fill='none' opacity='0.4'/></svg>",
+        "caption": "Motiv nach Warhols Bananen-Cover",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 3,
+      "kicker": "Vorläufer",
+      "title": "Johns und Rauschenberg",
+      "body": "Schon Mitte der 1950er-Jahre malte Jasper Johns die US-Flagge als Kunstwerk, und Robert Rauschenberg baute Alltagsgegenstände in seine „Combines“ ein.\n\nSie bereiteten den Weg von der abstrakten Malerei hin zur Pop-Art."
+    },
+    {
+      "tier": 3,
+      "kicker": "Deutschland",
+      "title": "Kapitalistischer Realismus",
+      "body": "1963 riefen Gerhard Richter, Sigmar Polke und Konrad Lueg in Düsseldorf den „Kapitalistischen Realismus“ aus, eine ironische Antwort auf die US-Pop-Art und den Sozialistischen Realismus der DDR.\n\nRichter und Polke wurden später zu zwei der wichtigsten Künstler der Gegenwart."
+    },
+    {
+      "tier": 3,
+      "kicker": "Kritik",
+      "title": "Feier oder Spott?",
+      "body": "Feiert Pop-Art die Konsumwelt, oder macht sie sich über sie lustig? Darüber wird bis heute gestritten.\n\nKlar ist: Sie riss die Grenze zwischen „hoher“ Kunst und Alltagskultur ein und beeinflusst Werbung, Mode und Design bis heute."
+    },
+    {
+      "tier": 3,
+      "kicker": "Markt",
+      "title": "Rekordpreise",
+      "body": "Pop-Art ist heute extrem wertvoll. Warhols „Shot Sage Blue Marilyn“ wurde 2022 für rund 195 Millionen Dollar versteigert, ein Rekord für ein Kunstwerk des 20. Jahrhunderts.\n\nEine ironische Pointe: Bilder über Massenware wurden zu Unikaten der Luxusklasse.",
+      "links": [
+        {
+          "title": "MoMA: Andy Warhol, Campbell's Soup Cans",
+          "url": "https://www.moma.org/collection/works/79809"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Welche Motive zeigt die Pop-Art typischerweise?",
+      "options": [
+        "Werbung, Comics und Alltagsprodukte",
+        "Heilige und Engel",
+        "Antike Götter",
+        "Nur abstrakte Formen"
+      ],
+      "answer": 0,
+      "explain": "„Pop“ steht für populär: Motive aus der Massenkultur.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welches Werk ist hier angedeutet?",
+      "options": [
+        "Warhols Suppendosen",
+        "Lichtensteins „Whaam!“",
+        "Oldenburgs Löffelbrücke",
+        "Hamiltons Collage"
+      ],
+      "answer": 0,
+      "explain": "1962 stellte Warhol 32 Campbell's-Suppendosen aus.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='b' x='120' y='30' width='80' height='140' rx='6'/><rect class='a' x='120' y='40' width='80' height='55'/><rect class='d' x='120' y='95' width='80' height='65'/><ellipse class='c' cx='160' cy='30' rx='40' ry='6'/><circle class='a' cx='160' cy='128' r='12'/></svg>",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Roy Lichtenstein malte Comic-Szenen mit sichtbaren Rasterpunkten.",
+      "answer": true,
+      "explain": "Die Punkte ahmen den billigen Comicdruck nach.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne Künstler und Motiv zu.",
+      "pairs": [
+        [
+          "Andy Warhol",
+          "Suppendosen"
+        ],
+        [
+          "Roy Lichtenstein",
+          "Comics"
+        ],
+        [
+          "Pop",
+          "Popular"
+        ]
+      ],
+      "explain": "Namen und Begriff der Pop-Art.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Werke in die richtige Reihenfolge.",
+      "items": [
+        "Hamiltons Collage „Just what is it …“",
+        "Warhols Suppendosen",
+        "Lichtensteins „Whaam!“",
+        "Warhols Bananen-Cover"
+      ],
+      "explain": "1956 – 1962 – 1963 – 1967.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Welche Technik nutzte Warhol für seine Marilyn-Bilder?",
+      "options": [
+        "Siebdruck",
+        "Ölmalerei in Schichten",
+        "Mosaik",
+        "Holzschnitt"
+      ],
+      "answer": 0,
+      "explain": "Mit dem Siebdruck ließ sich ein Motiv vielfach wiederholen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='a' x='20' y='10' width='70' height='80'/><circle class='d' cx='55' cy='45' r='18'/><path class='b' d='M40 90 C42 65 68 65 70 90 Z'/><rect class='c' x='90' y='10' width='70' height='80'/><circle class='d' cx='125' cy='45' r='18'/><path class='b' d='M110 90 C112 65 138 65 140 90 Z'/><rect class='b' x='160' y='10' width='70' height='80'/><circle class='d' cx='195' cy='45' r='18'/><path class='b' d='M180 90 C182 65 208 65 210 90 Z'/><rect class='a' x='230' y='10' width='70' height='80'/><circle class='d' cx='265' cy='45' r='18'/><path class='b' d='M250 90 C252 65 278 65 280 90 Z'/><rect class='c' x='20' y='100' width='70' height='80'/><circle class='d' cx='55' cy='135' r='18'/><path class='b' d='M40 180 C42 155 68 155 70 180 Z'/><rect class='b' x='90' y='100' width='70' height='80'/><circle class='d' cx='125' cy='135' r='18'/><path class='b' d='M110 180 C112 155 138 155 140 180 Z'/><rect class='a' x='160' y='100' width='70' height='80'/><circle class='d' cx='195' cy='135' r='18'/><path class='b' d='M180 180 C182 155 208 155 210 180 Z'/><rect class='c' x='230' y='100' width='70' height='80'/><circle class='d' cx='265' cy='135' r='18'/><path class='b' d='M250 180 C252 155 278 155 280 180 Z'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Warhols Atelier hieß „The Factory“.",
+      "answer": true,
+      "explain": "Dort entstanden Bilder in Serie und Filme.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Was ist typisch für die Werke von Claes Oldenburg?",
+      "options": [
+        "Riesig vergrößerte Alltagsgegenstände",
+        "Winzige Miniaturen",
+        "Porträts von Königen",
+        "Landschaften im Nebel"
+      ],
+      "answer": 0,
+      "explain": "Etwa ein Löffel als Brücke in Minneapolis.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wie nannten Richter, Polke und Lueg ihre deutsche Antwort auf die Pop-Art?",
+      "options": [
+        "Kapitalistischer Realismus",
+        "Neue Sachlichkeit",
+        "Fluxus",
+        "Junge Wilde"
+      ],
+      "answer": 0,
+      "explain": "Der Name spielte ironisch auf den Sozialistischen Realismus an.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Jasper Johns malte die US-Flagge schon Mitte der 1950er-Jahre als Kunstwerk.",
+      "answer": true,
+      "explain": "Er gilt als Wegbereiter der Pop-Art.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Shot Sage Blue Marilyn",
+          "Rekordauktion 2022"
+        ],
+        [
+          "Spoonbridge and Cherry",
+          "Minneapolis"
+        ],
+        [
+          "Combines",
+          "Robert Rauschenberg"
+        ]
+      ],
+      "explain": "Werke und Orte der Pop-Art.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wo wurde die Pop-Art zuerst entwickelt?",
+      "options": [
+        "In Großbritannien",
+        "In Frankreich",
+        "In Japan",
+        "In Italien"
+      ],
+      "answer": 0,
+      "explain": "Erste Werke entstanden Mitte der 1950er in London, berühmt wurde sie in den USA.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Pop-Art (ab Mitte der 1950er) machte Werbung, Comics, Konsumgüter und Stars zum Thema der Kunst.",
+    "Andy Warhol (Suppendosen, Marilyn) und Roy Lichtenstein (Comics mit Rasterpunkten) sind ihre bekanntesten Vertreter.",
+    "Sie riss die Grenze zwischen „hoher“ Kunst und Alltagskultur ein; in Deutschland antworteten Richter und Polke mit dem „Kapitalistischen Realismus“."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Pop Art",
+      "url": "https://de.wikipedia.org/wiki/Pop_Art"
+    },
+    {
+      "title": "MoMA: Campbell's Soup Cans",
+      "url": "https://www.moma.org/collection/works/79809"
+    },
+    {
+      "title": "Tate: Roy Lichtenstein, Whaam!",
+      "url": "https://www.tate.org.uk/art/artworks/lichtenstein-whaam-t00897"
+    },
+    {
+      "title": "Wikipedia: Kapitalistischer Realismus",
+      "url": "https://de.wikipedia.org/wiki/Kapitalistischer_Realismus"
+    }
+  ]
+}
