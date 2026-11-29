@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-01",
+  "theme": "geography",
+  "subjectKey": "Australien",
+  "status": "published",
+  "title": "Australien",
+  "subtitle": "Ein Land so groß wie ein Kontinent: Outback, Korallenriffe und Tiere, die es nirgends sonst gibt.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Steckbrief",
+      "title": "Australien auf einen Blick",
+      "body": "- Hauptstadt: Canberra, größte Stadt: Sydney\n- Einwohner: rund 27 Millionen\n- Fläche: rund 7,7 Millionen km², das sechstgrößte Land der Erde\n- Sprache: Englisch\n- Währung: Australischer Dollar"
+    },
+    {
+      "tier": 1,
+      "kicker": "Flagge",
+      "title": "Kreuz des Südens",
+      "body": "Die Flagge zeigt oben links den britischen Union Jack, darunter einen großen siebenzackigen Stern. Rechts leuchtet das Sternbild Kreuz des Südens, das man nur auf der Südhalbkugel sieht.\n\nDer große Stern steht für die Föderation der Bundesstaaten und Territorien.",
+      "img": {
+        "svg": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg'><rect width='300' height='150' fill='#00008B'/><rect width='150' height='75' fill='#00008B'/><path d='M0 0 L150 75 M150 0 L0 75' stroke='#FFFFFF' stroke-width='15'/><path d='M0 0 L150 75 M150 0 L0 75' stroke='#E4002B' stroke-width='5'/><path d='M75 0 V75 M0 37.5 H150' stroke='#FFFFFF' stroke-width='25'/><path d='M75 0 V75 M0 37.5 H150' stroke='#E4002B' stroke-width='15'/><circle cx='75' cy='112' r='13' fill='#FFFFFF'/><circle cx='225' cy='30' r='6' fill='#FFFFFF'/><circle cx='190' cy='70' r='6' fill='#FFFFFF'/><circle cx='260' cy='60' r='6' fill='#FFFFFF'/><circle cx='225' cy='125' r='6' fill='#FFFFFF'/><circle cx='240' cy='85' r='3' fill='#FFFFFF'/></svg>",
+        "caption": "Die Flagge Australiens",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Tiere",
+      "title": "Kängurus und Koalas",
+      "body": "Australien ist berühmt für Tiere, die es fast nur hier gibt: Kängurus, Koalas, Wombats und das Schnabeltier, ein Säugetier, das Eier legt.\n\nKänguru und Emu zieren auch das Staatswappen.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><path class='b' d='M110 170 L130 120 C120 100 125 75 150 70 C160 60 170 50 175 35 L182 40 L180 55 C190 60 195 70 188 78 C200 95 200 120 190 140 L215 170 L195 170 L175 150 L160 170 Z'/><path class='b' d='M120 150 C90 160 60 170 40 185 C70 180 100 172 125 165 Z'/><circle class='d' cx='180' cy='60' r='3'/></svg>",
+        "caption": "Das Känguru, Wappentier Australiens",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Uluru",
+      "title": "Der heilige Berg",
+      "body": "Mitten im trockenen Landesinneren, dem Outback, erhebt sich der Uluru, ein gewaltiger rötlicher Sandsteinfelsen.\n\nFür die Aborigines vom Volk der Anangu ist er heilig. Seit 2019 ist das Besteigen verboten.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='a' x='0' y='0' width='320' height='200' opacity='0.15'/><rect class='c' x='0' y='160' width='320' height='40' opacity='0.5'/><path class='a' d='M30 160 C40 110 80 95 160 92 C240 95 280 110 290 160 Z'/><path class='sb' stroke-width='2' d='M90 110 V158 M140 96 V158 M200 98 V158' opacity='0.4'/><circle class='a' cx='260' cy='40' r='18' opacity='0.7'/></svg>",
+        "caption": "Der Uluru im Outback",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Erste Völker",
+      "title": "Über 50.000 Jahre Geschichte",
+      "body": "Aborigines und die Bewohner der Torres-Strait-Inseln leben seit mindestens 50.000 Jahren auf dem Kontinent. Sie gehören zu den ältesten durchgehend bestehenden Kulturen der Welt.\n\nDie europäische Besiedlung brachte ihnen Vertreibung, Krankheiten und Gewalt."
+    },
+    {
+      "tier": 2,
+      "kicker": "1788",
+      "title": "Die Erste Flotte",
+      "body": "Am 26. Januar 1788 landete die britische „First Fleet“ in Sydney Cove und gründete eine Strafkolonie. Viele der ersten Siedler waren Sträflinge.\n\nDer 26. Januar ist heute Nationalfeiertag. Für viele Aborigines ist er dagegen ein Tag der Trauer, den sie „Invasion Day“ nennen."
+    },
+    {
+      "tier": 2,
+      "kicker": "Sydney",
+      "title": "Die Oper am Hafen",
+      "body": "Das Opernhaus von Sydney mit seinem Dach aus muschelartigen Schalen entwarf der Däne Jørn Utzon. Es wurde 1973 eröffnet.\n\nSeit 2007 gehört es zum UNESCO-Welterbe und ist das bekannteste Bauwerk des Landes.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.5'/><rect class='b' x='50' y='140' width='230' height='12'/><path class='d' d='M70 140 C80 90 110 60 130 50 C125 90 115 120 110 140 Z'/><path class='sb' stroke-width='2' d='M70 140 C80 90 110 60 130 50 C125 90 115 120 110 140 Z'/><path class='d' d='M115 140 C130 80 165 50 190 40 C180 85 170 120 165 140 Z'/><path class='sb' stroke-width='2' d='M115 140 C130 80 165 50 190 40 C180 85 170 120 165 140 Z'/><path class='d' d='M170 140 C185 95 215 75 240 70 C230 100 222 125 220 140 Z'/><path class='sb' stroke-width='2' d='M170 140 C185 95 215 75 240 70 C230 100 222 125 220 140 Z'/></svg>",
+        "caption": "Das Opernhaus von Sydney",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Riff",
+      "title": "Das Great Barrier Reef",
+      "body": "Vor der Nordostküste erstreckt sich über rund 2.300 Kilometer das Great Barrier Reef, das größte Korallenriffsystem der Welt.\n\nSteigende Meerestemperaturen führen immer häufiger zur Korallenbleiche, die das Riff stark bedroht."
+    },
+    {
+      "tier": 3,
+      "kicker": "Staat",
+      "title": "Monarchie mit Wahlpflicht",
+      "body": "Australien ist seit dem 1. Januar 1901 ein Bundesstaat aus sechs Bundesstaaten und mehreren Territorien. Staatsoberhaupt ist König Charles III.\n\n1999 lehnten die Australier in einer Volksabstimmung ab, eine Republik zu werden. Bei Bundeswahlen gilt seit 1924 Wahlpflicht."
+    },
+    {
+      "tier": 3,
+      "kicker": "2023",
+      "title": "Die „Voice“-Abstimmung",
+      "body": "2023 stimmten die Australier über eine „Stimme“ der Ureinwohner im Parlament ab, ein beratendes Gremium mit Verfassungsrang.\n\nDer Vorschlag scheiterte deutlich. Die Debatte über Anerkennung und Mitsprache der ersten Völker geht weiter."
+    },
+    {
+      "tier": 3,
+      "kicker": "Klima",
+      "title": "Trocken und extrem",
+      "body": "Große Teile des Landes sind Wüste oder Steppe; die meisten Menschen leben an den Küsten, vor allem im Südosten.\n\nDürren, Hitzewellen und Buschfeuer prägen das Land. Die Buschfeuer 2019/20 verbrannten riesige Flächen; nach Schätzungen der Umweltorganisation WWF wurden fast drei Milliarden Tiere getötet oder vertrieben."
+    },
+    {
+      "tier": 3,
+      "kicker": "Geschichte",
+      "title": "Goldrausch und Einwanderung",
+      "body": "In den 1850er-Jahren löste ein Goldrausch in Victoria und New South Wales einen Einwanderungsschub aus.\n\nHeute ist Australien ein Einwanderungsland: Fast ein Drittel der Einwohner wurde im Ausland geboren.",
+      "links": [
+        {
+          "title": "Australian Bureau of Statistics",
+          "url": "https://www.abs.gov.au/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wie heißt die Hauptstadt Australiens?",
+      "options": [
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "answer": 0,
+      "explain": "Sydney ist die größte Stadt, Hauptstadt ist Canberra.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Zu welchem Land gehört diese Flagge?",
+      "options": [
+        "Australien",
+        "Neuseeland",
+        "Fidschi",
+        "Großbritannien"
+      ],
+      "answer": 0,
+      "explain": "Der große siebenzackige Stern unter dem Union Jack ist typisch für Australien.",
+      "svg": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg'><rect width='300' height='150' fill='#00008B'/><rect width='150' height='75' fill='#00008B'/><path d='M0 0 L150 75 M150 0 L0 75' stroke='#FFFFFF' stroke-width='15'/><path d='M0 0 L150 75 M150 0 L0 75' stroke='#E4002B' stroke-width='5'/><path d='M75 0 V75 M0 37.5 H150' stroke='#FFFFFF' stroke-width='25'/><path d='M75 0 V75 M0 37.5 H150' stroke='#E4002B' stroke-width='15'/><circle cx='75' cy='112' r='13' fill='#FFFFFF'/><circle cx='225' cy='30' r='6' fill='#FFFFFF'/><circle cx='190' cy='70' r='6' fill='#FFFFFF'/><circle cx='260' cy='60' r='6' fill='#FFFFFF'/><circle cx='225' cy='125' r='6' fill='#FFFFFF'/><circle cx='240' cy='85' r='3' fill='#FFFFFF'/></svg>",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Das Schnabeltier ist ein Säugetier, das Eier legt.",
+      "answer": true,
+      "explain": "Es kommt nur in Australien vor.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Uluru",
+          "Heiliger Felsen der Anangu"
+        ],
+        [
+          "Outback",
+          "Trockenes Landesinneres"
+        ],
+        [
+          "Sydney",
+          "Größte Stadt"
+        ]
+      ],
+      "explain": "Orte und Begriffe aus Australien.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Landung der Ersten Flotte",
+        "Gründung des Bundesstaats Australien",
+        "Eröffnung des Opernhauses in Sydney",
+        "Volksabstimmung über eine Republik"
+      ],
+      "explain": "1788 – 1901 – 1973 – 1999.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Welches Bauwerk ist hier angedeutet?",
+      "options": [
+        "Das Opernhaus von Sydney",
+        "Die Elbphilharmonie",
+        "Das Guggenheim-Museum Bilbao",
+        "Der Louvre"
+      ],
+      "answer": 0,
+      "explain": "Jørn Utzon entwarf das Dach aus muschelartigen Schalen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.5'/><rect class='b' x='50' y='140' width='230' height='12'/><path class='d' d='M70 140 C80 90 110 60 130 50 C125 90 115 120 110 140 Z'/><path class='sb' stroke-width='2' d='M70 140 C80 90 110 60 130 50 C125 90 115 120 110 140 Z'/><path class='d' d='M115 140 C130 80 165 50 190 40 C180 85 170 120 165 140 Z'/><path class='sb' stroke-width='2' d='M115 140 C130 80 165 50 190 40 C180 85 170 120 165 140 Z'/><path class='d' d='M170 140 C185 95 215 75 240 70 C230 100 222 125 220 140 Z'/><path class='sb' stroke-width='2' d='M170 140 C185 95 215 75 240 70 C230 100 222 125 220 140 Z'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Seit 2019 darf der Uluru nicht mehr bestiegen werden.",
+      "answer": true,
+      "explain": "Er ist für die Anangu heilig.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Was bedroht das Great Barrier Reef besonders?",
+      "options": [
+        "Korallenbleiche durch wärmeres Wasser",
+        "Zu viel Süßwasser",
+        "Vulkanausbrüche",
+        "Eisberge"
+      ],
+      "answer": 0,
+      "explain": "Hitzewellen im Meer lassen die Korallen ausbleichen.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wer ist Staatsoberhaupt Australiens?",
+      "options": [
+        "König Charles III.",
+        "Ein gewählter Präsident",
+        "Der Premierminister",
+        "Der Gouverneur von Sydney"
+      ],
+      "answer": 0,
+      "explain": "1999 lehnten die Australier eine Republik ab.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Bei Bundeswahlen in Australien gibt es eine Wahlpflicht.",
+      "answer": true,
+      "explain": "Sie gilt seit 1924.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Voice-Referendum",
+          "2023"
+        ],
+        [
+          "Goldrausch",
+          "1850er-Jahre"
+        ],
+        [
+          "Gründung des Bundesstaats",
+          "1901"
+        ],
+        [
+          "Invasion Day",
+          "26. Januar"
+        ]
+      ],
+      "explain": "Daten der australischen Geschichte.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wo lebt der Großteil der Australier?",
+      "options": [
+        "An den Küsten, vor allem im Südosten",
+        "Im Outback",
+        "Am Uluru",
+        "In der Wüste im Westen"
+      ],
+      "answer": 0,
+      "explain": "Das Landesinnere ist überwiegend trocken.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Australien ist das sechstgrößte Land der Erde; Hauptstadt ist Canberra, größte Stadt Sydney.",
+    "Aborigines und Torres-Strait-Insulaner leben seit mindestens 50.000 Jahren hier; 1788 begann die britische Kolonisierung.",
+    "Wahrzeichen sind der Uluru, das Great Barrier Reef und das Opernhaus von Sydney."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Australien",
+      "url": "https://de.wikipedia.org/wiki/Australien"
+    },
+    {
+      "title": "UNESCO: Great Barrier Reef",
+      "url": "https://whc.unesco.org/en/list/154"
+    },
+    {
+      "title": "UNESCO: Sydney Opera House",
+      "url": "https://whc.unesco.org/en/list/166"
+    },
+    {
+      "title": "Parks Australia: Uluru-Kata Tjuta",
+      "url": "https://parksaustralia.gov.au/uluru/"
+    }
+  ]
+}

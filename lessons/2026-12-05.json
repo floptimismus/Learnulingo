@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-05",
+  "theme": "pop",
+  "subjectKey": "harry-potter",
+  "status": "published",
+  "title": "Harry Potter",
+  "subtitle": "Ein Junge mit Blitznarbe, eine Zauberschule und eine Buchreihe, die Generationen zum Lesen brachte.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Die Bücher",
+      "title": "Sieben Bände Zauberwelt",
+      "body": "Die britische Autorin Joanne K. Rowling veröffentlichte zwischen 1997 und 2007 sieben Harry-Potter-Romane.\n\nDie Reihe verkaufte sich weltweit mehr als 600 Millionen Mal und wurde in über 80 Sprachen übersetzt. Sie gehört damit zu den erfolgreichsten Buchreihen überhaupt.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='sb' stroke-width='8' cx='110' cy='110' r='40'/><circle class='sb' stroke-width='8' cx='210' cy='110' r='40'/><path class='sb' stroke-width='8' d='M150 105 Q160 95 170 105 M70 105 L30 90 M250 105 L290 90'/><path class='sa' stroke-width='6' d='M160 20 L148 45 L163 42 L150 70'/></svg>",
+        "caption": "Runde Brille und Blitznarbe: Harrys Erkennungszeichen",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Die Geschichte",
+      "title": "Der Junge, der überlebte",
+      "body": "Harry wächst als Waise bei seiner gemeinen Tante und seinem Onkel auf. An seinem elften Geburtstag erfährt er, dass er ein Zauberer ist.\n\nEr besucht die Zauberschule Hogwarts und muss sich dem dunklen Magier Lord Voldemort stellen, der einst seine Eltern tötete."
+    },
+    {
+      "tier": 1,
+      "kicker": "Hogwarts",
+      "title": "Die vier Häuser",
+      "body": "In Hogwarts teilt der Sprechende Hut jeden neuen Schüler einem von vier Häusern zu:\n\n- Gryffindor: Mut\n- Hufflepuff: Treue und Fleiß\n- Ravenclaw: Klugheit\n- Slytherin: Ehrgeiz und List",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><rect class='b' x='80' y='90' width='160' height='80'/><rect class='b' x='60' y='60' width='30' height='110'/><path class='b' d='M55 60 L75 25 L95 60 Z'/><rect class='b' x='230' y='50' width='30' height='120'/><path class='b' d='M225 50 L245 10 L265 50 Z'/><rect class='b' x='145' y='40' width='30' height='60'/><path class='b' d='M140 40 L160 5 L180 40 Z'/><rect class='a' x='110' y='110' width='10' height='14'/><rect class='a' x='155' y='110' width='10' height='14'/><rect class='a' x='200' y='110' width='10' height='14'/><circle class='d' cx='280' cy='30' r='10'/></svg>",
+        "caption": "Das Schloss Hogwarts",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Freunde",
+      "title": "Harry, Ron und Hermine",
+      "body": "An Harrys Seite stehen seine besten Freunde Ron Weasley und Hermine Granger.\n\nIn den Verfilmungen spielten Daniel Radcliffe, Rupert Grint und Emma Watson die drei und wurden damit weltberühmt."
+    },
+    {
+      "tier": 2,
+      "kicker": "Anfang",
+      "title": "Eine Idee im Zug",
+      "body": "Die Idee zu Harry Potter kam Rowling 1990 während einer verspäteten Zugfahrt von Manchester nach London.\n\nDas Manuskript des ersten Bandes lehnten mehrere Verlage ab. Erst der kleine Verlag Bloomsbury brachte „Harry Potter and the Philosopher's Stone“ 1997 heraus.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='160' width='320' height='8'/><rect class='a' x='40' y='90' width='160' height='60' rx='8'/><rect class='a' x='200' y='70' width='70' height='80' rx='6'/><rect class='b' x='220' y='45' width='18' height='30'/><circle class='b' cx='80' cy='155' r='14'/><circle class='b' cx='150' cy='155' r='14'/><circle class='b' cx='235' cy='155' r='14'/><rect class='d' x='60' y='105' width='25' height='20'/><rect class='d' x='105' y='105' width='25' height='20'/><rect class='d' x='150' y='105' width='25' height='20'/><circle class='c' cx='230' cy='30' r='12' opacity='0.5'/><circle class='c' cx='250' cy='15' r='9' opacity='0.4'/></svg>",
+        "caption": "Der Hogwarts-Express",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Deutschland",
+      "title": "Der Stein der Weisen",
+      "body": "Auf Deutsch erschien der erste Band 1998 beim Carlsen Verlag als „Harry Potter und der Stein der Weisen“, übersetzt von Klaus Fritz.\n\nVor dem Erscheinen späterer Bände standen Fans um Mitternacht vor den Buchläden Schlange."
+    },
+    {
+      "tier": 2,
+      "kicker": "Quidditch",
+      "title": "Sport auf Besen",
+      "body": "Der Zaubersport Quidditch wird auf fliegenden Besen gespielt. Wer den winzigen, geflügelten Goldenen Schnatz fängt, beendet das Spiel.\n\nInspiriert davon wird heute auch in der echten Welt gespielt, mit Besen zwischen den Beinen, aber am Boden.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='a' cx='160' cy='100' r='22'/><path class='c' d='M138 95 C100 60 60 70 40 95 C80 90 110 100 138 102 Z'/><path class='c' d='M182 95 C220 60 260 70 280 95 C240 90 210 100 182 102 Z'/><path class='sb' stroke-width='2' d='M150 88 Q160 100 170 88'/></svg>",
+        "caption": "Der Goldene Schnatz",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Filme",
+      "title": "Acht Filme in zehn Jahren",
+      "body": "Von 2001 bis 2011 entstanden acht Kinofilme; der letzte Band wurde auf zwei Filme aufgeteilt.\n\nDie Reihe gehört zu den erfolgreichsten Filmreihen der Geschichte. Gedreht wurde vor allem in Großbritannien, unter anderem in Oxford und an der Kathedrale von Gloucester."
+    },
+    {
+      "tier": 3,
+      "kicker": "Gleis 9¾",
+      "title": "Der Weg nach Hogwarts",
+      "body": "Der Hogwarts-Express fährt vom Bahnhof King's Cross in London ab, von Gleis neundreiviertel, das nur Zauberer finden.\n\nIm echten Bahnhof gibt es heute eine Wand mit einem halb verschwundenen Gepäckwagen, an der sich Fans fotografieren lassen."
+    },
+    {
+      "tier": 3,
+      "kicker": "Theater",
+      "title": "Harry Potter und das verwunschene Kind",
+      "body": "2016 kam in London das Theaterstück „Harry Potter and the Cursed Child“ auf die Bühne. Es spielt 19 Jahre nach dem letzten Buch und erzählt von Harrys Sohn Albus.\n\nInzwischen wird es in mehreren Ländern gespielt, auch in Hamburg."
+    },
+    {
+      "tier": 3,
+      "kicker": "Themen",
+      "title": "Mehr als Zauberei",
+      "body": "Hinter Zaubersprüchen und Fabelwesen geht es um ernste Themen: Freundschaft und Mut, Tod und Trauer, Vorurteile und den Missbrauch von Macht.\n\nDie Bücher wachsen mit ihren Lesern: Die späteren Bände sind deutlich dunkler und länger als der erste."
+    },
+    {
+      "tier": 3,
+      "kicker": "Wirkung",
+      "title": "Eine Generation liest",
+      "body": "Harry Potter brachte viele Kinder zum Lesen dicker Bücher und machte Jugendliteratur auch bei Erwachsenen beliebt.\n\nIn der Nähe von London können Fans in den Warner-Bros.-Studios Originalkulissen der Filme besuchen.",
+      "links": [
+        {
+          "title": "Harry Potter (offizielle Seite)",
+          "url": "https://www.harrypotter.com/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wer schrieb die Harry-Potter-Bücher?",
+      "options": [
+        "Joanne K. Rowling",
+        "J. R. R. Tolkien",
+        "Cornelia Funke",
+        "Roald Dahl"
+      ],
+      "answer": 0,
+      "explain": "Die Britin veröffentlichte die sieben Bände zwischen 1997 und 2007.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Woran erkennt man Harry Potter?",
+      "options": [
+        "Runde Brille und Blitznarbe",
+        "Rote Mütze und Bart",
+        "Augenklappe und Hut",
+        "Spitzer Hut und Umhang aus Gold"
+      ],
+      "answer": 0,
+      "explain": "Die Narbe stammt von Voldemorts Angriff.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='sb' stroke-width='8' cx='110' cy='110' r='40'/><circle class='sb' stroke-width='8' cx='210' cy='110' r='40'/><path class='sb' stroke-width='8' d='M150 105 Q160 95 170 105 M70 105 L30 90 M250 105 L290 90'/><path class='sa' stroke-width='6' d='M160 20 L148 45 L163 42 L150 70'/></svg>",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne Haus und Eigenschaft zu.",
+      "pairs": [
+        [
+          "Gryffindor",
+          "Mut"
+        ],
+        [
+          "Hufflepuff",
+          "Treue"
+        ],
+        [
+          "Ravenclaw",
+          "Klugheit"
+        ],
+        [
+          "Slytherin",
+          "Ehrgeiz"
+        ]
+      ],
+      "explain": "Die vier Häuser von Hogwarts.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Harry erfährt an seinem elften Geburtstag, dass er ein Zauberer ist.",
+      "answer": true,
+      "explain": "Danach beginnt er seine Ausbildung in Hogwarts.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Der erste Band erscheint",
+        "Der erste Film kommt ins Kino",
+        "Der siebte Band erscheint",
+        "Das Theaterstück „Cursed Child“ startet"
+      ],
+      "explain": "1997 – 2001 – 2007 – 2016.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Was beendet ein Quidditch-Spiel?",
+      "options": [
+        "Das Fangen des Goldenen Schnatzes",
+        "Ein Tor mit dem Quaffel",
+        "Der Sonnenuntergang",
+        "Ein Zauberspruch des Schiedsrichters"
+      ],
+      "answer": 0,
+      "explain": "Der Schnatz ist winzig, golden und geflügelt.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='a' cx='160' cy='100' r='22'/><path class='c' d='M138 95 C100 60 60 70 40 95 C80 90 110 100 138 102 Z'/><path class='c' d='M182 95 C220 60 260 70 280 95 C240 90 210 100 182 102 Z'/><path class='sb' stroke-width='2' d='M150 88 Q160 100 170 88'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Der erste Band wurde vom ersten Verlag angenommen, dem Rowling ihn anbot.",
+      "answer": false,
+      "explain": "Mehrere Verlage lehnten ab, erst Bloomsbury griff zu.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wie heißt der erste Band auf Deutsch?",
+      "options": [
+        "„Harry Potter und der Stein der Weisen“",
+        "„Harry Potter und die Kammer des Schreckens“",
+        "„Harry Potter und der Feuerkelch“",
+        "„Harry Potter und die Heiligtümer des Todes“"
+      ],
+      "answer": 0,
+      "explain": "Er erschien 1998 bei Carlsen.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "image",
+      "prompt": "Von welchem Bahnhof fährt der Hogwarts-Express?",
+      "options": [
+        "King's Cross in London",
+        "Paddington",
+        "Waterloo",
+        "Edinburgh Waverley"
+      ],
+      "answer": 0,
+      "explain": "Von Gleis neundreiviertel.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='160' width='320' height='8'/><rect class='a' x='40' y='90' width='160' height='60' rx='8'/><rect class='a' x='200' y='70' width='70' height='80' rx='6'/><rect class='b' x='220' y='45' width='18' height='30'/><circle class='b' cx='80' cy='155' r='14'/><circle class='b' cx='150' cy='155' r='14'/><circle class='b' cx='235' cy='155' r='14'/><rect class='d' x='60' y='105' width='25' height='20'/><rect class='d' x='105' y='105' width='25' height='20'/><rect class='d' x='150' y='105' width='25' height='20'/><circle class='c' cx='230' cy='30' r='12' opacity='0.5'/><circle class='c' cx='250' cy='15' r='9' opacity='0.4'/></svg>",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "„Harry Potter and the Cursed Child“ ist ein Theaterstück über Harrys Sohn Albus.",
+      "answer": true,
+      "explain": "Es spielt 19 Jahre nach dem letzten Band.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Daniel Radcliffe",
+          "Harry"
+        ],
+        [
+          "Emma Watson",
+          "Hermine"
+        ],
+        [
+          "Rupert Grint",
+          "Ron"
+        ]
+      ],
+      "explain": "Die Hauptdarsteller der Filme.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wie viele Kinofilme entstanden zu den sieben Büchern?",
+      "options": [
+        "Acht",
+        "Sieben",
+        "Sechs",
+        "Zehn"
+      ],
+      "answer": 0,
+      "explain": "Der letzte Band wurde auf zwei Filme aufgeteilt.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Joanne K. Rowling veröffentlichte von 1997 bis 2007 sieben Harry-Potter-Bände, die sich über 600 Millionen Mal verkauften.",
+    "Harry besucht mit Ron und Hermine die Zauberschule Hogwarts und kämpft gegen Lord Voldemort.",
+    "Acht Filme (2001–2011), ein Theaterstück und vieles mehr machten Harry Potter zu einem weltweiten Phänomen."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Harry Potter",
+      "url": "https://de.wikipedia.org/wiki/Harry_Potter"
+    },
+    {
+      "title": "Carlsen Verlag: Harry Potter",
+      "url": "https://www.carlsen.de/harry-potter"
+    },
+    {
+      "title": "Harry Potter (offizielle Seite)",
+      "url": "https://www.harrypotter.com/"
+    },
+    {
+      "title": "Warner Bros. Studio Tour London",
+      "url": "https://www.wbstudiotour.co.uk/"
+    }
+  ]
+}

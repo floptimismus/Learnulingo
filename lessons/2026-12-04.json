@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-04",
+  "theme": "art",
+  "subjectKey": "kubismus",
+  "status": "published",
+  "title": "Kubismus",
+  "subtitle": "Picasso, Braque und die Zerlegung der Welt in Flächen und Kanten.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Idee",
+      "title": "Ein Ding von allen Seiten",
+      "body": "Der Kubismus entstand ab 1907 in Paris. Seine Erfinder Pablo Picasso und Georges Braque zeigten Gegenstände nicht aus einem einzigen Blickwinkel, sondern aus mehreren gleichzeitig.\n\nDazu zerlegten sie Menschen, Gitarren und Flaschen in kantige Flächen und setzten sie neu zusammen.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M80 40 L160 20 L150 100 Z'/><path class='b' d='M160 20 L240 50 L150 100 Z'/><path class='a' d='M80 40 L150 100 L70 140 Z' opacity='0.8'/><path class='c' d='M150 100 L240 50 L250 140 Z' opacity='0.7'/><path class='b' d='M70 140 L150 100 L160 185 Z' opacity='0.8'/><path class='a' d='M150 100 L250 140 L160 185 Z' opacity='0.6'/><circle class='d' cx='130' cy='75' r='7'/><circle class='d' cx='190' cy='70' r='7'/></svg>",
+        "caption": "Ein Gesicht, zerlegt in kantige Flächen",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Name",
+      "title": "Lauter kleine Würfel",
+      "body": "Der Name stammt vom französischen Kritiker Louis Vauxcelles. 1908 schrieb er über Landschaftsbilder von Braque, der Maler reduziere alles auf „kleine Würfel“ (frz. „cubes“).\n\nWie so oft wurde aus dem Spott ein Stilbegriff.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='a' d='M110 80 L160 55 L210 80 L160 105 Z'/><path class='b' d='M110 80 L160 105 V165 L110 140 Z'/><path class='c' d='M210 80 L160 105 V165 L210 140 Z'/><path class='a' d='M220 120 L250 105 L280 120 L250 135 Z' opacity='0.7'/><path class='c' d='M220 120 L250 135 V170 L220 155 Z' opacity='0.7'/></svg>",
+        "caption": "Würfelformen gaben dem Stil seinen Namen",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Picasso",
+      "title": "Les Demoiselles d'Avignon",
+      "body": "1907 malte Picasso „Les Demoiselles d'Avignon“: fünf Frauen mit kantigen Körpern und maskenhaften Gesichtern, beeinflusst von afrikanischer und iberischer Kunst.\n\nSelbst Freunde waren schockiert. Heute gilt das Bild als Wendepunkt zur modernen Kunst; es hängt im Museum of Modern Art in New York."
+    },
+    {
+      "tier": 1,
+      "kicker": "Merkmale",
+      "title": "So erkennst du Kubismus",
+      "body": "- Formen sind in eckige Flächen und Facetten zerlegt\n- Mehrere Ansichten eines Gegenstands auf einem Bild\n- Kaum räumliche Tiefe, alles wirkt flach geschichtet\n- Häufige Motive: Stillleben mit Gitarre, Flasche, Zeitung; Porträts"
+    },
+    {
+      "tier": 2,
+      "kicker": "Vorbild",
+      "title": "Paul Cézanne",
+      "body": "Wichtigstes Vorbild war der Maler Paul Cézanne. Er riet, die Natur durch Zylinder, Kugel und Kegel zu sehen.\n\nSeine Bilder mit klar gebauten Formen, etwa vom Berg Sainte-Victoire, wiesen den Kubisten den Weg.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.4'/><path class='c' d='M0 150 L90 60 L170 150 Z'/><rect class='b' x='190' y='90' width='40' height='60'/><path class='a' d='M185 90 L210 65 L235 90 Z'/><circle class='a' cx='80' cy='160' r='18'/><rect class='b' x='250' y='110' width='14' height='40'/><circle class='c' cx='257' cy='100' r='16'/></svg>",
+        "caption": "Landschaft aus einfachen geometrischen Formen, wie bei Cézanne",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Phase 1",
+      "title": "Analytischer Kubismus",
+      "body": "Etwa 1909 bis 1912 zerlegten Picasso und Braque ihre Motive immer stärker. Die Farben wurden gedämpft: Braun, Grau, Ocker.\n\nManchmal sind die Gegenstände kaum noch zu erkennen. Die beiden arbeiteten so eng zusammen, dass ihre Bilder sich zum Verwechseln ähneln."
+    },
+    {
+      "tier": 2,
+      "kicker": "Phase 2",
+      "title": "Synthetischer Kubismus und Collage",
+      "body": "Ab 1912 setzten sie Bilder wieder zusammen: Picasso klebte für „Stillleben mit Rohrstuhlgeflecht“ ein bedrucktes Wachstuch ins Bild, Braque erfand die „papiers collés“ aus aufgeklebtem Papier.\n\nDie Farben wurden kräftiger, Buchstaben und Zeitungsausschnitte kamen hinzu. Die Collage war geboren.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='40' y='30' width='240' height='150' opacity='0.4'/><path class='b' d='M100 60 H170 V170 H100 Z' opacity='0.8'/><path class='a' d='M150 50 C200 50 220 90 210 120 C200 150 170 160 150 160 Z'/><circle class='d' cx='150' cy='110' r='16'/><rect class='b' x='145' y='20' width='10' height='60'/><path class='sb' stroke-width='2' d='M60 150 H120 M60 160 H110'/></svg>",
+        "caption": "Gitarre aus geklebten und gemalten Flächen",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Weitere Namen",
+      "title": "Gris, Léger, Delaunay",
+      "body": "Bald folgten andere Künstler: Juan Gris malte klare, farbige Kompositionen, Fernand Léger zerlegte Menschen in röhrenartige Formen, Robert Delaunay verband Kubismus mit leuchtenden Farbkreisen.\n\nIn Paris wurde der Kubismus zur wichtigsten Avantgarde vor dem Ersten Weltkrieg."
+    },
+    {
+      "tier": 3,
+      "kicker": "Krieg",
+      "title": "Das Ende der Partnerschaft",
+      "body": "Mit dem Ersten Weltkrieg endete die Zusammenarbeit: Braque wurde eingezogen und 1915 schwer am Kopf verwundet.\n\nPicasso, als Spanier nicht kriegspflichtig, entwickelte sich weiter und wechselte später immer wieder den Stil."
+    },
+    {
+      "tier": 3,
+      "kicker": "Guernica",
+      "title": "Kubistische Formen gegen den Krieg",
+      "body": "1937 malte Picasso „Guernica“ nach der Bombardierung der baskischen Stadt im Spanischen Bürgerkrieg. Zerrissene Körper, Schreie, ein Pferd und ein Stier in Schwarz, Weiß und Grau.\n\nDas riesige Bild nutzt kubistische Formen und wurde zu einem Symbol gegen den Krieg. Es hängt im Museo Reina Sofía in Madrid."
+    },
+    {
+      "tier": 3,
+      "kicker": "Wirkung",
+      "title": "Die Tür zur Abstraktion",
+      "body": "Der Kubismus brach mit der Regel, dass ein Bild die Welt so zeigen muss, wie wir sie sehen.\n\nEr beeinflusste Futurismus, Konstruktivismus und die abstrakte Kunst, aber auch Architektur und Design."
+    },
+    {
+      "tier": 3,
+      "kicker": "Prag",
+      "title": "Kubismus zum Anfassen",
+      "body": "Vor allem in Prag entstand auch eine kubistische Architektur: Häuser mit kristallartig gebrochenen Fassaden, etwa das „Haus zur Schwarzen Muttergottes“ (1912).\n\nSogar Möbel und Geschirr wurden dort kubistisch gestaltet.",
+      "links": [
+        {
+          "title": "MoMA: Les Demoiselles d'Avignon",
+          "url": "https://www.moma.org/collection/works/79766"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wer gilt neben Picasso als Begründer des Kubismus?",
+      "options": [
+        "Georges Braque",
+        "Claude Monet",
+        "Salvador Dalí",
+        "Andy Warhol"
+      ],
+      "answer": 0,
+      "explain": "Picasso und Braque entwickelten den Stil ab 1907 gemeinsam.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Kubisten zeigten einen Gegenstand oft aus mehreren Blickwinkeln zugleich.",
+      "answer": true,
+      "explain": "Das ist ein Kernprinzip des Kubismus.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welcher Stil ist hier angedeutet?",
+      "options": [
+        "Kubismus",
+        "Impressionismus",
+        "Pop-Art",
+        "Renaissance"
+      ],
+      "answer": 0,
+      "explain": "Kantige Flächen statt runder Formen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M80 40 L160 20 L150 100 Z'/><path class='b' d='M160 20 L240 50 L150 100 Z'/><path class='a' d='M80 40 L150 100 L70 140 Z' opacity='0.8'/><path class='c' d='M150 100 L240 50 L250 140 Z' opacity='0.7'/><path class='b' d='M70 140 L150 100 L160 185 Z' opacity='0.8'/><path class='a' d='M150 100 L250 140 L160 185 Z' opacity='0.6'/><circle class='d' cx='130' cy='75' r='7'/><circle class='d' cx='190' cy='70' r='7'/></svg>",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Les Demoiselles d'Avignon",
+          "Picasso, 1907"
+        ],
+        [
+          "„Kleine Würfel“",
+          "Louis Vauxcelles"
+        ],
+        [
+          "Stillleben",
+          "Gitarre und Flasche"
+        ]
+      ],
+      "explain": "Werk, Namensgeber und Motive.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "„Les Demoiselles d'Avignon“ entsteht",
+        "Vauxcelles spricht von „Würfeln“",
+        "Erste Collagen von Picasso und Braque",
+        "Picasso malt „Guernica“"
+      ],
+      "explain": "1907 – 1908 – 1912 – 1937.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Wer riet, die Natur durch Zylinder, Kugel und Kegel zu sehen?",
+      "options": [
+        "Paul Cézanne",
+        "Vincent van Gogh",
+        "Henri Matisse",
+        "Edgar Degas"
+      ],
+      "answer": 0,
+      "explain": "Cézanne war das wichtigste Vorbild der Kubisten.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.4'/><path class='c' d='M0 150 L90 60 L170 150 Z'/><rect class='b' x='190' y='90' width='40' height='60'/><path class='a' d='M185 90 L210 65 L235 90 Z'/><circle class='a' cx='80' cy='160' r='18'/><rect class='b' x='250' y='110' width='14' height='40'/><circle class='c' cx='257' cy='100' r='16'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Im analytischen Kubismus dominieren leuchtende Neonfarben.",
+      "answer": false,
+      "explain": "Die Farben waren gedämpft: Braun, Grau, Ocker.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Welche Technik entstand im synthetischen Kubismus?",
+      "options": [
+        "Die Collage",
+        "Der Siebdruck",
+        "Die Fotografie",
+        "Das Fresko"
+      ],
+      "answer": 0,
+      "explain": "Picasso und Braque klebten Papier und Stoff ins Bild.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='40' y='30' width='240' height='150' opacity='0.4'/><path class='b' d='M100 60 H170 V170 H100 Z' opacity='0.8'/><path class='a' d='M150 50 C200 50 220 90 210 120 C200 150 170 160 150 160 Z'/><circle class='d' cx='150' cy='110' r='16'/><rect class='b' x='145' y='20' width='10' height='60'/><path class='sb' stroke-width='2' d='M60 150 H120 M60 160 H110'/></svg>",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wo hängt Picassos „Guernica“ heute?",
+      "options": [
+        "Im Museo Reina Sofía in Madrid",
+        "Im Louvre in Paris",
+        "Im MoMA in New York",
+        "In der Tate in London"
+      ],
+      "answer": 0,
+      "explain": "Das Bild kam 1981 nach Spanien.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Braque wurde im Ersten Weltkrieg schwer verwundet.",
+      "answer": true,
+      "explain": "1915 erlitt er eine schwere Kopfverletzung.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Juan Gris",
+          "Klare, farbige Kompositionen"
+        ],
+        [
+          "Fernand Léger",
+          "Röhrenförmige Figuren"
+        ],
+        [
+          "Robert Delaunay",
+          "Farbkreise"
+        ],
+        [
+          "Prag",
+          "Kubistische Architektur"
+        ]
+      ],
+      "explain": "Weitere Namen und Orte des Kubismus.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Was war die größte Neuerung des Kubismus?",
+      "options": [
+        "Er brach mit der Regel, die Welt wie gesehen abzubilden",
+        "Er führte die Ölmalerei ein",
+        "Er erfand die Zentralperspektive",
+        "Er malte nur Landschaften"
+      ],
+      "answer": 0,
+      "explain": "Damit öffnete er den Weg zur Abstraktion.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Der Kubismus entstand ab 1907 in Paris; Picasso und Braque zerlegten Gegenstände in Flächen und zeigten sie aus mehreren Blickwinkeln.",
+    "Auf den gedämpften analytischen Kubismus folgte ab 1912 der farbigere synthetische Kubismus mit der Erfindung der Collage.",
+    "Der Kubismus öffnete den Weg zur abstrakten Kunst; „Guernica“ (1937) nutzt seine Formensprache gegen den Krieg."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Kubismus",
+      "url": "https://de.wikipedia.org/wiki/Kubismus"
+    },
+    {
+      "title": "MoMA: Les Demoiselles d'Avignon",
+      "url": "https://www.moma.org/collection/works/79766"
+    },
+    {
+      "title": "Museo Reina Sofía: Guernica",
+      "url": "https://www.museoreinasofia.es/en/collection/artwork/guernica"
+    },
+    {
+      "title": "Tate: Cubism",
+      "url": "https://www.tate.org.uk/art/art-terms/c/cubism"
+    }
+  ]
+}

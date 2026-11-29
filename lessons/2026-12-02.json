@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-02",
+  "theme": "history",
+  "subjectKey": "weimarer-republik",
+  "status": "published",
+  "title": "Die Weimarer Republik",
+  "subtitle": "Deutschlands erste Demokratie: Aufbruch, Krisen und Untergang zwischen 1918 und 1933.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "9. November 1918",
+      "title": "Die Republik wird ausgerufen",
+      "body": "Am Ende des Ersten Weltkriegs brach das Kaiserreich zusammen. Am 9. November 1918 rief der Sozialdemokrat Philipp Scheidemann in Berlin die Republik aus; Kaiser Wilhelm II. ging ins Exil in die Niederlande.\n\nDamit begann Deutschlands erste Demokratie.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><rect class='b' x='40' y='60' width='240' height='110'/><rect class='d' x='130' y='90' width='60' height='14'/><circle class='a' cx='160' cy='80' r='8'/><path class='a' d='M150 90 H170 V104 H150 Z'/><circle class='c' cx='80' cy='185' r='8'/><circle class='c' cx='110' cy='188' r='8'/><circle class='c' cx='200' cy='186' r='8'/><circle class='c' cx='240' cy='188' r='8'/></svg>",
+        "caption": "Ausrufung der Republik vom Reichstagsgebäude aus",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Name",
+      "title": "Warum „Weimar“?",
+      "body": "Die Nationalversammlung, die eine Verfassung ausarbeiten sollte, tagte ab Februar 1919 nicht im unruhigen Berlin, sondern im ruhigeren Weimar.\n\nDie Verfassung wurde im August 1919 unterzeichnet. Nach dem Tagungsort nennt man die Republik bis heute „Weimarer Republik“."
+    },
+    {
+      "tier": 1,
+      "kicker": "Neuerungen",
+      "title": "Mehr Demokratie als je zuvor",
+      "body": "Bei der Wahl zur Nationalversammlung am 19. Januar 1919 durften Frauen in ganz Deutschland erstmals wählen und gewählt werden.\n\nDie Verfassung garantierte Grundrechte, ein frei gewähltes Parlament und einen vom Volk gewählten Reichspräsidenten. Erster Reichspräsident wurde Friedrich Ebert."
+    },
+    {
+      "tier": 1,
+      "kicker": "Ende",
+      "title": "30. Januar 1933",
+      "body": "Nach Jahren der Krise ernannte Reichspräsident Paul von Hindenburg am 30. Januar 1933 Adolf Hitler zum Reichskanzler.\n\nIn wenigen Monaten zerstörten die Nationalsozialisten die Demokratie. Die Weimarer Republik dauerte nur gut 14 Jahre."
+    },
+    {
+      "tier": 2,
+      "kicker": "Versailles",
+      "title": "Eine schwere Last",
+      "body": "Im Versailler Vertrag von 1919 musste Deutschland Gebiete abtreten, seine Armee stark verkleinern und hohe Reparationen zahlen. Ein Artikel schrieb Deutschland die Verantwortung für den Krieg zu.\n\nViele Deutsche empfanden das als Demütigung. Rechte Kräfte verbreiteten die Lüge, das Heer sei „im Felde unbesiegt“ von Demokraten verraten worden: die Dolchstoßlegende."
+    },
+    {
+      "tier": 2,
+      "kicker": "1923",
+      "title": "Das Krisenjahr",
+      "body": "1923 besetzten französische und belgische Truppen das Ruhrgebiet, weil Deutschland mit Reparationen im Rückstand war.\n\nDie Inflation geriet völlig außer Kontrolle: Im November 1923 kostete ein US-Dollar rund 4,2 Billionen Mark. Ersparnisse wurden wertlos. Im selben Monat scheiterte Hitlers Putschversuch in München.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='40' y='120' width='120' height='60' rx='4' transform='rotate(-8 100 150)'/><rect class='c' x='150' y='110' width='120' height='60' rx='4' transform='rotate(6 210 140)'/><rect class='a' x='90' y='80' width='140' height='70' rx='4'/><circle class='d' cx='160' cy='115' r='20'/><rect class='b' x='100' y='90' width='20' height='8'/><rect class='b' x='200' y='132' width='20' height='8'/><path class='sb' stroke-width='3' d='M60 40 L80 60 L100 45 L130 75 L160 50 L200 30' /></svg>",
+        "caption": "Geldscheine verloren in der Hyperinflation fast täglich an Wert",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Goldene Zwanziger",
+      "title": "Kurze Blütezeit",
+      "body": "Nach einer Währungsreform stabilisierte sich die Lage ab 1924. Außenminister Gustav Stresemann führte Deutschland zurück in die internationale Gemeinschaft; 1926 trat es dem Völkerbund bei, und Stresemann erhielt den Friedensnobelpreis.\n\nKultur blühte: Kino, Kabarett, Bauhaus und moderne Literatur."
+    },
+    {
+      "tier": 2,
+      "kicker": "1929",
+      "title": "Die Weltwirtschaftskrise",
+      "body": "Der Börsenkrach in New York im Oktober 1929 löste eine weltweite Wirtschaftskrise aus. In Deutschland waren Anfang 1932 rund sechs Millionen Menschen arbeitslos.\n\nNot und Angst trieben viele Wählerinnen und Wähler zu den extremen Parteien, vor allem zur NSDAP und zur KPD.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='sb' stroke-width='3' d='M40 170 H290 M40 170 V30'/><rect class='c' x='60' y='130' width='30' height='40'/><rect class='c' x='105' y='110' width='30' height='60'/><rect class='a' x='150' y='80' width='30' height='90'/><rect class='a' x='195' y='50' width='30' height='120'/><rect class='b' x='240' y='40' width='30' height='130'/></svg>",
+        "caption": "Die Arbeitslosigkeit stieg dramatisch",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 3,
+      "kicker": "Präsidialkabinette",
+      "title": "Regieren ohne Parlament",
+      "body": "Ab 1930 fanden die Regierungen keine Mehrheit im Reichstag mehr. Reichskanzler regierten mit Notverordnungen des Reichspräsidenten nach Artikel 48 der Verfassung.\n\nDas Parlament verlor so an Macht, lange bevor Hitler an die Macht kam."
+    },
+    {
+      "tier": 3,
+      "kicker": "Juli 1932",
+      "title": "Die NSDAP wird stärkste Kraft",
+      "body": "Bei der Reichstagswahl im Juli 1932 erreichte die NSDAP 37,3 Prozent und wurde stärkste Partei. Eine Mehrheit hatte sie nicht.\n\nKonservative Politiker um Hindenburg glaubten, Hitler „einrahmen“ und für sich nutzen zu können – ein folgenschwerer Irrtum."
+    },
+    {
+      "tier": 3,
+      "kicker": "Gründe",
+      "title": "Warum scheiterte Weimar?",
+      "body": "Historiker nennen mehrere Ursachen zugleich:\n\n- Wirtschaftskrisen und Massenarbeitslosigkeit\n- Viele Gegner der Demokratie in Militär, Justiz und Verwaltung\n- Zersplitterte Parteien und schwache Regierungen\n- Ein Präsident mit großen Notstandsrechten"
+    },
+    {
+      "tier": 3,
+      "kicker": "Lehren",
+      "title": "Weimar und das Grundgesetz",
+      "body": "Das Grundgesetz von 1949 zog Lehren aus Weimar: Ein Kanzler kann nur gestürzt werden, wenn zugleich ein neuer gewählt wird (konstruktives Misstrauensvotum).\n\nDazu kommen die Fünf-Prozent-Hürde, ein Bundespräsident mit wenig Macht und die „wehrhafte Demokratie“, die sich gegen ihre Feinde schützen kann.",
+      "links": [
+        {
+          "title": "bpb: Weimarer Republik",
+          "url": "https://www.bpb.de/themen/weimarer-republik/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wann wurde die Republik in Deutschland ausgerufen?",
+      "options": [
+        "9. November 1918",
+        "3. Oktober 1990",
+        "30. Januar 1933",
+        "1. September 1939"
+      ],
+      "answer": 0,
+      "explain": "Philipp Scheidemann rief sie in Berlin aus.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Bei der Wahl im Januar 1919 durften Frauen in ganz Deutschland erstmals wählen.",
+      "answer": true,
+      "explain": "Am 19. Januar 1919 wählten Frauen zum ersten Mal reichsweit.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Warum heißt die Republik „Weimarer Republik“?",
+      "options": [
+        "Weil die Nationalversammlung in Weimar tagte",
+        "Weil Weimar Hauptstadt war",
+        "Weil der erste Präsident aus Weimar kam",
+        "Weil dort der Krieg endete"
+      ],
+      "answer": 0,
+      "explain": "Berlin war 1919 zu unruhig.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Friedrich Ebert",
+          "Erster Reichspräsident"
+        ],
+        [
+          "Philipp Scheidemann",
+          "Rief die Republik aus"
+        ],
+        [
+          "Paul von Hindenburg",
+          "Ernannte Hitler zum Kanzler"
+        ]
+      ],
+      "explain": "Wichtige Personen der Weimarer Zeit.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Ausrufung der Republik",
+        "Unterzeichnung der Weimarer Verfassung",
+        "Hyperinflation",
+        "Hitler wird Reichskanzler"
+      ],
+      "explain": "1918 – 1919 – 1923 – 1933.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Was zeigt dieses Bild?",
+      "options": [
+        "Die Hyperinflation von 1923",
+        "Die Einführung des Euro",
+        "Den Börsenboom der 1990er",
+        "Die D-Mark-Einführung"
+      ],
+      "answer": 0,
+      "explain": "Geld verlor 1923 fast täglich an Wert.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='40' y='120' width='120' height='60' rx='4' transform='rotate(-8 100 150)'/><rect class='c' x='150' y='110' width='120' height='60' rx='4' transform='rotate(6 210 140)'/><rect class='a' x='90' y='80' width='140' height='70' rx='4'/><circle class='d' cx='160' cy='115' r='20'/><rect class='b' x='100' y='90' width='20' height='8'/><rect class='b' x='200' y='132' width='20' height='8'/><path class='sb' stroke-width='3' d='M60 40 L80 60 L100 45 L130 75 L160 50 L200 30' /></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Gustav Stresemann erhielt den Friedensnobelpreis.",
+      "answer": true,
+      "explain": "1926, unter anderem für die Aussöhnung mit Frankreich.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wie viele Menschen waren Anfang 1932 in Deutschland arbeitslos?",
+      "options": [
+        "Rund sechs Millionen",
+        "Rund 600.000",
+        "Rund 60.000",
+        "Rund 16 Millionen"
+      ],
+      "answer": 0,
+      "explain": "Die Weltwirtschaftskrise traf Deutschland besonders hart.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Mit welchem Artikel der Verfassung regierten die Präsidialkabinette?",
+      "options": [
+        "Artikel 48",
+        "Artikel 1",
+        "Artikel 20",
+        "Artikel 146"
+      ],
+      "answer": 0,
+      "explain": "Er erlaubte Notverordnungen des Reichspräsidenten.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Die NSDAP erreichte im Juli 1932 eine absolute Mehrheit.",
+      "answer": false,
+      "explain": "Sie wurde mit 37,3 Prozent stärkste Partei, hatte aber keine Mehrheit.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Dolchstoßlegende",
+          "Lüge über den Kriegsausgang"
+        ],
+        [
+          "Konstruktives Misstrauensvotum",
+          "Lehre im Grundgesetz"
+        ],
+        [
+          "Völkerbund",
+          "Beitritt 1926"
+        ]
+      ],
+      "explain": "Begriffe aus der Weimarer Zeit und ihren Folgen.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Was regelt das konstruktive Misstrauensvotum?",
+      "options": [
+        "Ein Kanzler kann nur abgewählt werden, wenn zugleich ein neuer gewählt wird",
+        "Der Präsident wird direkt vom Volk gewählt",
+        "Parteien brauchen fünf Prozent",
+        "Der Kanzler darf Notverordnungen erlassen"
+      ],
+      "answer": 0,
+      "explain": "So soll ein Machtvakuum wie in Weimar verhindert werden.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Die Weimarer Republik (1918–1933) war Deutschlands erste Demokratie, mit Frauenwahlrecht und Grundrechten.",
+    "Versailler Vertrag, Hyperinflation 1923 und Weltwirtschaftskrise belasteten sie schwer; nur 1924–1929 gab es eine kurze Blüte.",
+    "Mit Hitlers Ernennung zum Reichskanzler 1933 endete sie; das Grundgesetz zog daraus wichtige Lehren."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Weimarer Republik",
+      "url": "https://de.wikipedia.org/wiki/Weimarer_Republik"
+    },
+    {
+      "title": "bpb: Weimarer Republik",
+      "url": "https://www.bpb.de/themen/weimarer-republik/"
+    },
+    {
+      "title": "LeMO (Deutsches Historisches Museum): Weimarer Republik",
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik"
+    },
+    {
+      "title": "Haus der Weimarer Republik",
+      "url": "https://hausderweimarerrepublik.de/"
+    }
+  ]
+}

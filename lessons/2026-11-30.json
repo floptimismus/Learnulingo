@@ -1,0 +1,298 @@
+{
+  "date": "2026-11-30",
+  "theme": "literature",
+  "subjectKey": "william-shakespeare",
+  "status": "published",
+  "title": "William Shakespeare",
+  "subtitle": "Sein oder Nichtsein: der Dramatiker aus Stratford, dessen Stücke seit 400 Jahren auf der Bühne stehen.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Wer war er?",
+      "title": "Der Mann aus Stratford",
+      "body": "William Shakespeare wurde 1564 in Stratford-upon-Avon in England geboren und starb dort 1616.\n\nIn London wurde er Schauspieler, Dichter und Teilhaber einer Theatertruppe. Er gilt als bedeutendster Dramatiker englischer Sprache.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='60' y='120' width='200' height='60' rx='4' opacity='0.5'/><path class='a' d='M120 130 C160 70 220 35 270 20 C240 65 200 105 135 135 Z'/><path class='sb' stroke-width='3' d='M120 135 L245 35'/><path class='sb' stroke-width='2' d='M80 150 H230 M80 162 H200'/></svg>",
+        "caption": "Feder und Papier: rund 38 Dramen und 154 Sonette",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Werk",
+      "title": "Komödien, Tragödien, Historien",
+      "body": "Von Shakespeare sind rund 38 Theaterstücke und 154 Sonette überliefert.\n\n- Tragödien: „Hamlet“, „Romeo und Julia“, „Macbeth“, „Othello“, „König Lear“\n- Komödien: „Ein Sommernachtstraum“, „Was ihr wollt“, „Viel Lärm um nichts“\n- Historien über englische Könige, etwa „Richard III.“"
+    },
+    {
+      "tier": 1,
+      "kicker": "Hamlet",
+      "title": "Sein oder Nichtsein",
+      "body": "Prinz Hamlet will den Mord an seinem Vater rächen, zögert aber immer wieder. Sein Monolog „Sein oder Nichtsein, das ist hier die Frage“ ist einer der berühmtesten Sätze der Literatur.\n\nAuch „Etwas ist faul im Staate Dänemark“ stammt aus diesem Stück.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M120 60 C120 20 200 20 200 60 C200 85 190 95 185 100 V120 H135 V100 C130 95 120 85 120 60 Z'/><circle class='b' cx='145' cy='65' r='12'/><circle class='b' cx='175' cy='65' r='12'/><path class='b' d='M160 78 L154 92 H166 Z'/><path class='sb' stroke-width='3' d='M140 110 V120 M150 110 V120 M160 110 V120 M170 110 V120 M180 110 V120'/><path class='b' d='M60 190 C70 150 110 140 120 150 L110 190 Z'/><path class='sb' stroke-width='6' d='M110 150 L125 125'/></svg>",
+        "caption": "Hamlet mit dem Totenschädel des Narren Yorick",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Romeo und Julia",
+      "title": "Die berühmteste Liebesgeschichte",
+      "body": "Zwei junge Menschen aus verfeindeten Familien in Verona verlieben sich. Am Ende sterben beide, und erst ihr Tod versöhnt die Familien.\n\nDie Balkonszene ist bis heute ein Sinnbild für die große Liebe.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='150' y='20' width='130' height='180' opacity='0.5'/><rect class='b' x='170' y='90' width='100' height='12'/><path class='sb' stroke-width='3' d='M175 102 V130 M195 102 V130 M215 102 V130 M235 102 V130 M255 102 V130'/><rect class='b' x='170' y='130' width='100' height='8'/><circle class='a' cx='220' cy='60' r='10'/><path class='a' d='M208 72 H232 L236 90 H204 Z'/><circle class='b' cx='80' cy='120' r='10'/><path class='b' d='M68 132 H92 L96 190 H64 Z'/><circle class='d' cx='60' cy='30' r='12'/></svg>",
+        "caption": "Die Balkonszene aus „Romeo und Julia“",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Theater",
+      "title": "Das Globe Theatre",
+      "body": "1599 baute Shakespeares Truppe am Südufer der Themse das Globe Theatre: ein runder Holzbau, oben offen. Die billigsten Plätze waren Stehplätze direkt vor der Bühne.\n\n1613 brannte das Globe während einer Aufführung ab. Seit 1997 steht in der Nähe ein originalgetreuer Nachbau.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><path class='b' d='M60 170 V80 L100 60 H220 L260 80 V170 Z'/><path class='a' d='M55 82 L100 55 H220 L265 82 L220 70 H100 Z'/><rect class='d' x='140' y='110' width='40' height='60'/><rect class='d' x='80' y='100' width='14' height='18'/><rect class='d' x='226' y='100' width='14' height='18'/><rect class='a' x='158' y='30' width='4' height='28'/><path class='a' d='M162 30 L180 36 L162 42 Z'/></svg>",
+        "caption": "Ein rundes Holztheater mit Fahne, wie das Globe",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Bühne",
+      "title": "Theater ohne Schauspielerinnen",
+      "body": "Zu Shakespeares Zeit durften in England keine Frauen auf der Bühne spielen. Junge Männer übernahmen die Frauenrollen, auch Julia und Lady Macbeth.\n\nKulissen gab es kaum: Ort und Zeit entstanden vor allem durch die Sprache."
+    },
+    {
+      "tier": 2,
+      "kicker": "Familie",
+      "title": "Leben in Stratford",
+      "body": "Mit 18 Jahren heiratete Shakespeare Anne Hathaway. Das Paar hatte drei Kinder, darunter die Zwillinge Hamnet und Judith. Hamnet starb 1596 mit elf Jahren.\n\nÜber Shakespeares Leben ist insgesamt erstaunlich wenig bekannt; vieles muss aus wenigen Dokumenten erschlossen werden."
+    },
+    {
+      "tier": 2,
+      "kicker": "Sprache",
+      "title": "Ein Dichter prägt eine Sprache",
+      "body": "Viele Redewendungen, die bis heute im Englischen gebraucht werden, gehen auf Shakespeare zurück oder wurden durch ihn berühmt.\n\nSeine Figuren sprechen meist in Versen, Diener und Narren oft in Prosa: So zeigt schon die Sprache, wer wer ist."
+    },
+    {
+      "tier": 3,
+      "kicker": "1623",
+      "title": "Die First Folio",
+      "body": "Sieben Jahre nach seinem Tod gaben zwei Schauspielerkollegen eine Sammlung von 36 seiner Stücke heraus, die sogenannte First Folio.\n\nOhne sie wären etwa die Hälfte seiner Dramen, darunter „Macbeth“ und „Der Sturm“, wohl verloren gegangen."
+    },
+    {
+      "tier": 3,
+      "kicker": "Deutsch",
+      "title": "Schlegel und Tieck",
+      "body": "Ab 1797 übersetzte August Wilhelm Schlegel Shakespeare ins Deutsche. Später vollendeten Dorothea Tieck und Wolf Graf Baudissin unter Ludwig Tiecks Leitung die Ausgabe.\n\nDiese „Schlegel-Tieck“-Übersetzung machte Shakespeare in Deutschland fast zu einem eigenen Klassiker."
+    },
+    {
+      "tier": 3,
+      "kicker": "Zweifel",
+      "title": "Schrieb er alles selbst?",
+      "body": "Immer wieder wird behauptet, jemand anderes habe die Werke verfasst, etwa ein Adliger.\n\nDie Fachwissenschaft hält das für nicht belegt: Zeitgenossen nannten Shakespeare als Autor. Belegt ist aber, dass er bei einigen Stücken mit anderen Autoren zusammenarbeitete."
+    },
+    {
+      "tier": 3,
+      "kicker": "Wirkung",
+      "title": "Ein Werk ohne Ende",
+      "body": "Shakespeares Stücke werden weltweit gespielt, verfilmt und neu erzählt: „West Side Story“ etwa beruht auf „Romeo und Julia“, „Der König der Löwen“ ist von „Hamlet“ inspiriert.\n\nEr ist wohl der meistgespielte Theaterautor der Welt.",
+      "links": [
+        {
+          "title": "Shakespeare's Globe",
+          "url": "https://www.shakespearesglobe.com/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "In welcher Stadt wurde Shakespeare geboren?",
+      "options": [
+        "Stratford-upon-Avon",
+        "London",
+        "Oxford",
+        "Verona"
+      ],
+      "answer": 0,
+      "explain": "Er wurde 1564 dort geboren und starb 1616 auch dort.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welches Stück ist hier angedeutet?",
+      "options": [
+        "„Hamlet“",
+        "„Macbeth“",
+        "„Othello“",
+        "„Der Sturm“"
+      ],
+      "answer": 0,
+      "explain": "Hamlet betrachtet den Schädel des Narren Yorick.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M120 60 C120 20 200 20 200 60 C200 85 190 95 185 100 V120 H135 V100 C130 95 120 85 120 60 Z'/><circle class='b' cx='145' cy='65' r='12'/><circle class='b' cx='175' cy='65' r='12'/><path class='b' d='M160 78 L154 92 H166 Z'/><path class='sb' stroke-width='3' d='M140 110 V120 M150 110 V120 M160 110 V120 M170 110 V120 M180 110 V120'/><path class='b' d='M60 190 C70 150 110 140 120 150 L110 190 Z'/><path class='sb' stroke-width='6' d='M110 150 L125 125'/></svg>",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne das Zitat oder Motiv dem Stück zu.",
+      "pairs": [
+        [
+          "Sein oder Nichtsein",
+          "Hamlet"
+        ],
+        [
+          "Balkonszene",
+          "Romeo und Julia"
+        ],
+        [
+          "Ein Sommernachtstraum",
+          "Komödie"
+        ]
+      ],
+      "explain": "Bekannte Motive aus Shakespeares Werk.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "„Romeo und Julia“ spielt in Verona.",
+      "answer": true,
+      "explain": "Zwei verfeindete Familien der Stadt stehen im Mittelpunkt.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Shakespeare wird geboren",
+        "Bau des Globe Theatre",
+        "Shakespeare stirbt",
+        "Die First Folio erscheint"
+      ],
+      "explain": "1564 – 1599 – 1616 – 1623.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wer spielte zu Shakespeares Zeit die Frauenrollen?",
+      "options": [
+        "Junge Männer",
+        "Schauspielerinnen",
+        "Puppen",
+        "Kinder beiderlei Geschlechts"
+      ],
+      "answer": 0,
+      "explain": "Frauen durften in England damals nicht auf der Bühne stehen.",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Welches Theater ist hier angedeutet?",
+      "options": [
+        "Das Globe Theatre",
+        "Die Mailänder Scala",
+        "Die Oper von Sydney",
+        "Das Burgtheater"
+      ],
+      "answer": 0,
+      "explain": "Ein runder Holzbau, oben offen, am Südufer der Themse.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><path class='b' d='M60 170 V80 L100 60 H220 L260 80 V170 Z'/><path class='a' d='M55 82 L100 55 H220 L265 82 L220 70 H100 Z'/><rect class='d' x='140' y='110' width='40' height='60'/><rect class='d' x='80' y='100' width='14' height='18'/><rect class='d' x='226' y='100' width='14' height='18'/><rect class='a' x='158' y='30' width='4' height='28'/><path class='a' d='M162 30 L180 36 L162 42 Z'/></svg>",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Über Shakespeares Leben ist sehr viel bekannt, weil er ein ausführliches Tagebuch hinterließ.",
+      "answer": false,
+      "explain": "Über sein Leben ist erstaunlich wenig bekannt.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Was ist die First Folio?",
+      "options": [
+        "Die erste Sammelausgabe seiner Stücke von 1623",
+        "Sein erstes Theaterstück",
+        "Ein Gedichtband von 1590",
+        "Der Bauplan des Globe"
+      ],
+      "answer": 0,
+      "explain": "Ohne sie wären viele Stücke verloren.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "„West Side Story“ beruht auf „Romeo und Julia“.",
+      "answer": true,
+      "explain": "Die Handlung wurde ins New York der 1950er verlegt.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "August Wilhelm Schlegel",
+          "Übersetzer ins Deutsche"
+        ],
+        [
+          "Anne Hathaway",
+          "Shakespeares Ehefrau"
+        ],
+        [
+          "Hamnet",
+          "Sohn, gestorben 1596"
+        ]
+      ],
+      "explain": "Personen rund um Shakespeare.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Wie sieht die Fachwissenschaft die Theorie, ein anderer habe Shakespeares Werke geschrieben?",
+      "options": [
+        "Sie hält sie für nicht belegt",
+        "Sie gilt als bewiesen",
+        "Sie wurde nie diskutiert",
+        "Sie betrifft nur die Sonette"
+      ],
+      "answer": 0,
+      "explain": "Zeitgenossen nannten Shakespeare als Autor.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "William Shakespeare (1564–1616) aus Stratford-upon-Avon gilt als bedeutendster Dramatiker englischer Sprache.",
+    "Zu seinen bekanntesten Stücken gehören „Hamlet“, „Romeo und Julia“, „Macbeth“ und „Ein Sommernachtstraum“.",
+    "Seine Stücke wurden im Londoner Globe Theatre gespielt; die First Folio von 1623 rettete viele davon für die Nachwelt."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: William Shakespeare",
+      "url": "https://de.wikipedia.org/wiki/William_Shakespeare"
+    },
+    {
+      "title": "Wikipedia: Globe Theatre",
+      "url": "https://de.wikipedia.org/wiki/Globe_Theatre"
+    },
+    {
+      "title": "Shakespeare Birthplace Trust",
+      "url": "https://www.shakespeare.org.uk/"
+    },
+    {
+      "title": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "date": "2026-11-29",
+  "theme": "news",
+  "subjectKey": "wochenrueckblick-2026-11-29",
+  "status": "published",
+  "title": "Wochenrückblick: Klimagipfel ohne Einigung",
+  "subtitle": "Gescheiterte Klimakonferenz, Rekordhaushalt im Bundestag, Ebola im Kongo und neue US-Zölle – die Woche vom 22. bis 28. November.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Klima",
+      "title": "COP31 endet ohne Abschlusserklärung",
+      "body": "Die Weltklimakonferenz in Antalya endete am 22. November, zwei Tage später als geplant, ohne gemeinsame politische Erklärung. Das hatte es seit Kopenhagen 2009 nicht mehr gegeben.\n\nDer „Antalya-Pakt“ scheiterte am Widerspruch unter anderem der EU, Panamas und der Marshallinseln: Im Text kamen fossile Brennstoffe nicht mehr vor.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><circle class='a' cx='130' cy='100' r='60' opacity='0.85'/><path class='sb' stroke-width='3' d='M70 100 H190 M130 40 C100 70 100 130 130 160 C160 130 160 70 130 40'/><path class='sb' stroke-width='10' d='M220 60 L280 140 M280 60 L220 140'/></svg>",
+        "caption": "Kein gemeinsames Ergebnis beim Klimagipfel",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "CNN: Global climate summit collapses",
+          "url": "https://www.cnn.com/2026/11/22/climate/cop31-summit-collapses-in-fossil-fuel-failure"
+        },
+        {
+          "title": "House of Commons Library: What happened at COP31?",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12303/"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Deutschland",
+      "title": "Bundestag beschließt Haushalt 2027",
+      "body": "Am 27. November verabschiedete der Bundestag den Haushalt für 2027 mit Ausgaben von rund 556 Milliarden Euro, gut 31 Milliarden mehr als 2026.\n\nDafür stimmten die Koalitionsfraktionen von CDU/CSU und SPD, dagegen AfD, Grüne und Linke.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><rect class='b' x='50' y='90' width='220' height='80'/><rect class='b' x='40' y='70' width='40' height='100'/><rect class='b' x='240' y='70' width='40' height='100'/><path class='a' d='M120 90 C120 40 200 40 200 90 Z' opacity='0.8'/><path class='b' d='M110 90 L160 72 L210 90 Z'/><rect class='d' x='130' y='110' width='10' height='40'/><rect class='d' x='155' y='110' width='10' height='40'/><rect class='d' x='180' y='110' width='10' height='40'/></svg>",
+        "caption": "Der Reichstag in Berlin, Sitz des Bundestags",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "ZDFheute: Bundestag beschließt Etat 2027",
+          "url": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Gesundheit",
+      "title": "Ebola-Ausbruch im Kongo wächst",
+      "body": "Im Osten der Demokratischen Republik Kongo wurden inzwischen mehr als 12.000 Ebola-Fälle bestätigt. Laut der EU-Gesundheitsbehörde ECDC starben bis zum 25. November 5.904 Menschen.\n\nEs ist der zweitgrößte Ebola-Ausbruch seit Beginn der Aufzeichnungen. Kämpfe zwischen Rebellen und Armee erschweren die Eindämmung.",
+      "links": [
+        {
+          "title": "NPR: Congo Ebola outbreak reaches 12,000 cases",
+          "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders"
+        },
+        {
+          "title": "ECDC: Ebola outbreak 2026",
+          "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "kicker": "Handel",
+      "title": "Neue US-Zölle angedroht",
+      "body": "Die US-Regierung schlug am 25. November neue Zölle gegen 14 Handelspartner vor, darunter China, die EU, Japan und Indien. Begründung: Diese Länder produzierten mit Überkapazitäten zulasten der USA.\n\nFür die EU sind Zölle von bis zu 20 Prozent im Gespräch. Vor Januar sollen sie nicht in Kraft treten.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='150' width='320' height='50' opacity='0.5'/><path class='b' d='M40 120 H280 L260 150 H60 Z'/><rect class='a' x='70' y='90' width='40' height='30'/><rect class='c' x='115' y='90' width='40' height='30'/><rect class='a' x='160' y='90' width='40' height='30'/><rect class='c' x='92' y='60' width='40' height='30'/><rect class='a' x='137' y='60' width='40' height='30'/><rect class='b' x='220' y='70' width='30' height='50'/><circle class='d' cx='250' cy='40' r='22'/><circle class='b' cx='240' cy='32' r='5'/><circle class='b' cx='260' cy='50' r='5'/><path class='sb' stroke-width='4' d='M262 28 L238 54'/></svg>",
+        "caption": "Zölle verteuern Waren aus dem Ausland",
+        "credit": "Illustration"
+      },
+      "links": [
+        {
+          "title": "NPR: Trump administration proposes new tariffs",
+          "url": "https://www.npr.org/2026/11/26/nx-s1-6054103/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners"
+        },
+        {
+          "title": "RTÉ: US proposes new tariffs, including EU",
+          "url": "https://www.rte.ie/news/us/2026/1125/1600630-us-tariffs/"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "USA",
+      "title": "Huawei schuldig gesprochen",
+      "body": "Eine Jury in New York sprach am 24. November den chinesischen Technologiekonzern Huawei und drei Tochterfirmen schuldig, unter anderem wegen Bankbetrugs, Verstößen gegen Iran-Sanktionen und Verschwörung zum Diebstahl von Geschäftsgeheimnissen.\n\nVom Vorwurf der organisierten Kriminalität wurde Huawei freigesprochen. Der Konzern will in Berufung gehen; China kritisierte das Urteil.",
+      "links": [
+        {
+          "title": "CNN: US court convicts Huawei",
+          "url": "https://www.cnn.com/2026/11/24/china/china-huawei-iran-conviction-intl-hnk"
+        },
+        {
+          "title": "CNBC: Jury convicts Huawei",
+          "url": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Spanien",
+      "title": "Parlamentswahl am Sonntag",
+      "body": "Am 29. November wählt Spanien ein neues Parlament. In den letzten Umfragen lag die konservative Volkspartei (PP) knapp vor den regierenden Sozialisten (PSOE) von Ministerpräsident Pedro Sánchez.\n\nDie rechtsextreme Partei Vox kam auf rund 17 bis 18 Prozent und könnte zur Königsmacherin werden. Das Ergebnis stand bei Redaktionsschluss noch nicht fest.",
+      "links": [
+        {
+          "title": "VotAntonio: Umfrage-Durchschnitt Spanien",
+          "url": "https://votantonio.eu/en/spain/polls"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Klima",
+      "title": "Was von der COP31 bleibt",
+      "body": "Beschlossen wurden nur eher technische Entscheidungen, etwa zu Anpassung, Klimafinanzierung und CO₂-Märkten, dazu freiwillige Zusagen einzelner Staaten.\n\nDie Vereinbarung von Dubai 2023, sich von fossilen Brennstoffen abzuwenden, und das Pariser Klimaabkommen gelten unverändert weiter.",
+      "links": [
+        {
+          "title": "House of Commons Library: What happened at COP31?",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12303/"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "kicker": "Haushalt",
+      "title": "Was im Etat steckt",
+      "body": "Mit dem Haushalt beschloss der Bundestag auch ein Begleitgesetz. Es sieht unter anderem eine Senkung der Stromsteuer ab Anfang 2027 vor.\n\nAb 2028 soll außerdem eine Abgabe auf stark zuckerhaltige Getränke kommen.",
+      "links": [
+        {
+          "title": "ZDFheute: Rekordhaushalt und Rekordschulden",
+          "url": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Ebola",
+      "title": "Hintergrund des Ausbruchs",
+      "body": "Ausgelöst wird der Ausbruch vom Bundibugyo-Virus, einer Ebola-Art. Er wurde Mitte Mai in der Provinz Ituri erklärt und hat sich inzwischen auf acht der 26 Provinzen ausgebreitet.\n\nRund die Hälfte der bestätigten Erkrankten starb. Größer war nur der Ausbruch in Westafrika 2014 bis 2016.",
+      "links": [
+        {
+          "title": "US News/AP: Congo's Ebola cases exceed 12,000",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-26/congos-ebola-cases-exceed-12-000-as-responders-struggle-to-contain-outbreak"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Zölle",
+      "title": "Wie die Drohung wirken soll",
+      "body": "Grundlage ist eine achtmonatige Untersuchung nach Abschnitt 301 des US-Handelsrechts. Die höchsten Sätze sind für China vorgesehen.\n\nEinige Länder könnten mit niedrigeren Zöllen davonkommen, wenn sie Handelsabkommen mit den USA schließen. Beobachter sehen darin ein Druckmittel für Verhandlungen.",
+      "links": [
+        {
+          "title": "CNBC: Tariff-hike threats pile pressure on partners",
+          "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Huawei",
+      "title": "Worum es im Prozess ging",
+      "body": "Die Anklage warf Huawei vor, sein Iran-Geschäft über die Firma Skycom verschleiert und so Banken getäuscht zu haben, um weiter an Kredite und Dollar-Geschäfte zu kommen.\n\nDas Strafmaß soll erst im kommenden Jahr festgelegt werden; es drohen hohe Geldstrafen.",
+      "links": [
+        {
+          "title": "Fortune: Huawei convicted on 10 counts",
+          "url": "https://fortune.com/2026/11/25/huawei-us-trial-racketeering-china-national-champion/"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "kicker": "Ausblick",
+      "title": "Was als Nächstes kommt",
+      "body": "- Spanien: Auszählung und mögliche Regierungsbildung nach der Wahl\n- 1. Dezember: Estland schließt seine Grenzübergänge zu Russland\n- Anfang Dezember: In Israel läuft Gadi Eisenkots Frist zur Regierungsbildung ab, eine Verlängerung ist möglich\n- Haushalt: Der Bundesrat muss sich noch mit dem Etat befassen"
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Die Weltklimakonferenz COP31 endete mit einer gemeinsamen Abschlusserklärung.",
+      "answer": false,
+      "explain": "Der „Antalya-Pakt“ scheiterte – erstmals seit 2009 gab es keine politische Abschlusserklärung.",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welches Gebäude ist hier angedeutet?",
+      "options": [
+        "Der Reichstag, Sitz des Bundestags",
+        "Das Weiße Haus",
+        "Das Kanzleramt",
+        "Der Kreml"
+      ],
+      "answer": 0,
+      "explain": "Hier beschloss der Bundestag den Haushalt 2027.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><rect class='b' x='50' y='90' width='220' height='80'/><rect class='b' x='40' y='70' width='40' height='100'/><rect class='b' x='240' y='70' width='40' height='100'/><path class='a' d='M120 90 C120 40 200 40 200 90 Z' opacity='0.8'/><path class='b' d='M110 90 L160 72 L210 90 Z'/><rect class='d' x='130' y='110' width='10' height='40'/><rect class='d' x='155' y='110' width='10' height='40'/><rect class='d' x='180' y='110' width='10' height='40'/></svg>",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Wie viele bestätigte Ebola-Fälle gibt es im Kongo inzwischen ungefähr?",
+      "options": [
+        "Mehr als 12.000",
+        "Rund 120",
+        "Rund 1.200",
+        "Mehr als 120.000"
+      ],
+      "answer": 0,
+      "explain": "Es ist der zweitgrößte Ausbruch seit Beginn der Aufzeichnungen.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne Ereignis und Ort zu.",
+      "pairs": [
+        [
+          "Klimakonferenz",
+          "Antalya"
+        ],
+        [
+          "Ebola-Ausbruch",
+          "Kongo"
+        ],
+        [
+          "Haushaltsbeschluss",
+          "Berlin"
+        ],
+        [
+          "Huawei-Urteil",
+          "New York"
+        ]
+      ],
+      "explain": "Vier Schauplätze der Woche.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Ende der Klimakonferenz",
+        "Urteil gegen Huawei",
+        "Neue US-Zölle vorgeschlagen",
+        "Bundestag beschließt Haushalt"
+      ],
+      "explain": "22. – 24. – 25. – 27. November.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Zu welchem Land gehört diese Flagge?",
+      "options": [
+        "Spanien",
+        "Portugal",
+        "Kolumbien",
+        "Belgien"
+      ],
+      "answer": 0,
+      "explain": "Rot-Gelb-Rot: Spanien wählte am 29. November.",
+      "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><rect width='300' height='50' fill='#AA151B'/><rect y='50' width='300' height='100' fill='#F1BF00'/><rect y='150' width='300' height='50' fill='#AA151B'/><rect x='0.5' y='0.5' width='299' height='199' fill='none' stroke='#999'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Der Haushalt 2027 sieht eine Senkung der Stromsteuer vor.",
+      "answer": true,
+      "explain": "Sie soll ab Anfang 2027 gelten.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Was gilt nach dem Scheitern der COP31 weiterhin?",
+      "options": [
+        "Das Pariser Klimaabkommen",
+        "Gar keine Klimaregeln mehr",
+        "Ein Kohleverbot ab 2027",
+        "Ein weltweiter CO₂-Preis"
+      ],
+      "answer": 0,
+      "explain": "Auch die Dubai-Vereinbarung von 2023 bleibt bestehen.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Welches Virus löst den aktuellen Ebola-Ausbruch aus?",
+      "options": [
+        "Das Bundibugyo-Virus",
+        "Das Zika-Virus",
+        "Das Marburg-Virus",
+        "Das Dengue-Virus"
+      ],
+      "answer": 0,
+      "explain": "Es ist eine Art der Ebola-Viren.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Für China sind die höchsten der vorgeschlagenen US-Zölle vorgesehen.",
+      "answer": true,
+      "explain": "Die Untersuchung richtete sich gegen Überkapazitäten in der Industrie.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        [
+          "Skycom",
+          "Huaweis Iran-Geschäft"
+        ],
+        [
+          "Abschnitt 301",
+          "US-Handelsrecht"
+        ],
+        [
+          "Vox",
+          "Rechtsextreme Partei in Spanien"
+        ]
+      ],
+      "explain": "Begriffe der Woche.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Welcher Ebola-Ausbruch war noch größer als der aktuelle?",
+      "options": [
+        "Westafrika 2014 bis 2016",
+        "Ostasien 2020",
+        "Südamerika 1990",
+        "Europa 2005"
+      ],
+      "answer": 0,
+      "explain": "Der aktuelle ist der zweitgrößte seit Beginn der Aufzeichnungen.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Die Klimakonferenz COP31 endete ohne politische Abschlusserklärung; Streitpunkt waren die fossilen Brennstoffe.",
+    "Der Bundestag beschloss einen Rekordhaushalt für 2027 mit rund 556 Milliarden Euro Ausgaben.",
+    "Im Kongo wütet der zweitgrößte Ebola-Ausbruch der Geschichte; die USA drohen 14 Handelspartnern mit neuen Zöllen."
+  ],
+  "sources": [
+    {
+      "title": "CNN: Global climate summit collapses",
+      "url": "https://www.cnn.com/2026/11/22/climate/cop31-summit-collapses-in-fossil-fuel-failure"
+    },
+    {
+      "title": "House of Commons Library: What happened at COP31?",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12303/"
+    },
+    {
+      "title": "ZDFheute: Bundestag beschließt Etat 2027",
+      "url": "https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html"
+    },
+    {
+      "title": "NPR: Congo Ebola outbreak",
+      "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders"
+    },
+    {
+      "title": "ECDC: Ebola outbreak 2026",
+      "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+    },
+    {
+      "title": "NPR: New US tariffs proposed",
+      "url": "https://www.npr.org/2026/11/26/nx-s1-6054103/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners"
+    },
+    {
+      "title": "CNN: Huawei convicted",
+      "url": "https://www.cnn.com/2026/11/24/china/china-huawei-iran-conviction-intl-hnk"
+    },
+    {
+      "title": "VotAntonio: Spain polls",
+      "url": "https://votantonio.eu/en/spain/polls"
+    }
+  ]
+}

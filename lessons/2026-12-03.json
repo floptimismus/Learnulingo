@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-03",
+  "theme": "architecture",
+  "subjectKey": "jugendstil",
+  "status": "published",
+  "title": "Jugendstil",
+  "subtitle": "Schwingende Linien und Blütenranken: der Aufbruch der Kunst um 1900.",
+  "cards": [
+    {
+      "tier": 1,
+      "kicker": "Zeit",
+      "title": "Ein neuer Stil um 1900",
+      "body": "Der Jugendstil entstand um 1890 und blühte bis etwa zum Ersten Weltkrieg. Er wollte Schluss machen mit dem Nachahmen alter Stile wie Gotik oder Renaissance.\n\nIn anderen Ländern heißt er Art nouveau („neue Kunst“), in Wien Secessionsstil, in Katalonien Modernisme."
+    },
+    {
+      "tier": 1,
+      "kicker": "Erkennen",
+      "title": "So erkennst du Jugendstil",
+      "body": "- Schwingende, fließende Linien, oft wie ein „Peitschenhieb“\n- Motive aus der Natur: Blüten, Ranken, Libellen, Frauenhaar\n- Ornamente auf Fassaden, Geländern und Fenstern\n- Neue Materialien wie Eisen und Glas, kunstvoll geformt",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='sa' stroke-width='5' d='M40 170 C60 60 120 40 150 90 C180 140 220 120 230 70 C240 30 280 30 290 60'/><path class='a' d='M150 90 C140 70 160 60 168 72 C175 85 160 95 150 90 Z'/><path class='a' d='M230 70 C222 50 245 42 250 56 C254 70 238 76 230 70 Z'/><path class='c' d='M60 150 C40 130 50 110 70 120 C85 128 75 150 60 150 Z'/></svg>",
+        "caption": "Die typische geschwungene „Peitschenhieb“-Linie",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 1,
+      "kicker": "Name",
+      "title": "Woher der Name kommt",
+      "body": "Der deutsche Begriff geht auf die Münchner Zeitschrift „Jugend“ zurück, die ab 1896 erschien.\n\nIhre Titelseiten im neuen, verspielten Stil gaben der ganzen Bewegung ihren Namen."
+    },
+    {
+      "tier": 1,
+      "kicker": "Gesamtkunstwerk",
+      "title": "Vom Haus bis zum Löffel",
+      "body": "Jugendstil-Architekten entwarfen oft alles selbst: Fassade, Treppenhaus, Möbel, Lampen, Tapeten und sogar Besteck.\n\nKunst sollte den ganzen Alltag durchdringen. Deshalb gibt es Jugendstil auch bei Schmuck, Glas, Plakaten und Büchern."
+    },
+    {
+      "tier": 2,
+      "kicker": "Brüssel",
+      "title": "Victor Horta",
+      "body": "Als eines der ersten Gebäude des Art nouveau gilt das Hôtel Tassel in Brüssel, das Victor Horta 1893 entwarf.\n\nIm Treppenhaus winden sich Eisenstützen und gemalte Linien wie Pflanzenstängel. Hortas Stadthäuser sind heute UNESCO-Welterbe."
+    },
+    {
+      "tier": 2,
+      "kicker": "Paris",
+      "title": "Die Métro-Eingänge",
+      "body": "Um 1900 gestaltete Hector Guimard die Eingänge der neuen Pariser Métro aus grün gestrichenem Gusseisen, mit Laternen wie Blütenknospen.\n\nViele sind bis heute erhalten und gehören zum Stadtbild von Paris.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><path class='sb' stroke-width='6' d='M80 170 V90 C80 50 120 40 130 60 M240 170 V90 C240 50 200 40 190 60'/><path class='sb' stroke-width='6' d='M100 70 C130 40 190 40 220 70'/><ellipse class='a' cx='125' cy='60' rx='9' ry='14'/><ellipse class='a' cx='195' cy='60' rx='9' ry='14'/><rect class='c' x='100' y='75' width='120' height='14'/></svg>",
+        "caption": "Ein Métro-Eingang im Stil von Hector Guimard",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Wien",
+      "title": "Die Secession",
+      "body": "1897 gründeten Künstler um Gustav Klimt die Wiener Secession. Ihr Ausstellungshaus von Joseph Maria Olbrich (1898) trägt eine Kuppel aus vergoldeten Lorbeerblättern.\n\nÜber dem Eingang steht ihr Motto: „Der Zeit ihre Kunst, der Kunst ihre Freiheit.“",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><rect class='d' x='70' y='90' width='180' height='80'/><rect class='sb' stroke-width='3' x='70' y='90' width='180' height='80'/><rect class='b' x='120' y='70' width='80' height='100'/><circle class='a' cx='160' cy='55' r='32'/><path class='d' d='M150 120 H170 V170 H150 Z'/></svg>",
+        "caption": "Das Secessionsgebäude mit seiner goldenen Kuppel",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 2,
+      "kicker": "Barcelona",
+      "title": "Antoni Gaudí",
+      "body": "In Barcelona baute Antoni Gaudí Häuser, die wie gewachsen wirken: die Casa Batlló mit ihrer schuppigen Fassade oder die wellenförmige Casa Milà.\n\nAn der Kirche Sagrada Família arbeitete er bis zu seinem Tod 1926; sie wird bis heute weitergebaut.",
+      "img": {
+        "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='c' d='M40 200 V40 C80 20 240 20 280 40 V200 Z' opacity='0.5'/><path class='a' d='M70 90 C90 70 130 72 140 90 C130 105 85 108 70 90 Z' opacity='0.8'/><path class='a' d='M180 90 C200 70 240 72 250 90 C240 105 195 108 180 90 Z' opacity='0.8'/><path class='a' d='M125 150 C145 130 175 132 185 150 C175 165 140 168 125 150 Z' opacity='0.8'/><path class='sb' stroke-width='3' d='M40 60 C100 50 120 70 160 60 C200 50 220 70 280 60'/></svg>",
+        "caption": "Organische Formen wie bei Gaudí",
+        "credit": "Illustration"
+      }
+    },
+    {
+      "tier": 3,
+      "kicker": "Darmstadt",
+      "title": "Die Mathildenhöhe",
+      "body": "1899 gründete Großherzog Ernst Ludwig von Hessen in Darmstadt eine Künstlerkolonie. Auf der Mathildenhöhe entstanden Wohnhäuser, Ateliers und der Hochzeitsturm (1908).\n\nSeit 2021 gehört die Anlage zum UNESCO-Welterbe."
+    },
+    {
+      "tier": 3,
+      "kicker": "Wien",
+      "title": "Otto Wagner",
+      "body": "Der Architekt Otto Wagner verband Jugendstil mit Sachlichkeit. Seine Postsparkasse in Wien (1904–1906) hat eine Schalterhalle mit Glasdach und Aluminium-Details.\n\nEr gilt damit als Wegbereiter der modernen Architektur."
+    },
+    {
+      "tier": 3,
+      "kicker": "Riga",
+      "title": "Hauptstadt des Jugendstils",
+      "body": "In keiner Stadt stehen so viele Jugendstilbauten wie in Riga, der Hauptstadt Lettlands. Ein großer Teil der Gebäude im Zentrum ist in diesem Stil errichtet.\n\nDie Altstadt und das Zentrum von Riga gehören zum UNESCO-Welterbe."
+    },
+    {
+      "tier": 3,
+      "kicker": "Ende",
+      "title": "Vom Ornament zur Sachlichkeit",
+      "body": "Nach 1910 galt der Jugendstil vielen als überladen. Der Wiener Architekt Adolf Loos schrieb gegen das Ornament an.\n\nNach dem Ersten Weltkrieg setzten sich Art déco und die klare Moderne des Bauhauses durch.",
+      "links": [
+        {
+          "title": "UNESCO: Mathildenhöhe Darmstadt",
+          "url": "https://whc.unesco.org/en/list/1614"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "tier": 1,
+      "type": "image",
+      "prompt": "Welche Linie ist typisch für den Jugendstil?",
+      "options": [
+        "Die geschwungene „Peitschenhieb“-Linie",
+        "Der rechte Winkel",
+        "Der Spitzbogen",
+        "Die gerade Säule"
+      ],
+      "answer": 0,
+      "explain": "Fließende Linien sind das Erkennungszeichen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><path class='sa' stroke-width='5' d='M40 170 C60 60 120 40 150 90 C180 140 220 120 230 70 C240 30 280 30 290 60'/><path class='a' d='M150 90 C140 70 160 60 168 72 C175 85 160 95 150 90 Z'/><path class='a' d='M230 70 C222 50 245 42 250 56 C254 70 238 76 230 70 Z'/><path class='c' d='M60 150 C40 130 50 110 70 120 C85 128 75 150 60 150 Z'/></svg>",
+      "id": "q1"
+    },
+    {
+      "tier": 1,
+      "type": "tf",
+      "prompt": "Der Name „Jugendstil“ geht auf eine Münchner Zeitschrift zurück.",
+      "answer": true,
+      "explain": "Die Zeitschrift „Jugend“ erschien ab 1896.",
+      "id": "q2"
+    },
+    {
+      "tier": 1,
+      "type": "match",
+      "prompt": "Ordne den Namen dem Land zu.",
+      "pairs": [
+        [
+          "Art nouveau",
+          "Frankreich und Belgien"
+        ],
+        [
+          "Secessionsstil",
+          "Österreich"
+        ],
+        [
+          "Modernisme",
+          "Katalonien"
+        ]
+      ],
+      "explain": "Ein Stil, viele Namen.",
+      "id": "q3"
+    },
+    {
+      "tier": 1,
+      "type": "mc",
+      "prompt": "Welche Motive nutzt der Jugendstil besonders oft?",
+      "options": [
+        "Blüten, Ranken und Tiere",
+        "Maschinen und Zahnräder",
+        "Antike Säulenordnungen",
+        "Geometrische Raster"
+      ],
+      "answer": 0,
+      "explain": "Die Natur war das große Vorbild.",
+      "id": "q4"
+    },
+    {
+      "tier": 2,
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Hortas Hôtel Tassel in Brüssel",
+        "Die Zeitschrift „Jugend“ erscheint",
+        "Das Wiener Secessionsgebäude wird fertig",
+        "Bau des Hochzeitsturms in Darmstadt"
+      ],
+      "explain": "1893 – 1896 – 1898 – 1908.",
+      "id": "q5"
+    },
+    {
+      "tier": 2,
+      "type": "image",
+      "prompt": "Was ist hier angedeutet?",
+      "options": [
+        "Ein Pariser Métro-Eingang von Guimard",
+        "Das Brandenburger Tor",
+        "Der Eiffelturm",
+        "Ein gotisches Kirchenportal"
+      ],
+      "answer": 0,
+      "explain": "Grünes Gusseisen und Laternen wie Blütenknospen.",
+      "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect class='d' x='0' y='0' width='320' height='200'/><rect class='c' x='0' y='170' width='320' height='30' opacity='0.4'/><path class='sb' stroke-width='6' d='M80 170 V90 C80 50 120 40 130 60 M240 170 V90 C240 50 200 40 190 60'/><path class='sb' stroke-width='6' d='M100 70 C130 40 190 40 220 70'/><ellipse class='a' cx='125' cy='60' rx='9' ry='14'/><ellipse class='a' cx='195' cy='60' rx='9' ry='14'/><rect class='c' x='100' y='75' width='120' height='14'/></svg>",
+      "id": "q6"
+    },
+    {
+      "tier": 2,
+      "type": "tf",
+      "prompt": "Die Sagrada Família in Barcelona wurde zu Gaudís Lebzeiten fertiggestellt.",
+      "answer": false,
+      "explain": "Gaudí starb 1926, die Kirche wird bis heute weitergebaut.",
+      "id": "q7"
+    },
+    {
+      "tier": 2,
+      "type": "mc",
+      "prompt": "Wie lautet das Motto der Wiener Secession?",
+      "options": [
+        "„Der Zeit ihre Kunst, der Kunst ihre Freiheit“",
+        "„Form folgt Funktion“",
+        "„Weniger ist mehr“",
+        "„Kunst für alle“"
+      ],
+      "answer": 0,
+      "explain": "Es steht über dem Eingang des Secessionsgebäudes.",
+      "id": "q8"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "In welcher Stadt stehen besonders viele Jugendstilbauten?",
+      "options": [
+        "Riga",
+        "Rom",
+        "Oslo",
+        "Madrid"
+      ],
+      "answer": 0,
+      "explain": "Ein großer Teil der Häuser im Zentrum ist im Jugendstil gebaut.",
+      "id": "q9"
+    },
+    {
+      "tier": 3,
+      "type": "tf",
+      "prompt": "Die Mathildenhöhe in Darmstadt gehört zum UNESCO-Welterbe.",
+      "answer": true,
+      "explain": "Seit 2021.",
+      "id": "q10"
+    },
+    {
+      "tier": 3,
+      "type": "match",
+      "prompt": "Ordne Architekt und Bau zu.",
+      "pairs": [
+        [
+          "Victor Horta",
+          "Hôtel Tassel"
+        ],
+        [
+          "Otto Wagner",
+          "Postsparkasse Wien"
+        ],
+        [
+          "Joseph Maria Olbrich",
+          "Secessionsgebäude"
+        ],
+        [
+          "Antoni Gaudí",
+          "Casa Batlló"
+        ]
+      ],
+      "explain": "Hauptwerke des Jugendstils.",
+      "id": "q11"
+    },
+    {
+      "tier": 3,
+      "type": "mc",
+      "prompt": "Welche Stile lösten den Jugendstil nach dem Ersten Weltkrieg ab?",
+      "options": [
+        "Art déco und Bauhaus-Moderne",
+        "Barock und Rokoko",
+        "Gotik und Romanik",
+        "Klassizismus und Biedermeier"
+      ],
+      "answer": 0,
+      "explain": "Klarere Formen setzten sich durch.",
+      "id": "q12"
+    }
+  ],
+  "takeaways": [
+    "Der Jugendstil (etwa 1890–1914) wollte einen ganz neuen Stil statt der Nachahmung alter Epochen.",
+    "Typisch sind schwingende Linien, Pflanzenmotive und kunstvoll geformtes Eisen und Glas – oft als Gesamtkunstwerk.",
+    "Bekannte Beispiele: Hortas Häuser in Brüssel, die Pariser Métro-Eingänge, die Wiener Secession und Gaudís Bauten in Barcelona."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Jugendstil",
+      "url": "https://de.wikipedia.org/wiki/Jugendstil"
+    },
+    {
+      "title": "UNESCO: Major Town Houses of the Architect Victor Horta",
+      "url": "https://whc.unesco.org/en/list/1005"
+    },
+    {
+      "title": "UNESCO: Mathildenhöhe Darmstadt",
+      "url": "https://whc.unesco.org/en/list/1614"
+    },
+    {
+      "title": "Secession Wien",
+      "url": "https://www.secession.at/"
+    }
+  ]
+}
